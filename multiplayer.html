@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemeinsam spielen - Islam Quiz</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <button class="icon-btn theme-toggle multiplayer-theme-btn" id="theme-toggle" aria-label="Theme"></button>
+
+        <div class="screen active multiplayer-screen">
+            <div class="top-bar multiplayer-top-bar">
+                <button class="icon-btn" aria-label="Zurück" onclick="goBackOneStep()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+
+                <span class="multiplayer-title-bar">DeenUp</span>
+
+                <div class="top-bar-right">
+                    <button class="icon-btn" aria-label="Spiel beenden" onclick="askExitGame()">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="multiplayer-header">
+                <h2 id="current-player-title">Spieler ist dran</h2>
+            </div>
+
+            <div id="scoreboard" class="scoreboard"></div>
+
+            <div id="difficulty-screen" class="difficulty-screen">
+                <h3 class="section-title">Schwierigkeit wählen</h3>
+
+                <button class="btn difficulty-btn difficulty-1" onclick="startTurn(1)">
+                    <span>Einsteiger-Niveau</span>
+                    <strong>+1 / -0</strong>
+                </button>
+
+                <button class="btn difficulty-btn difficulty-2" onclick="startTurn(2)">
+                    <span>Schüler-Niveau</span>
+                    <strong>+2 / -1</strong>
+                </button>
+
+                <button class="btn difficulty-btn difficulty-3" onclick="startTurn(3)">
+                    <span>Imam-Niveau</span>
+                    <strong>+3 / -1</strong>
+                </button>
+
+                <button class="btn difficulty-btn difficulty-4" onclick="startTurn(4)">
+                    <span>Gelehrten-Niveau</span>
+                    <strong>+4 / -2</strong>
+                </button>
+            </div>
+
+            <div id="question-screen" class="question-screen-hidden">
+                <div id="question-meta" class="question-meta">
+                    <span id="question-level-badge" class="question-level-badge"></span>
+                    <span id="question-timer" class="question-timer"></span>
+                </div>
+
+                <p id="question-text" class="question-text multiplayer-question-text">Frage lädt...</p>
+
+                <div id="answers-container"></div>
+
+                <div id="explanation-box" class="explanation-box">
+                    <h4>Erklärung:</h4>
+                    <p id="explanation-text"></p>
+                </div>
+
+                <div class="next-area">
+                    <button id="btn-next-turn" class="btn-next" onclick="nextTurn()">
+                        Nächster Spieler
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="special-action-screen" class="question-screen-hidden" style="display:none;">
+                <div class="question-meta">
+                    <span class="question-level-badge">Sonderaktion</span>
+                </div>
+
+                <p id="special-action-title" class="question-text multiplayer-question-text">Wähle deine Aktion</p>
+
+                <div id="special-targets" class="scoreboard"></div>
+
+                <div id="special-action-options" style="display:flex; flex-direction:column; gap:0.75rem; margin-top:1rem;"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="help-modal-overlay" id="exit-game-modal">
+        <div class="help-modal">
+            <h3>Spiel wirklich beenden?</h3>
+            <p>
+                Wenn du jetzt beendest, wird die aktuelle Runde abgebrochen
+                und du kommst zurück zur Startseite.
+            </p>
+            <div class="help-modal-actions">
+                <button class="btn" type="button" onclick="closeExitGameModal()">Nein</button>
+                <button class="btn btn-primary" type="button" onclick="confirmExitGame()">Ja, beenden</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./theme.js"></script>
+    <script>
+        let players = JSON.parse(localStorage.getItem("quiz_players") || "[]");
+        let currentPlayerIndex = 0;
+        let currentLevel = null;
+        let currentQuestion = null;
+        let currentShuffledAnswers = [];
+        let answered = false;
+
+        let timer = 30;
+        let timerInterval = null;
+
+        let gameEndingTriggered = false;
+        let finalRoundLastPlayerIndex = null;
+        let gameFinished = false;
+
+        const pointRules = {
+            1: { correct: 1, wrong: 0, file: "./level1.json" },
+            2: { correct: 2, wrong: -1, file: "./level2.json" },
+            3: { correct: 3, wrong: -1, file: "./level3.json" },
+            4: { correct: 4, wrong: -2, file: "./level4.json" }
+        };
+
+        const fallbackColors = [
+            "#f4c2c2",
+            "#f7d9c4",
+            "#f9f1c7",
+            "#d7f0d1",
+            "#cfe8ff",
+            "#d9d2f4",
+            "#f4d4ea",
+            "#d6ecec"
+        ];
+
+        players = players.map((player, index) => ({
+            ...player,
+            color: player.color || fallbackColors[index % fallbackColors.length],
+            score: Number(player.score || 0)
+        }));
+
+        function goBackOneStep() {
+            const questionScreenVisible = document.getElementById("question-screen").style.display === "block";
+            const specialActionVisible = document.getElementById("special-action-screen").style.display === "block";
+
+            if (specialActionVisible || answered) return;
+            if (!questionScreenVisible) return;
+
+            stopTimer();
+            currentLevel = null;
+            currentQuestion = null;
+            currentShuffledAnswers = [];
+            document.getElementById("question-screen").style.display = "none";
+            document.getElementById("special-action-screen").style.display = "none";
+            document.getElementById("difficulty-screen").style.display = "block";
+            document.getElementById("explanation-box").style.display = "none";
+            document.getElementById("btn-next-turn").style.display = "none";
+        }
+
+        function askExitGame() {
+            document.getElementById("exit-game-modal").classList.add("open");
+        }
+
+        function closeExitGameModal() {
+            document.getElementById("exit-game-modal").classList.remove("open");
+        }
+
+        function confirmExitGame() {
+            localStorage.removeItem("quiz_multiplayer_result");
+            window.location.href = "./index.html";
+        }
+
+        function shuffleArray(array) {
+            for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+            }
+        }
+
+        function clampScore(player) {
+            if (player.score < 0) player.score = 0;
+        }
+
+        function getCrown(score) {
+            return score >= 20 ? " 👑" : "";
+        }
+
+        function getPlayersWith20OrMore(excludeCurrent = true) {
+            return players
+                .map((player, index) => ({ ...player, originalIndex: index }))
+                .filter(player => {
+                    if (excludeCurrent && player.originalIndex === currentPlayerIndex) return false;
+                    return player.score >= 20;
+                });
+        }
+
+        function canUseSpecialAction(level, wasUnder20BeforeAnswer) {
+            if (!wasUnder20BeforeAnswer) return false;
+            if (level === 1) return false;
+            return getPlayersWith20OrMore(true).length > 0;
+        }
+
+        function updateScoreboard() {
+            const scoreboard = document.getElementById("scoreboard");
+            scoreboard.innerHTML = "";
+
+            players.forEach((player, index) => {
+                const progress = Math.min((player.score / 30) * 100, 100);
+                const item = document.createElement("div");
+                item.className = "score-item";
+                item.style.setProperty("--player-color", player.color || "#d7f0d1");
+                item.style.setProperty("--progress", progress);
+
+                if (index === currentPlayerIndex) {
+                    item.classList.add("active");
+                }
+
+                item.innerHTML = `
+                    <div class="score-ring">
+                        <span class="score-points">${player.score}</span>
+                    </div>
+                    <div class="score-name-wrap">
+                        <span class="score-name">${player.name}${getCrown(player.score)}</span>
+                    </div>
+                `;
+
+                scoreboard.appendChild(item);
+            });
+        }
+
+        function updateCurrentPlayerUI() {
+            if (!players.length) {
+                window.location.href = "./multiplayer-setup.html";
+                return;
+            }
+
+            document.getElementById("current-player-title").textContent = `${players[currentPlayerIndex].name} ist dran`;
+            updateScoreboard();
+        }
+
+        function setTimerDisplay() {
+            document.getElementById("question-timer").textContent = `${timer}s`;
+        }
+
+        function startTimer() {
+            clearInterval(timerInterval);
+            timer = 30;
+            setTimerDisplay();
+
+            timerInterval = setInterval(() => {
+                timer--;
+                setTimerDisplay();
+
+                if (timer <= 0) {
+                    clearInterval(timerInterval);
+                    handleTimeUp();
+                }
+            }, 1000);
+        }
+
+        function stopTimer() {
+            clearInterval(timerInterval);
+        }
+
+        async function startTurn(level) {
+            if (gameFinished) return;
+
+            currentLevel = level;
+            answered = false;
+
+            document.getElementById("difficulty-screen").style.display = "none";
+            document.getElementById("special-action-screen").style.display = "none";
+            document.getElementById("question-screen").style.display = "block";
+            document.getElementById("question-screen").classList.remove("question-screen-hidden");
+            document.getElementById("explanation-box").style.display = "none";
+            document.getElementById("btn-next-turn").style.display = "none";
+            document.getElementById("answers-container").innerHTML = "";
+            document.getElementById("question-text").textContent = "Frage lädt...";
+            document.getElementById("question-level-badge").textContent = getLevelName(level);
+
+            try {
+                const fileName = pointRules[level].file;
+                const response = await fetch(fileName + "?v=" + Date.now());
+
+                if (!response.ok) {
+                    throw new Error(`HTTP-Fehler ${response.status} bei ${fileName}`);
+                }
+
+                const questions = await response.json();
+
+                if (!Array.isArray(questions) || questions.length === 0) {
+                    throw new Error("Keine Fragen in dieser Stufe gefunden.");
+                }
+
+                currentQuestion = questions[Math.floor(Math.random() * questions.length)];
+                showQuestion();
+                startTimer();
+            } catch (error) {
+                console.error(error);
+                document.getElementById("question-text").textContent = error.message;
+                document.getElementById("btn-next-turn").style.display = "inline-flex";
+            }
+        }
+
+        function getLevelName(level) {
+            if (level === 1) return "Einsteiger";
+            if (level === 2) return "Schüler";
+            if (level === 3) return "Imam";
+            return "Gelehrten";
+        }
+
+        function showQuestion() {
+            const questionText = document.getElementById("question-text");
+            const answersContainer = document.getElementById("answers-container");
+
+            questionText.textContent = currentQuestion.frage;
+            answersContainer.innerHTML = "";
+
+            currentShuffledAnswers = currentQuestion.antworten.map((answer, index) => ({
+                text: answer,
+                isCorrect: index === currentQuestion.richtige_antwort_index
+            }));
+
+            shuffleArray(currentShuffledAnswers);
+
+            currentShuffledAnswers.forEach((answerObj) => {
+                const button = document.createElement("button");
+                button.textContent = answerObj.text;
+                button.classList.add("btn", "btn-answer");
+                button.onclick = () => answerQuestion(button, answerObj.isCorrect);
+                answersContainer.appendChild(button);
+            });
+        }
+
+        function disableAnswerButtons() {
+            const buttons = document.querySelectorAll("#answers-container button");
+            buttons.forEach(btn => {
+                btn.disabled = true;
+            });
+        }
+
+        function markCorrectAndWrong(clickedButton, isCorrect) {
+            const buttons = document.querySelectorAll("#answers-container button");
+
+            buttons.forEach((btn, index) => {
+                if (currentShuffledAnswers[index].isCorrect) {
+                    btn.classList.add("correct");
+                }
+            });
+
+            if (!isCorrect && clickedButton) {
+                clickedButton.classList.add("wrong");
+            }
+        }
+
+        function showExplanationAndNext(customText = null) {
+            document.getElementById("special-action-screen").style.display = "none";
+            document.getElementById("question-screen").style.display = "block";
+
+            const explanationBox = document.getElementById("explanation-box");
+            const explanationText = document.getElementById("explanation-text");
+            const nextBtn = document.getElementById("btn-next-turn");
+
+            explanationText.textContent = customText || currentQuestion.erklaerung || "Keine Erklärung vorhanden.";
+            explanationBox.style.display = "block";
+            nextBtn.style.display = "inline-flex";
+
+            checkGameEndingTrigger();
+            updateScoreboard();
+        }
+
+        function renderSpecialTarget(player, removePoints) {
+            const item = document.createElement("button");
+            item.type = "button";
+            item.className = "score-item";
+            item.style.setProperty("--player-color", player.color || "#d7f0d1");
+            item.style.setProperty("--progress", Math.min((player.score / 30) * 100, 100));
+            item.style.border = "none";
+            item.style.cursor = "pointer";
+
+            item.innerHTML = `
+                <div class="score-ring">
+                    <span class="score-points">${player.score}</span>
+                </div>
+                <div class="score-name-wrap">
+                    <span class="score-name">${player.name} 👑</span>
+                </div>
+            `;
+
+            item.onclick = () => {
+                players[player.originalIndex].score -= removePoints;
+                clampScore(players[player.originalIndex]);
+                finalizeSpecialAction();
+            };
+
+            return item;
+        }
+
+        function showSpecialActionMenu() {
+            const specialScreen = document.getElementById("special-action-screen");
+            const title = document.getElementById("special-action-title");
+            const targets = document.getElementById("special-targets");
+            const options = document.getElementById("special-action-options");
+
+            const crownedPlayers = getPlayersWith20OrMore(true);
+
+            if (!crownedPlayers.length) {
+                showExplanationAndNext();
+                return;
+            }
+
+            document.getElementById("question-screen").style.display = "none";
+            specialScreen.style.display = "block";
+
+            targets.innerHTML = "";
+            options.innerHTML = "";
+
+            if (currentLevel === 2) {
+                title.textContent = "Wähle: 1 Punkt abziehen oder Fitna vermeiden";
+                crownedPlayers.forEach(player => {
+                    targets.appendChild(renderSpecialTarget(player, 1));
+                });
+
+                const safeBtn = document.createElement("button");
+                safeBtn.className = "btn";
+                safeBtn.textContent = "Fitna vermeiden und 2 Punkte selbst erhalten";
+                safeBtn.onclick = () => finalizeSpecialAction();
+                options.appendChild(safeBtn);
+            }
+
+            if (currentLevel === 3) {
+                title.textContent = "Wähle: 2 Punkte abziehen oder Bonus nehmen";
+                crownedPlayers.forEach(player => {
+                    targets.appendChild(renderSpecialTarget(player, 2));
+                });
+
+                const bonusBtn = document.createElement("button");
+                bonusBtn.className = "btn";
+                bonusBtn.textContent = "Fitna vermeiden und 2 Zusatzpunkte selbst erhalten";
+                bonusBtn.onclick = () => {
+                    players[currentPlayerIndex].score += 2;
+                    finalizeSpecialAction();
+                };
+                options.appendChild(bonusBtn);
+            }
+
+            if (currentLevel === 4) {
+                title.textContent = "Wähle: 3 Punkte abziehen oder Bonus nehmen";
+                crownedPlayers.forEach(player => {
+                    targets.appendChild(renderSpecialTarget(player, 3));
+                });
+
+                const bonusBtn = document.createElement("button");
+                bonusBtn.className = "btn";
+                bonusBtn.textContent = "Fitna vermeiden und 3 Zusatzpunkte selbst erhalten";
+                bonusBtn.onclick = () => {
+                    players[currentPlayerIndex].score += 3;
+                    finalizeSpecialAction();
+                };
+                options.appendChild(bonusBtn);
+            }
+        }
+
+        function finalizeSpecialAction() {
+            document.getElementById("special-action-options").innerHTML = "";
+            document.getElementById("special-targets").innerHTML = "";
+            showExplanationAndNext();
+        }
+
+        function answerQuestion(clickedButton, isCorrect) {
+            if (answered) return;
+            answered = true;
+            stopTimer();
+
+            const currentPlayer = players[currentPlayerIndex];
+            const wasUnder20BeforeAnswer = currentPlayer.score < 20;
+
+            disableAnswerButtons();
+
+            if (isCorrect) {
+                currentPlayer.score += pointRules[currentLevel].correct;
+            } else {
+                currentPlayer.score += pointRules[currentLevel].wrong;
+                clampScore(currentPlayer);
+            }
+
+            markCorrectAndWrong(clickedButton, isCorrect);
+
+            if (isCorrect && canUseSpecialAction(currentLevel, wasUnder20BeforeAnswer)) {
+                updateScoreboard();
+                showSpecialActionMenu();
+                return;
+            }
+
+            showExplanationAndNext();
+        }
+
+        function handleTimeUp() {
+            if (answered) return;
+            answered = true;
+
+            const currentPlayer = players[currentPlayerIndex];
+            disableAnswerButtons();
+
+            currentPlayer.score += pointRules[currentLevel].wrong;
+            clampScore(currentPlayer);
+
+            markCorrectAndWrong(null, false);
+            showExplanationAndNext(`Zeit abgelaufen. ${currentQuestion.erklaerung || "Keine Erklärung vorhanden."}`);
+        }
+
+        function checkGameEndingTrigger() {
+            if (!gameEndingTriggered && players[currentPlayerIndex].score >= 30) {
+                gameEndingTriggered = true;
+                finalRoundLastPlayerIndex = (currentPlayerIndex - 1 + players.length) % players.length;
+            }
+        }
+
+        function nextTurn() {
+            if (gameFinished) return;
+
+            if (gameEndingTriggered && currentPlayerIndex === finalRoundLastPlayerIndex) {
+                finishGame();
+                return;
+            }
+
+            currentPlayerIndex = (currentPlayerIndex + 1) % players.length;
+            currentLevel = null;
+            currentQuestion = null;
+            currentShuffledAnswers = [];
+            answered = false;
+
+            document.getElementById("difficulty-screen").style.display = "block";
+            document.getElementById("question-screen").style.display = "none";
+            document.getElementById("special-action-screen").style.display = "none";
+            document.getElementById("explanation-box").style.display = "none";
+            document.getElementById("btn-next-turn").style.display = "none";
+
+            timer = 30;
+            setTimerDisplay();
+            updateCurrentPlayerUI();
+        }
+
+        function finishGame() {
+            gameFinished = true;
+            stopTimer();
+
+            const maxScore = Math.max(...players.map(player => player.score));
+            const winners = players.filter(player => player.score === maxScore);
+
+            localStorage.setItem("quiz_multiplayer_result", JSON.stringify({
+                players,
+                winners,
+                maxScore
+            }));
+
+            window.location.href = "./multiplayer-result.html";
+        }
+
+        document.getElementById("exit-game-modal").addEventListener("click", function(event) {
+            if (event.target.id === "exit-game-modal") {
+                closeExitGameModal();
+            }
+        });
+
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "Escape" && document.getElementById("exit-game-modal").classList.contains("open")) {
+                closeExitGameModal();
+            }
+        });
+
+        if (!players.length) {
+            window.location.href = "./multiplayer-setup.html";
+        } else {
+            setTimerDisplay();
+            updateCurrentPlayerUI();
+        }
+    </script>
+</body>
+</html>

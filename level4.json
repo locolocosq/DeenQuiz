@@ -1,0 +1,687 @@
+[
+  {
+    "frage": "Welche Tat wird im Hadith als 'kleiner Shirk' bezeichnet?",
+    "antworten": ["Riya (Angeben)", "Fasten", "Gebet", "Zakat"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet nannte Riya 'kleinen Shirk'. (Ahmad – als authentisch eingestuft)"
+  },
+  {
+    "frage": "Welche Sünde wird laut Koran nicht vergeben, wenn man ohne Reue stirbt?",
+    "antworten": ["Shirk", "Lügen", "Diebstahl", "Zorn"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah vergibt nicht, dass Ihm Partner beigesellt werden.“ (Sure 4:48)"
+  },
+  {
+    "frage": "Welche Tat führt laut Hadith direkt ins Paradies?",
+    "antworten": ["Die Schahada aufrichtig sprechen", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer sagt: La ilaha illa Allah… wird ins Paradies eintreten.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Sure wird im Hadith als Schutz vor der Strafe des Grabes erwähnt?",
+    "antworten": ["Al-Mulk", "Yasin", "Al-Baqara", "Al-Fatiha"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sure Al-Mulk schützt vor der Grabstrafe. (Tirmidhi – hasan)"
+  },
+  {
+    "frage": "Welche zwei Suren werden laut Hadith als Schutz vor Übel empfohlen?",
+    "antworten": ["Al-Falaq und An-Nas", "Al-Baqara und Yasin", "Al-Ikhlas und Yasin", "Al-Fatiha und Al-Kawthar"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet rezitierte sie zum Schutz. (Bukhari)"
+  },
+  {
+    "frage": "Welche Eigenschaft führt laut Hadith dazu, dass Allah jemanden liebt?",
+    "antworten": ["Freiwillige Taten nach Pflicht", "Reichtum", "Macht", "Schweigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„…bis Ich ihn liebe…“ (Hadith Qudsi – Bukhari)"
+  },
+  {
+    "frage": "Was ist laut Hadith der Unterschied zwischen einem Muslim und einem Heuchler in Bezug auf Versprechen?",
+    "antworten": ["Der Heuchler bricht sie", "Der Muslim bricht sie", "Kein Unterschied", "Beide halten sie immer"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Zeichen der Heuchelei: Versprechen brechen. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Tat wird im Koran direkt mit dem Gebet kombiniert?",
+    "antworten": ["Zakat", "Fasten", "Hadsch", "Dua"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Verrichtet das Gebet und entrichtet die Zakat.“ (2:43)"
+  },
+  {
+    "frage": "Welche Eigenschaft beschreibt Allah in Sure Al-Asr als Bedingung für Erfolg?",
+    "antworten": ["Iman und gute Taten", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Außer denen, die glauben und gute Taten tun…“ (103:3)"
+  },
+  {
+    "frage": "Welche Tat wird laut Hadith als fortlaufende Belohnung (Sadaqa Jariya) bezeichnet?",
+    "antworten": ["Nützliches Wissen", "Essen", "Schlafen", "Reisen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wenn der Mensch stirbt… außer drei…“ (Muslim)"
+  },
+  {
+    "frage": "Was ist laut Koran das Ziel der Schöpfung von Mensch und Jinn?",
+    "antworten": ["Allah dienen", "Reichtum sammeln", "Wissen sammeln", "Macht gewinnen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„…damit sie Mir dienen.“ (51:56)"
+  },
+  {
+    "frage": "Welche Eigenschaft beschreibt Allah als Grund für Seine Nähe zu den Dienern?",
+    "antworten": ["Dua (Bittgebet)", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Ich erhöre den Ruf des Rufenden…“ (2:186)"
+  },
+  {
+    "frage": "Welche Tat wird laut Hadith als Schutz vor dem Höllenfeuer erwähnt?",
+    "antworten": ["Sadaqa geben", "Schlafen", "Reisen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„…auch wenn es nur eine halbe Dattel ist.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen wahrer Gläubiger?",
+    "antworten": ["Ihre Herzen werden bewegt, wenn Allah erwähnt wird", "Sie lachen", "Sie schlafen", "Sie reisen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wenn Allah erwähnt wird, zittern ihre Herzen…“ (8:2)"
+  },
+  {
+    "frage": "Welche Handlung ist laut Hadith die erste, über die am Tag des Gerichts abgerechnet wird?",
+    "antworten": ["Das Gebet", "Zakat", "Fasten", "Hadsch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Gebet ist die erste Abrechnung. (Abu Dawud, Tirmidhi)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als erste abgerechnet UND als Grundlage aller anderen Taten beschrieben?",
+    "antworten": ["Das Gebet", "Zakat", "Fasten", "Hadsch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die erste Tat, über die abgerechnet wird, ist das Gebet…“ (Abu Dawud, Tirmidhi)"
+  },
+  {
+    "frage": "Was passiert laut Hadith mit den restlichen Taten, wenn das Gebet korrekt ist?",
+    "antworten": ["Die restlichen Taten werden ebenfalls korrekt sein", "Sie werden gelöscht", "Sie zählen nicht", "Sie werden verdoppelt"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Wenn das Gebet gut ist, sind auch die anderen Taten gut. (Hadith)"
+  },
+  {
+    "frage": "Welche Kategorie von Menschen nennt der Hadith, die am Tag des Gerichts zuerst bestraft werden trotz guter Taten?",
+    "antworten": ["Diejenigen, die ihre Taten für Riya machten", "Die Armen", "Die Kranken", "Die Reisenden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über Märtyrer, Gelehrten und Spender mit falscher Absicht. (Muslim)"
+  },
+  {
+    "frage": "Welche drei Arten von Menschen werden im bekannten Hadith als erste ins Höllenfeuer geworfen?",
+    "antworten": ["Gelehrter, Spender, Kämpfer mit falscher Absicht", "Reiche, Arme, Kranke", "Könige, Händler, Bauern", "Kinder, Alte, Frauen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sie handelten ohne Ikhlas. (Sahih Muslim)"
+  },
+  {
+    "frage": "Was ist laut Hadith der Grund, warum diese Menschen bestraft werden?",
+    "antworten": ["Ihre Taten waren nicht für Allah", "Sie hatten zu wenig Wissen", "Sie waren arm", "Sie waren schwach"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ihre Absicht war Riya. (Muslim)"
+  },
+  {
+    "frage": "Welche Aussage im Koran zeigt, dass gute Taten ohne Iman keinen Nutzen haben?",
+    "antworten": ["Ihre Werke sind wie eine Fata Morgana", "Ihre Werke sind stark", "Ihre Werke bleiben", "Ihre Werke wachsen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„…wie eine Fata Morgana…“ (24:39)"
+  },
+  {
+    "frage": "Welche Handlung kann laut Hadith alle Sünden vergeben, wenn sie aufrichtig getan wird?",
+    "antworten": ["Tawba (Reue)", "Schlafen", "Reisen", "Arbeiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah vergibt bei aufrichtiger Reue. (39:53)"
+  },
+  {
+    "frage": "Welche Bedingung ist laut Gelehrten für Tawba notwendig (basierend auf Qur’an und Hadith)?",
+    "antworten": ["Sünde bereuen und aufhören", "Nur bereuen", "Nur sagen", "Nur warten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Reue erfordert Aufhören und Aufrichtigkeit."
+  },
+  {
+    "frage": "Welche Aya zeigt, dass Allah selbst große Sünden vergeben kann?",
+    "antworten": ["39:53", "1:1", "112:1", "2:1"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Verzweifelt nicht an Allahs Barmherzigkeit…“ (39:53)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als schwer auf der Waage am Tag des Gerichts beschrieben?",
+    "antworten": ["Guter Charakter", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Nichts ist schwerer als guter Charakter…“ (Tirmidhi)"
+  },
+  {
+    "frage": "Welche Aussage zeigt, dass äußere Taten allein nicht ausreichen?",
+    "antworten": ["Allah schaut auf Herzen und Taten", "Nur Taten zählen", "Nur Worte zählen", "Nur Geld zählt"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah schaut nicht auf euer Aussehen… sondern eure Herzen.“ (Muslim)"
+  },
+  {
+    "frage": "Welche Eigenschaft wird laut Koran als Ursache für das Siegeln der Herzen genannt?",
+    "antworten": ["Ständiges Ablehnen der Wahrheit", "Geduld", "Dankbarkeit", "Gebet"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah hat ihre Herzen versiegelt…“ (2:7)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als beste Form von Jihad bezeichnet?",
+    "antworten": ["Das Wort der Wahrheit vor einem ungerechten Herrscher", "Kampf", "Reisen", "Schweigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith in Abu Dawud, Tirmidhi"
+  },
+  {
+    "frage": "Welche Handlung zeigt laut Hadith vollständigen Iman?",
+    "antworten": ["Für den Bruder lieben, was man für sich liebt", "Reichtum teilen", "Beten allein", "Fasten allein"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Keiner von euch glaubt wirklich…“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Eigenschaft führt laut Koran dazu, dass Allah jemanden erhöht?",
+    "antworten": ["Wissen und Iman", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah erhöht diejenigen, die glauben und Wissen haben.“ (58:11)"
+  },
+  {
+    "frage": "Welche Aussage im Hadith zeigt, dass Absicht wichtiger als Handlung ist?",
+    "antworten": ["Taten sind entsprechend den Absichten", "Taten zählen doppelt", "Absicht ist egal", "Handlung ist alles"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Taten sind entsprechend den Absichten.“ (Sahih Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Kategorie von Menschen wird im Koran als wirklich erfolgreich beschrieben?",
+    "antworten": ["Die, die sich reinigen", "Die Reichen", "Die Starken", "Die Schnellen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Erfolgreich ist, wer sich reinigt.“ (87:14)"
+  },
+  {
+    "frage": "Welche Eigenschaft verhindert laut Hadith den Eintritt ins Paradies?",
+    "antworten": ["Arroganz", "Armut", "Schwäche", "Unwissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer Arroganz im Herzen hat…“ (Sahih Muslim)"
+  },
+  {
+    "frage": "Wie wird Arroganz im Hadith definiert?",
+    "antworten": ["Die Wahrheit ablehnen und Menschen verachten", "Reich sein", "Stark sein", "Schnell sein"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Definition im Hadith. (Muslim)"
+  },
+  {
+    "frage": "Welche Eigenschaft liebt Allah laut Koran in Bezug auf Gerechtigkeit?",
+    "antworten": ["Gerecht handeln, auch gegen sich selbst", "Nur Freunde bevorzugen", "Ignorieren", "Schweigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Seid standhaft für Gerechtigkeit…“ (4:135)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als kontinuierliche Belohnung nach dem Tod genannt?",
+    "antworten": ["Ein rechtschaffenes Kind, das Dua macht", "Reichtum", "Macht", "Schlaf"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über 3 Dinge. (Muslim)"
+  },
+  {
+    "frage": "Welche Aya zeigt, dass Herzen durch Sünden versiegelt werden können?",
+    "antworten": ["83:14", "1:1", "112:1", "2:1"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Nein! Vielmehr hat das, was sie begangen haben, ihre Herzen überzogen.“ (83:14)"
+  },
+  {
+    "frage": "Welche Tat wird laut Hadith als Schutz vor Fitna genannt?",
+    "antworten": ["An den Koran festhalten", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Koran ist Führung und Schutz."
+  },
+  {
+    "frage": "Was zeigt, dass Iman zunimmt und abnimmt?",
+    "antworten": ["Gute und schlechte Taten", "Reichtum", "Alter", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Iman steigt durch Gehorsam und sinkt durch Sünde."
+  },
+  {
+    "frage": "Welche Aussage zeigt, dass Allah nahe ist?",
+    "antworten": ["Ich bin nahe und erhöre den Rufenden", "Ich bin fern", "Ich bin verborgen", "Ich bin schwer erreichbar"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Ich bin nahe…“ (2:186)"
+  },
+  {
+    "frage": "Welche Handlung bringt laut Hadith Allahs Schutz am Tag des Gerichts?",
+    "antworten": ["Jemanden heimlich spenden", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith der 7 Gruppen. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Person gehört zu den 7, die im Schatten Allahs stehen?",
+    "antworten": ["Ein gerechter Herrscher", "Ein reicher Händler", "Ein Reisender", "Ein Krieger"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über die 7. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Tat wird im Koran mit Licht verglichen?",
+    "antworten": ["Iman", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah ist das Licht der Himmel und der Erde. (24:35)"
+  },
+  {
+    "frage": "Welche Handlung führt laut Hadith dazu, dass Allah jemanden führt?",
+    "antworten": ["Aufrichtig nach Wahrheit suchen", "Reichtum", "Macht", "Schweigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah führt, wen Er will."
+  },
+  {
+    "frage": "Welche Tat wird im Koran als Ursache für Härte des Herzens genannt?",
+    "antworten": ["Viel Sünde", "Gebet", "Spende", "Geduld"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Herzen können verhärten durch Sünde."
+  },
+  {
+    "frage": "Welche Eigenschaft führt laut Hadith dazu, dass jemand die Süße des Glaubens schmeckt?",
+    "antworten": ["Allah und seinen Gesandten mehr lieben als alles andere", "Reichtum lieben", "Wissen sammeln", "Stärke zeigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Er wird die Süße des Glaubens schmecken…“ (Sahih Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Tat wird im Koran als Ursache für Allahs Liebe genannt?",
+    "antworten": ["Taqwa", "Reichtum", "Macht", "Schnelligkeit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah liebt die Gottesfürchtigen.“ (9:4)"
+  },
+  {
+    "frage": "Welche Handlung kann laut Hadith dazu führen, dass ein Mensch ins Paradies kommt, obwohl seine Taten wenig sind?",
+    "antworten": ["Aufrichtige Aussage von Tawhid", "Reichtum", "Wissen", "Macht"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadithe über die Bedeutung von Tawhid. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als Zeichen eines starken Glaubens beschrieben?",
+    "antworten": ["Sich selbst zur Rechenschaft ziehen", "Reichtum sammeln", "Andere kritisieren", "Schweigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Selbstreflexion ist Teil von Taqwa."
+  },
+  {
+    "frage": "Welche Aussage zeigt die Verantwortung jedes Menschen im Islam?",
+    "antworten": ["Jeder ist ein Hirte und verantwortlich für seine Herde", "Nur Gelehrte sind verantwortlich", "Nur Reiche sind verantwortlich", "Niemand ist verantwortlich"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith: „Jeder von euch ist ein Hirte…“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Handlung führt laut Hadith dazu, dass Allah die Fehler eines Menschen verbirgt?",
+    "antworten": ["Die Fehler anderer verbergen", "Reichtum geben", "Schweigen", "Reisen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer einen Muslim bedeckt…“ (Muslim)"
+  },
+  {
+    "frage": "Welche Eigenschaft wird im Koran als Ursache für Führung genannt?",
+    "antworten": ["Aufrichtigkeit", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah führt die Aufrichtigen."
+  },
+  {
+    "frage": "Welche Tat wird laut Hadith als Schutz vor dem Feuer genannt, auch wenn sie klein ist?",
+    "antworten": ["Eine halbe Dattel spenden", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Schützt euch vor dem Feuer…“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Handlung zeigt laut Koran echte Demut?",
+    "antworten": ["Sich nicht hochmütig auf der Erde bewegen", "Schnell gehen", "Laut sprechen", "Stolz sein"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Gehe nicht hochmütig auf der Erde…“ (17:37)"
+  },
+  {
+    "frage": "Welche Eigenschaft führt laut Hadith zur Nähe zum Propheten am Tag des Gerichts?",
+    "antworten": ["Guter Charakter", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die mir am nächsten sind…“ (Tirmidhi)"
+  },
+  {
+    "frage": "Welche Tat wird im Koran als Ursache für Verlust beschrieben?",
+    "antworten": ["Den Glauben ablehnen", "Reichtum verlieren", "Zeit verlieren", "Freunde verlieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sure Al-Asr beschreibt den Verlust."
+  },
+  {
+    "frage": "Welche Eigenschaft wird im Hadith als Zeichen eines Heuchlers genannt?",
+    "antworten": ["Vertrauen verraten", "Spenden", "Fasten", "Beten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Zeichen der Heuchelei. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Handlung wird im Koran als Ursache für Allahs Vergebung genannt?",
+    "antworten": ["Reue und gute Taten", "Reichtum", "Macht", "Schweigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah vergibt den Reuigen."
+  },
+  {
+    "frage": "Welche Eigenschaft führt laut Koran zur Erhöhung im Rang?",
+    "antworten": ["Wissen", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah erhöht die Wissenden…“ (58:11)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als schwer auf der Waage beschrieben?",
+    "antworten": ["SubhanAllahi wa bihamdihi", "Reichtum", "Reisen", "Schlafen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über Dhikr. (Bukhari)"
+  },
+
+  {
+    "frage": "Welche Eigenschaft wird im Koran als Zeichen von Taqwa genannt?",
+    "antworten": ["Das Verborgene glauben", "Reichtum sammeln", "Macht zeigen", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die an das Verborgene glauben…“ (2:3)"
+  },
+  {
+    "frage": "Welche Handlung führt laut Hadith zu Allahs Hilfe?",
+    "antworten": ["Seinem Bruder helfen", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah hilft dem Diener…“ (Muslim)"
+  },
+  {
+    "frage": "Welche Tat wird im Koran als Ursache für Rechtleitung genannt?",
+    "antworten": ["Den Koran befolgen", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Koran ist Rechtleitung."
+  },
+  {
+    "frage": "Welche Eigenschaft wird im Hadith als Grund für den Eintritt ins Paradies genannt?",
+    "antworten": ["Barmherzigkeit", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die Barmherzigen…“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Handlung führt laut Koran zur Reinigung der Seele?",
+    "antworten": ["Gedenken Allahs", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhikr reinigt das Herz."
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als beste Tat nach den Pflichtgebeten genannt?",
+    "antworten": ["Dhikr", "Reichtum", "Reisen", "Schlafen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhikr hat große Belohnung."
+  },
+  {
+    "frage": "Welche Eigenschaft wird im Koran als Grund für Allahs Unterstützung genannt?",
+    "antworten": ["Geduld", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah ist mit den Geduldigen.“ (2:153)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Zeichen eines guten Islam beschrieben?",
+    "antworten": ["Das Verlassen von Unnötigem", "Reichtum", "Reisen", "Schlafen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Ein Teil des guten Islam…“ (Tirmidhi)"
+  },
+  {
+    "frage": "Welche Eigenschaft führt laut Koran zur Nähe zu Allah?",
+    "antworten": ["Dua", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah erhört den Rufenden. (2:186)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als Grundlage aller Taten beschrieben?",
+    "antworten": ["Die Absicht (Niyyah)", "Gebet", "Fasten", "Zakat"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Taten sind entsprechend den Absichten…“ (Sahih al-Bukhari 1, Sahih Muslim 1907)"
+  },
+  {
+    "frage": "Welche Eigenschaft verhindert laut Hadith den Eintritt ins Paradies?",
+    "antworten": ["Arroganz", "Armut", "Unwissenheit", "Schwäche"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer auch nur ein Atomgewicht Arroganz im Herzen hat…“ (Sahih Muslim 91)"
+  },
+  {
+    "frage": "Wie wird Arroganz im Hadith definiert?",
+    "antworten": ["Die Wahrheit ablehnen und Menschen verachten", "Reichtum", "Stärke", "Macht"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Definition im Hadith. (Sahih Muslim 91)"
+  },
+  {
+    "frage": "Welche Handlung wird als erste am Tag des Gerichts abgerechnet?",
+    "antworten": ["Das Gebet", "Zakat", "Fasten", "Hadsch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die erste Tat… ist das Gebet.“ (Sunan Abi Dawud 864, Jami at-Tirmidhi 413)"
+  },
+  {
+    "frage": "Welche drei Personen werden im Hadith zuerst ins Höllenfeuer geworfen?",
+    "antworten": ["Gelehrter, Spender, Kämpfer ohne Ikhlas", "Reiche, Arme, Kranke", "Könige, Händler, Bauern", "Kinder, Alte, Frauen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über falsche Absichten. (Sahih Muslim 1905)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als 'kleiner Shirk' bezeichnet?",
+    "antworten": ["Riya (Angeben)", "Fasten", "Gebet", "Zakat"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Das, was ich am meisten fürchte… ist kleiner Shirk.“ (Musnad Ahmad 23630 – authentisch eingestuft)"
+  },
+  {
+    "frage": "Welche Aussage zeigt, dass Allah auf das Herz schaut?",
+    "antworten": ["Allah schaut auf eure Herzen und Taten", "Nur Taten zählen", "Nur Worte zählen", "Nur Geld zählt"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah schaut nicht auf eure Körper…“ (Sahih Muslim 2564)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als Schutz vor dem Feuer genannt?",
+    "antworten": ["Eine halbe Dattel spenden", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Schützt euch vor dem Feuer…“ (Sahih al-Bukhari 1417, Sahih Muslim 1016)"
+  },
+  {
+    "frage": "Welche Handlung führt laut Hadith dazu, dass Allah einen Menschen liebt?",
+    "antworten": ["Freiwillige Taten nach Pflicht", "Reichtum", "Macht", "Schlaf"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith Qudsi. (Sahih al-Bukhari 6502)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als schwer auf der Waage beschrieben?",
+    "antworten": ["Guter Charakter", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Nichts ist schwerer auf der Waage…“ (Jami at-Tirmidhi 2003)"
+  },
+  {
+    "frage": "Welche Handlung bringt laut Hadith Vergebung für eine große Sünde?",
+    "antworten": ["Einem Tier Wasser geben", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Mann wurde vergeben wegen Hund. (Sahih al-Bukhari 3321, Sahih Muslim 2244)"
+  },
+  {
+    "frage": "Welche Handlung führte laut Hadith zur Bestrafung einer Frau?",
+    "antworten": ["Eine Katze einsperren", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Frau wurde bestraft wegen Katze. (Sahih al-Bukhari 3318, Sahih Muslim 2242)"
+  },
+  {
+    "frage": "Welche Eigenschaft ist laut Hadith Teil des Glaubens?",
+    "antworten": ["Scham (Haya)", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Scham ist Teil des Glaubens.“ (Sahih al-Bukhari 9, Sahih Muslim 35)"
+  },
+  {
+    "frage": "Welche Handlung zeigt laut Hadith vollständigen Glauben?",
+    "antworten": ["Für den Bruder lieben, was man für sich liebt", "Reichtum teilen", "Beten allein", "Fasten allein"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Keiner von euch glaubt…“ (Sahih al-Bukhari 13, Sahih Muslim 45)"
+  },
+  {
+    "frage": "Welche Aussage zeigt die Verantwortung jedes Menschen?",
+    "antworten": ["Jeder ist ein Hirte und verantwortlich", "Nur Gelehrte sind verantwortlich", "Nur Reiche", "Niemand"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Jeder von euch ist ein Hirte…“ (Sahih al-Bukhari 7138, Sahih Muslim 1829)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als Ursache für Allahs Hilfe genannt?",
+    "antworten": ["Dem Bruder helfen", "Reichtum", "Macht", "Schlaf"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah hilft dem Diener…“ (Sahih Muslim 2699)"
+  },
+  {
+    "frage": "Welche Eigenschaft führt laut Hadith zur Nähe zum Propheten?",
+    "antworten": ["Guter Charakter", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die mir am nächsten sind…“ (Jami at-Tirmidhi 2018)"
+  },
+  {
+    "frage": "Welche Handlung ist laut Hadith Zeichen eines guten Islam?",
+    "antworten": ["Unnötiges verlassen", "Reichtum", "Reisen", "Schlafen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Ein Teil des guten Islam…“ (Jami at-Tirmidhi 2317)"
+  },
+  {
+    "frage": "Welche Eigenschaft wird im Hadith als Ursache für Vergebung genannt?",
+    "antworten": ["Reue", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah vergibt den Reuigen. (Sahih Muslim 2749)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als beste Tat beschrieben?",
+    "antworten": ["Gebet zur richtigen Zeit", "Reichtum", "Reisen", "Schlafen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die beste Tat ist das Gebet zur richtigen Zeit.“ (Sahih al-Bukhari 527, Sahih Muslim 85)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Ursache beschrieben, dass ein Mensch vom Paradies ferngehalten wird, obwohl er denkt, er ist gut?",
+    "antworten": ["Schlechtes Verhalten (Charakter)", "Reichtum", "Armut", "Schlaf"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Ein Mann kann die Taten der Leute des Paradieses tun…“ (Sahih al-Bukhari 6607, Sahih Muslim 112)"
+  },
+  {
+    "frage": "Welche Aussage im Koran zeigt, dass nicht alle Herzen gleich reagieren?",
+    "antworten": ["Einige Herzen sind härter als Stein", "Alle Herzen sind gleich", "Alle Herzen sind weich", "Herzen ändern sich nicht"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Dann wurden eure Herzen hart…“ (Sure 2:74)"
+  },
+  {
+    "frage": "Welche Handlung führt laut Hadith dazu, dass ein Mensch von Allah verlassen wird?",
+    "antworten": ["Das Verlassen der Gemeinschaft", "Reichtum", "Reisen", "Schlafen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer sich von der Gemeinschaft entfernt…“ (Sahih Muslim 1848)"
+  },
+  {
+    "frage": "Welche Eigenschaft wird im Hadith als Grund genannt, warum viele Menschen ins Höllenfeuer eintreten?",
+    "antworten": ["Zunge und Schamlosigkeit", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über Ursachen. (Jami at-Tirmidhi 2004)"
+  },
+  {
+    "frage": "Welche Handlung wird im Koran als Ursache für Irreleitung genannt?",
+    "antworten": ["Das Ablehnen der Wahrheit nach Wissen", "Reichtum", "Armut", "Reisen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Als sie abwichen, ließ Allah ihre Herzen abweichen.“ (61:5)"
+  },
+  {
+    "frage": "Welche Tat wird im Hadith als Zeichen eines schwachen Glaubens beschrieben?",
+    "antworten": ["Das Schlechte im Herzen hassen ohne es zu ändern", "Beten", "Fasten", "Spenden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über Stufen des Glaubens. (Sahih Muslim 49)"
+  },
+  {
+    "frage": "Welche Aussage zeigt die Beziehung zwischen Sünde und Herz?",
+    "antworten": ["Jede Sünde hinterlässt einen Fleck im Herzen", "Sünden haben keinen Effekt", "Sünden stärken das Herz", "Sünden sind neutral"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über schwarze Flecken. (Jami at-Tirmidhi 3334)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Ursache für Demütigung beschrieben?",
+    "antworten": ["Sich an das Diesseits klammern", "Fasten", "Gebet", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über Liebe zur Dunya. (Abu Dawud 4297)"
+  },
+  {
+    "frage": "Welche Aussage im Koran zeigt, dass Wissen Verantwortung bringt?",
+    "antworten": ["Diejenigen mit Wissen fürchten Allah am meisten", "Wissen ist egal", "Wissen bringt Reichtum", "Wissen bringt Macht"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Nur die Wissenden fürchten Allah…“ (35:28)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Grund für Härte des Herzens genannt?",
+    "antworten": ["Zu viel lachen", "Gebet", "Fasten", "Spenden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Lacht nicht zu viel…“ (Jami at-Tirmidhi 2305)"
+  },
+  {
+    "frage": "Welche Aussage zeigt die Realität des Diesseits im Vergleich zum Jenseits?",
+    "antworten": ["Das Diesseits ist wenig im Vergleich zum Jenseits", "Das Diesseits ist alles", "Das Diesseits ist ewig", "Das Diesseits ist wichtiger"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Das Leben dieser Welt ist nur wenig…“ (9:38)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Grund für Allahs Zorn genannt?",
+    "antworten": ["Ungerechtigkeit", "Gebet", "Fasten", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith Qudsi über Ungerechtigkeit. (Sahih Muslim 2577)"
+  },
+  {
+    "frage": "Welche Eigenschaft wird im Koran als Ursache für Verlust genannt?",
+    "antworten": ["Das Jenseits vergessen", "Reichtum verlieren", "Zeit verlieren", "Freunde verlieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Sie vergaßen Allah…“ (9:67)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Zeichen von Stolz beschrieben?",
+    "antworten": ["Die Wahrheit ablehnen", "Spenden", "Beten", "Fasten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Definition von Arroganz. (Sahih Muslim 91)"
+  },
+  {
+    "frage": "Welche Aussage zeigt die Bedeutung von Standhaftigkeit?",
+    "antworten": ["Bleib standhaft wie dir befohlen wurde", "Sei flexibel", "Sei ruhig", "Sei schnell"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Sei standhaft…“ (11:112)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Ursache für Führung genannt?",
+    "antworten": ["Ehrlichkeit suchen", "Reichtum", "Macht", "Schlaf"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wahrhaftigkeit führt zur Rechtschaffenheit…“ (Sahih al-Bukhari 6094, Sahih Muslim 2607)"
+  },
+  {
+    "frage": "Welche Eigenschaft wird im Hadith als zerstörerisch beschrieben?",
+    "antworten": ["Geiz", "Geduld", "Dankbarkeit", "Freundlichkeit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über zerstörerische Eigenschaften. (Abu Dawud 1698)"
+  },
+  {
+    "frage": "Welche Aussage zeigt die Wichtigkeit der Zeit im Islam?",
+    "antworten": ["Der Mensch ist im Verlust außer…", "Zeit ist egal", "Zeit ist ewig", "Zeit ist unwichtig"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sure Al-Asr (103:1-3)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Ursache für Segen im Lebensunterhalt genannt?",
+    "antworten": ["Familienbande pflegen", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer möchte, dass sein Rizq erweitert wird…“ (Sahih al-Bukhari 5986, Sahih Muslim 2557)"
+  },
+  {
+    "frage": "Welche Aussage zeigt, dass Prüfungen ein Teil des Glaubens sind?",
+    "antworten": ["Die Menschen werden geprüft, ob sie glauben", "Nur Ungläubige werden geprüft", "Nur Arme werden geprüft", "Niemand wird geprüft"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Meinen die Menschen…“ (29:2)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Ursache für Licht am Tag des Gerichts genannt?",
+    "antworten": ["Wudu richtig machen", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Meine Ummah wird mit leuchtenden Gesichtern kommen…“ (Sahih al-Bukhari 136, Sahih Muslim 246)"
+  },
+  {
+    "frage": "Welche Aussage zeigt, dass Allah gerecht ist?",
+    "antworten": ["Allah tut niemandem Unrecht", "Allah bevorzugt Reiche", "Allah bevorzugt Starke", "Allah bevorzugt Schnelle"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah tut niemandem Unrecht…“ (18:49)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Ursache für Allahs Nähe genannt?",
+    "antworten": ["Sich Allah nähern durch Gehorsam", "Reichtum", "Macht", "Schlaf"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith Qudsi über Nähe. (Sahih al-Bukhari 7405)"
+  },
+  {
+    "frage": "Welche Aussage zeigt die Bedeutung von Dankbarkeit?",
+    "antworten": ["Wenn ihr dankbar seid, werde Ich vermehren", "Dank bringt nichts", "Dank ist optional", "Dank ist selten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sure Ibrahim (14:7)"
+  },
+  {
+    "frage": "Welche Handlung wird im Hadith als Schutz vor dem Feuer genannt?",
+    "antworten": ["Die Zunge bewahren", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadith über Zunge und Feuer. (Jami at-Tirmidhi 2408)"
+  }
+]

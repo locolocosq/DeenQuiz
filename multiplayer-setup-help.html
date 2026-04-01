@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spielerklärung - DeenUp</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <button class="icon-btn theme-toggle" id="theme-toggle" aria-label="Theme"></button>
+
+        <div class="screen active help-screen">
+            <div class="help-top-bar">
+                <button class="icon-btn" type="button" aria-label="Zurück" onclick="goBackStep()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+
+                <div class="help-title-wrap">
+                    <h1 class="help-title">Spiel-Erklärung</h1>
+                    <div class="help-step-count" id="step-count">Schritt 1 von 6</div>
+                </div>
+
+                <button class="icon-btn" type="button" aria-label="Schließen" onclick="askCloseHelp()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="help-card">
+                <div id="step-content"></div>
+
+                <div class="progress-dots" id="progress-dots"></div>
+
+                <div class="help-actions">
+                    <button id="back-bottom" class="btn" type="button" onclick="goBackStep()">Zurück</button>
+                    <button id="next-bottom" class="btn btn-primary" type="button" onclick="goNextStep()">Weiter</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="help-modal-overlay" id="close-modal">
+        <div class="help-modal">
+            <h3>Erklärung wirklich beenden?</h3>
+            <p>
+                Wenn du jetzt schließt, wird die Erklärung beendet.
+                Du kannst sie später wieder über das Fragezeichen öffnen.
+            </p>
+            <div class="help-modal-actions">
+                <button class="btn" type="button" onclick="closeHelpModal()">Nein</button>
+                <button class="btn btn-primary" type="button" onclick="leaveHelp()">Ja, beenden</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./theme.js"></script>
+    <script>
+        const steps = [
+            {
+                title: "Wer ist dran und wie läuft die Reihenfolge?",
+                text: "Es spielt immer nur eine Person gleichzeitig. Oben wird angezeigt, wer gerade dran ist. Danach kommt der nächste Spieler. Es wird also immer reihum gespielt.",
+                note: "Beispiel: Amina beginnt, danach kommt Yusuf, danach Maryam und danach wieder Amina.",
+                example: `
+                    <div class="example-box">
+                        <div class="example-title">Beispiel</div>
+                        <div class="demo-turn-title">Amina ist dran</div>
+
+                        <div class="demo-list">
+                            <div class="demo-row active">
+                                <div class="demo-dot demo-color-1"></div>
+                                <div class="demo-row-text">
+                                    <div class="demo-row-name">Amina</div>
+                                    <div class="demo-row-sub">jetzt dran</div>
+                                </div>
+                            </div>
+
+                            <div class="demo-row">
+                                <div class="demo-dot demo-color-2"></div>
+                                <div class="demo-row-text">
+                                    <div class="demo-row-name">Yusuf</div>
+                                    <div class="demo-row-sub">danach dran</div>
+                                </div>
+                            </div>
+
+                            <div class="demo-row">
+                                <div class="demo-dot demo-color-3"></div>
+                                <div class="demo-row-text">
+                                    <div class="demo-row-name">Maryam</div>
+                                    <div class="demo-row-sub">danach dran</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="demo-inline-order">Amina → Yusuf → Maryam → Amina</div>
+                    </div>
+                `
+            },
+            {
+                title: "Wie gewinnt man?",
+                text: "Das Ziel ist, 30 Punkte oder mehr zu erreichen. Sobald ein Spieler 30 Punkte erreicht, ist das Ziel geschafft. Danach wird die Schlussrunde noch zu Ende gespielt, damit die anderen fair noch ihren letzten Zug machen können.",
+                note: "Am Ende gewinnt der Spieler mit den meisten Punkten.",
+                example: `
+                    <div class="example-box">
+                        <div class="example-title">Beispiel</div>
+
+                        <div class="goal-box">
+                            <div class="goal-number">30</div>
+                            <div class="goal-text">Punkte sind das Spielziel</div>
+                        </div>
+
+                        <div class="demo-list">
+                            <div class="demo-row">
+                                <div class="demo-dot demo-color-1"></div>
+                                <div class="demo-row-text">
+                                    <div class="demo-row-name">Amina</div>
+                                    <div class="demo-row-sub">24 Punkte</div>
+                                </div>
+                            </div>
+
+                            <div class="demo-row active">
+                                <div class="demo-dot demo-color-2"></div>
+                                <div class="demo-row-text">
+                                    <div class="demo-row-name">Yusuf</div>
+                                    <div class="demo-row-sub">30 Punkte erreicht</div>
+                                </div>
+                            </div>
+
+                            <div class="demo-row">
+                                <div class="demo-dot demo-color-3"></div>
+                                <div class="demo-row-text">
+                                    <div class="demo-row-name">Maryam</div>
+                                    <div class="demo-row-sub">bekommt noch ihre letzte faire Runde</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "Wie viele Punkte bekommt oder verliert man?",
+                text: "Vor der Frage wird eine Schwierigkeit gewählt. Je schwerer die Stufe ist, desto mehr Punkte kann man bekommen. Bei einer falschen Antwort oder wenn die Zeit abläuft, verliert man je nach Stufe Punkte.",
+                note: "Punkte können dabei nie unter 0 fallen.",
+                example: `
+                    <div class="example-box">
+                        <div class="example-title">Punkteregeln</div>
+
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <span>Einsteiger-Niveau</span>
+                                <strong>+1 / -0</strong>
+                            </div>
+
+                            <div class="rule-item">
+                                <span>Schüler-Niveau</span>
+                                <strong>+2 / -1</strong>
+                            </div>
+
+                            <div class="rule-item">
+                                <span>Imam-Niveau</span>
+                                <strong>+3 / -1</strong>
+                            </div>
+
+                            <div class="rule-item">
+                                <span>Gelehrten-Niveau</span>
+                                <strong>+4 / -2</strong>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "Was passiert bei 20 Punkten?",
+                text: "Sobald ein Spieler 20 Punkte oder mehr hat, bekommt er eine Krone. Diese Krone bedeutet: Dieser Spieler kann bei einer Sonderaktion ausgewählt werden.",
+                note: "Nicht jeder darf diese Sonderaktion benutzen. Dafür gibt es feste Bedingungen.",
+                example: `
+                    <div class="example-box">
+                        <div class="example-title">Beispiel mit Krone</div>
+
+                        <div class="crowns-grid">
+                            <div class="crown-card">
+                                <div class="crown-points">18</div>
+                                <div class="crown-name">Amina</div>
+                                <div class="crown-sub">noch keine Krone</div>
+                            </div>
+
+                            <div class="crown-card">
+                                <div class="crown-points">20 👑</div>
+                                <div class="crown-name">Yusuf</div>
+                                <div class="crown-sub">kann Ziel einer Sonderaktion sein</div>
+                            </div>
+
+                            <div class="crown-card">
+                                <div class="crown-points">25 👑</div>
+                                <div class="crown-name">Maryam</div>
+                                <div class="crown-sub">kann auch gewählt werden</div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "Wer darf die Sonderaktion nutzen?",
+                text: "Die Sonderaktion darf nur der Spieler benutzen, der gerade richtig geantwortet hat und vor dieser Antwort noch unter 20 Punkten lag. Außerdem ist sie nicht auf Einsteiger-Niveau möglich. Zusätzlich muss mindestens ein anderer Spieler schon 20 oder mehr Punkte haben.",
+                note: "Die Sonderaktion ist also nur bei Schüler, Imam und Gelehrten möglich.",
+                example: `
+                    <div class="example-box">
+                        <div class="example-title">Nur wenn alles stimmt</div>
+
+                        <div class="special-conditions">
+                            <div class="condition-item">Der aktuelle Spieler hat richtig geantwortet.</div>
+                            <div class="condition-item">Der aktuelle Spieler war vor der Antwort noch unter 20 Punkten.</div>
+                            <div class="condition-item">Die Frage war nicht auf Einsteiger-Niveau.</div>
+                            <div class="condition-item">Mindestens ein anderer Spieler hat schon 20 oder mehr Punkte.</div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "Was macht die Sonderaktion genau?",
+                text: "Wenn die Sonderaktion erlaubt ist, kann der aktuelle Spieler einen Spieler mit Krone auswählen und ihm Punkte abziehen. Oder er nimmt stattdessen selbst einen Bonus, je nach Schwierigkeit.",
+                note: "Nur Spieler mit 20 oder mehr Punkten können Punkte abgezogen bekommen.",
+                example: `
+                    <div class="example-box">
+                        <div class="example-title">Wirkung nach Schwierigkeit</div>
+
+                        <div class="special-result-list">
+                            <div class="special-result-item">
+                                <h4>Schüler-Niveau</h4>
+                                <p>1 Punkt bei einem Spieler mit Krone abziehen oder ohne Extra-Bonus weitermachen.</p>
+                            </div>
+
+                            <div class="special-result-item">
+                                <h4>Imam-Niveau</h4>
+                                <p>2 Punkte bei einem Spieler mit Krone abziehen oder selbst 2 Zusatzpunkte bekommen.</p>
+                            </div>
+
+                            <div class="special-result-item">
+                                <h4>Gelehrten-Niveau</h4>
+                                <p>3 Punkte bei einem Spieler mit Krone abziehen oder selbst 3 Zusatzpunkte bekommen.</p>
+                            </div>
+                        </div>
+                    </div>
+                `
+            }
+        ];
+
+        let currentStep = 0;
+
+        function renderStep() {
+            const step = steps[currentStep];
+            const content = document.getElementById("step-content");
+            const stepCount = document.getElementById("step-count");
+            const backButton = document.getElementById("back-bottom");
+            const nextButton = document.getElementById("next-bottom");
+            const dots = document.getElementById("progress-dots");
+
+            stepCount.textContent = `Schritt ${currentStep + 1} von ${steps.length}`;
+
+            content.innerHTML = `
+                <div class="help-badge">Erklärung ${currentStep + 1}/${steps.length}</div>
+                <div class="help-heading">${step.title}</div>
+                <div class="help-text">${step.text}</div>
+                <div class="help-note">${step.note}</div>
+                ${step.example}
+            `;
+
+            dots.innerHTML = "";
+            for (let i = 0; i < steps.length; i++) {
+                const dot = document.createElement("div");
+                dot.className = "progress-dot" + (i === currentStep ? " active" : "");
+                dots.appendChild(dot);
+            }
+
+            backButton.style.visibility = currentStep === 0 ? "hidden" : "visible";
+            nextButton.textContent = currentStep === steps.length - 1 ? "Los gehts!" : "Weiter";
+        }
+
+        function goNextStep() {
+            if (currentStep < steps.length - 1) {
+                currentStep++;
+                renderStep();
+                return;
+            }
+
+            window.location.href = "./multiplayer-setup.html";
+        }
+
+        function goBackStep() {
+            if (currentStep === 0) {
+                window.location.href = "./multiplayer-setup.html";
+                return;
+            }
+
+            currentStep--;
+            renderStep();
+        }
+
+        function askCloseHelp() {
+            document.getElementById("close-modal").classList.add("open");
+        }
+
+        function closeHelpModal() {
+            document.getElementById("close-modal").classList.remove("open");
+        }
+
+        function leaveHelp() {
+            window.location.href = "./multiplayer-setup.html";
+        }
+
+        document.getElementById("close-modal").addEventListener("click", function(event) {
+            if (event.target.id === "close-modal") {
+                closeHelpModal();
+            }
+        });
+
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "ArrowRight") {
+                goNextStep();
+            }
+
+            if (event.key === "ArrowLeft") {
+                goBackStep();
+            }
+
+            if (event.key === "Escape") {
+                if (document.getElementById("close-modal").classList.contains("open")) {
+                    closeHelpModal();
+                } else {
+                    askCloseHelp();
+                }
+            }
+        });
+
+        renderStep();
+    </script>
+</body>
+</html>

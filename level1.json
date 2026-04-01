@@ -1,0 +1,728 @@
+[
+  {
+    "frage": "Wie viele Suren hat der Koran?",
+    "antworten": ["114", "100", "120", "99"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Koran besteht aus 114 Suren. Dies ist unter Muslimen Konsens."
+  },
+  {
+    "frage": "In welcher Sprache wurde der Koran offenbart?",
+    "antworten": ["Arabisch", "Deutsch", "Persisch", "Türkisch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wir haben ihn als arabischen Koran hinabgesandt.“ (Sure Yusuf 12:2)"
+  },
+  {
+    "frage": "Wie heißt das heilige Buch im Islam?",
+    "antworten": ["Koran", "Bibel", "Tora", "Veden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das heilige Buch im Islam ist der Koran, die Offenbarung Allahs."
+  },
+  {
+    "frage": "Wie viele Säulen hat der Islam?",
+    "antworten": ["5", "3", "7", "10"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet sagte: „Der Islam wurde auf fünf Säulen aufgebaut.“ (Sahih al-Bukhari, Sahih Muslim)"
+  },
+  {
+    "frage": "Wie viele tägliche Pflichtgebete gibt es?",
+    "antworten": ["5", "3", "1", "7"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die fünf täglichen Gebete sind Pflicht für Muslime. (Sahih al-Bukhari, Sahih Muslim)"
+  },
+  {
+    "frage": "Wie heißt der Fastenmonat im Islam?",
+    "antworten": ["Ramadan", "Safar", "Rajab", "Dhul-Hijjah"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„O die ihr glaubt, euch ist das Fasten vorgeschrieben…“ (Sure al-Baqara 2:183)"
+  },
+  {
+    "frage": "In welche Richtung beten Muslime?",
+    "antworten": ["Mekka", "Jerusalem", "Rom", "Istanbul"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„So wende dein Gesicht zur geschützten Moschee.“ (Sure al-Baqara 2:144)"
+  },
+  {
+    "frage": "Wie heißt das Gebetshaus der Muslime?",
+    "antworten": ["Moschee", "Kirche", "Synagoge", "Tempel"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Moscheen sind Orte, an denen Allah gedacht wird. (Sure an-Nur 24:36)"
+  },
+  {
+    "frage": "Wie heißt die große Pilgerfahrt nach Mekka?",
+    "antworten": ["Hadsch", "Umrah", "Zakat", "Salat"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Und Allah steht es den Menschen gegenüber zu, dass sie die Pilgerfahrt unternehmen…“ (Sure Aal Imran 3:97)"
+  },
+  {
+    "frage": "Wie heißt die Pflichtabgabe im Islam?",
+    "antworten": ["Zakat", "Salat", "Hadsch", "Sawm"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Und verrichtet das Gebet und entrichtet die Zakat.“ (Sure al-Baqara 2:43)"
+  },
+  {
+    "frage": "Wer ist der letzte Prophet im Islam?",
+    "antworten": ["Muhammad", "Jesus", "Moses", "Abraham"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Muhammad ist der Gesandte Allahs und das Siegel der Propheten.“ (Sure al-Ahzab 33:40)"
+  },
+  {
+    "frage": "Wie heißt Gott im Islam?",
+    "antworten": ["Allah", "Zeus", "Brahma", "Odin"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Sprich: Er ist Allah, der Eine.“ (Sure al-Ikhlas 112:1)"
+  },
+  {
+    "frage": "Wie viele Juz hat der Koran?",
+    "antworten": ["30", "20", "10", "40"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Koran ist in 30 Teile (Juz) eingeteilt, was unter Gelehrten bekannt ist."
+  },
+  {
+    "frage": "Welche Sure ist die erste im Koran?",
+    "antworten": ["Al-Fatiha", "Al-Baqara", "Yasin", "An-Nas"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Fatiha ist die erste Sure und wird im Gebet rezitiert."
+  },
+  {
+    "frage": "Welche Sure ist die letzte im Koran?",
+    "antworten": ["An-Nas", "Al-Falaq", "Al-Ikhlas", "Yasin"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "An-Nas ist die letzte Sure im Koran (Sure 114)."
+  },
+  {
+    "frage": "Wer überbrachte die Offenbarung an den Propheten?",
+    "antworten": ["Engel Gabriel", "Ein Mensch", "Ein König", "Ein Tier"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Der Vertrauenswürdige Geist hat ihn herabgebracht.“ (Sure ash-Shu'ara 26:193)"
+  },
+  {
+    "frage": "Wie heißt das Glaubensbekenntnis im Islam?",
+    "antworten": ["Schahada", "Zakat", "Salat", "Hadsch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Schahada ist eine der fünf Säulen des Islam. (Hadith in Bukhari & Muslim)"
+  },
+  {
+    "frage": "Was ist die Kaaba?",
+    "antworten": ["Ein Gebäude in Mekka", "Ein Berg", "Ein Buch", "Ein Fluss"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Kaaba ist das erste Haus, das für die Anbetung errichtet wurde. (Sure Aal Imran 3:96)"
+  },
+  {
+    "frage": "Wo liegt Mekka?",
+    "antworten": ["Saudi-Arabien", "Ägypten", "Türkei", "Indien"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Mekka liegt im heutigen Saudi-Arabien."
+  },
+  {
+    "frage": "Wie viele Tage dauert der Ramadan normalerweise?",
+    "antworten": ["29 oder 30", "10", "15", "40"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet sagte, der Monat ist 29 oder 30 Tage. (Sahih al-Bukhari)"
+  },
+  {
+    "frage": "Wie grüßen sich Muslime?",
+    "antworten": ["As-salamu alaikum", "Hallo", "Ciao", "Hey"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet sagte: „Verbreitet den Salam unter euch.“ (Sahih Muslim)"
+  },
+  {
+    "frage": "Was bedeutet „Islam“ ungefähr?",
+    "antworten": ["Hingabe an Gott", "Krieg", "Reichtum", "Macht"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Islam bedeutet Hingabe und Unterwerfung gegenüber Allah."
+  },
+  {
+    "frage": "Wie heißt das Freitagsgebet?",
+    "antworten": ["Jumu'ah", "Fajr", "Maghrib", "Isha"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wenn zum Gebet am Freitag gerufen wird…“ (Sure al-Jumu'ah 62:9)"
+  },
+  {
+    "frage": "Was ist Sawm?",
+    "antworten": ["Fasten", "Gebet", "Spende", "Pilgerfahrt"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sawm bedeutet Fasten im Monat Ramadan."
+  },
+  {
+    "frage": "Was ist Salat?",
+    "antworten": ["Gebet", "Fasten", "Spende", "Reise"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Salat ist das verpflichtende Gebet im Islam."
+  },
+  {
+    "frage": "Was ist Zakat?",
+    "antworten": ["Pflichtspende", "Gebet", "Fasten", "Pilgerfahrt"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Zakat ist eine Pflichtabgabe für Bedürftige. (Sure at-Tawba 9:60)"
+  },
+  {
+    "frage": "Was ist Hadsch?",
+    "antworten": ["Pilgerfahrt nach Mekka", "Gebet", "Fasten", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hadsch ist die Pilgerfahrt nach Mekka. (Sure 3:97)"
+  },
+  {
+    "frage": "Wie heißt die Auswanderung des Propheten nach Medina?",
+    "antworten": ["Hidschra", "Hadsch", "Ramadan", "Zakat"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Auswanderung wird Hidschra genannt und markiert den Beginn des islamischen Kalenders."
+  },
+  {
+    "frage": "Wie heißt das Fest nach dem Ramadan?",
+    "antworten": ["Eid al-Fitr", "Eid al-Adha", "Jumu'ah", "Laylat al-Qadr"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Eid al-Fitr wird nach dem Fastenmonat gefeiert."
+  },
+  {
+    "frage": "Wie heißt das Opferfest?",
+    "antworten": ["Eid al-Adha", "Eid al-Fitr", "Ramadan", "Jumu'ah"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Eid al-Adha erinnert an die Bereitschaft Ibrahims (Abraham), seinen Sohn zu opfern."
+  },
+  {
+    "frage": "Wie viele Monate hat ein islamisches Jahr?",
+    "antworten": ["12", "10", "6", "24"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Gewiss, die Anzahl der Monate bei Allah ist zwölf Monate…“ (Sure at-Tawba 9:36)"
+  },
+  {
+    "frage": "Wie heißt der erste Monat im islamischen Kalender?",
+    "antworten": ["Muharram", "Ramadan", "Safar", "Rajab"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Muharram ist der erste Monat des islamischen Kalenders."
+  },
+  {
+    "frage": "Wie heißt der letzte Monat im islamischen Kalender?",
+    "antworten": ["Dhul-Hijjah", "Ramadan", "Safar", "Rabi al-Awwal"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhul-Hijjah ist der zwölfte Monat und enthält die Hadsch."
+  },
+  {
+    "frage": "Wie nennt man das Morgengebet?",
+    "antworten": ["Fajr", "Maghrib", "Isha", "Asr"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Fajr ist das Gebet vor Sonnenaufgang."
+  },
+  {
+    "frage": "Wie heißt das Abendgebet nach Sonnenuntergang?",
+    "antworten": ["Maghrib", "Fajr", "Dhuhr", "Asr"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Maghrib wird direkt nach Sonnenuntergang verrichtet."
+  },
+  {
+    "frage": "Wie heißt das Nachtgebet?",
+    "antworten": ["Isha", "Fajr", "Asr", "Dhuhr"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Isha ist das letzte der fünf täglichen Pflichtgebete."
+  },
+  {
+    "frage": "Wie heißt das Mittagsgebet?",
+    "antworten": ["Dhuhr", "Fajr", "Maghrib", "Isha"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhuhr wird nach dem Sonnenhöchststand gebetet."
+  },
+  {
+    "frage": "Wie heißt das Nachmittagsgebet?",
+    "antworten": ["Asr", "Fajr", "Maghrib", "Isha"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Asr ist das Gebet am Nachmittag."
+  },
+  {
+    "frage": "Wie viele Rakʿa hat das Fajr-Gebet (Pflicht)?",
+    "antworten": ["2", "4", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Pflichtgebet Fajr besteht aus 2 Rakʿa. (Sahih al-Bukhari)"
+  },
+  {
+    "frage": "Wie viele Rakʿa hat das Dhuhr-Gebet (Pflicht)?",
+    "antworten": ["4", "2", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhuhr besteht aus 4 Pflicht-Rakʿa. (Sahih Muslim)"
+  },
+  {
+    "frage": "Wie viele Rakʿa hat das Asr-Gebet (Pflicht)?",
+    "antworten": ["4", "2", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Asr besteht aus 4 Pflicht-Rakʿa."
+  },
+  {
+    "frage": "Wie viele Rakʿa hat das Maghrib-Gebet (Pflicht)?",
+    "antworten": ["3", "2", "4", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Maghrib besteht aus 3 Pflicht-Rakʿa."
+  },
+  {
+    "frage": "Wie viele Rakʿa hat das Isha-Gebet (Pflicht)?",
+    "antworten": ["4", "2", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Isha besteht aus 4 Pflicht-Rakʿa."
+  },
+  {
+    "frage": "Wie heißt der Gebetsruf?",
+    "antworten": ["Adhan", "Iqama", "Dua", "Dhikr"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Gebetsruf wird Adhan genannt."
+  },
+  {
+    "frage": "Wie heißt das zweite Signal zum Gebetsbeginn?",
+    "antworten": ["Iqama", "Adhan", "Dua", "Salam"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Iqama wird vor dem Beginn des Gebets gesprochen."
+  },
+  {
+    "frage": "Wie heißt das kurze Bittgebet im Islam?",
+    "antworten": ["Dua", "Salat", "Zakat", "Hadsch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dua ist ein persönliches Bittgebet."
+  },
+  {
+    "frage": "Wie nennt man das Gedenken an Allah?",
+    "antworten": ["Dhikr", "Hadsch", "Zakat", "Sawm"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Gedenkt Meiner, so gedenke Ich eurer.“ (Sure al-Baqara 2:152)"
+  },
+  {
+    "frage": "Was sagt man am Ende des Gebets?",
+    "antworten": ["Salam", "Allahu Akbar", "Amin", "Subhanallah"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Gebet wird mit dem Salam beendet."
+  },
+  {
+    "frage": "Wie beginnt man viele Handlungen im Islam?",
+    "antworten": ["Mit Bismillah", "Mit Salam", "Mit Dua", "Mit Adhan"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Im Namen Allahs…“ wird vor vielen Dingen gesagt."
+  },
+  {
+    "frage": "Was bedeutet „Allahu Akbar“?",
+    "antworten": ["Allah ist der Größte", "Allah ist schnell", "Allah ist fern", "Allah ist neu"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allahu Akbar bedeutet: Allah ist größer als alles."
+  },
+  {
+    "frage": "Was bedeutet „Alhamdulillah“?",
+    "antworten": ["Alles Lob gebührt Allah", "Allah ist groß", "Bitte", "Danke dir"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Alhamdulillah bedeutet Lob und Dank an Allah."
+  },
+  {
+    "frage": "Was bedeutet „Subhanallah“?",
+    "antworten": ["Gepriesen sei Allah", "Allah ist groß", "Danke", "Bitte"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Subhanallah bedeutet: Allah ist frei von Mängeln."
+  },
+  {
+    "frage": "Wie nennt man die Engel im Islam?",
+    "antworten": ["Malaika", "Jinn", "Menschen", "Propheten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Engel werden Malaika genannt. (Sure 35:1)"
+  },
+  {
+    "frage": "Woraus wurden Engel erschaffen?",
+    "antworten": ["Licht", "Feuer", "Erde", "Wasser"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet sagte, Engel wurden aus Licht erschaffen. (Sahih Muslim)"
+  },
+  {
+    "frage": "Woraus wurden Menschen erschaffen?",
+    "antworten": ["Erde", "Licht", "Feuer", "Wind"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wir erschufen den Menschen aus Erde…“ (Sure 23:12)"
+  },
+  {
+    "frage": "Woraus wurden Jinn erschaffen?",
+    "antworten": ["Feuer", "Licht", "Erde", "Wasser"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Und die Jinn erschuf Er aus rauchlosem Feuer.“ (Sure 55:15)"
+  },
+  {
+    "frage": "Wie heißt das Paradies im Islam?",
+    "antworten": ["Jannah", "Jahannam", "Dunya", "Barzakh"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Paradies wird Jannah genannt."
+  },
+  {
+    "frage": "Wie heißt die Hölle im Islam?",
+    "antworten": ["Jahannam", "Jannah", "Dunya", "Arsh"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Hölle wird Jahannam genannt."
+  },
+  {
+    "frage": "Wie nennt man das Diesseits im Islam?",
+    "antworten": ["Dunya", "Akhira", "Jannah", "Barzakh"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dunya bezeichnet das weltliche Leben."
+  },
+  {
+    "frage": "Wie nennt man das Jenseits?",
+    "antworten": ["Akhira", "Dunya", "Jannah", "Arsh"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Akhira ist das Leben nach dem Tod."
+  },
+  {
+    "frage": "Wie viele Buchstaben hat das arabische Alphabet ungefähr?",
+    "antworten": ["28", "26", "30", "24"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das arabische Alphabet besteht aus 28 Buchstaben."
+  },
+  {
+    "frage": "Wie heißt der Prophet, der im Bauch eines Fisches war?",
+    "antworten": ["Yunus", "Musa", "Isa", "Nuh"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet Yunus wurde vom Fisch verschluckt. (Sure 37:142)"
+  },
+  {
+    "frage": "Wie heißt der erste Mensch im Islam?",
+    "antworten": ["Adam", "Nuh", "Ibrahim", "Musa"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Adam ist der erste Mensch. (Sure 2:31)"
+  },
+  {
+    "frage": "Wie heißt die Frau von Adam?",
+    "antworten": ["Hawwa", "Maryam", "Aisha", "Khadija"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hawwa (Eva) ist die Frau von Adam."
+  },
+  {
+    "frage": "Wie heißt der Prophet, der die Arche baute?",
+    "antworten": ["Nuh", "Ibrahim", "Musa", "Isa"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet Nuh baute die Arche. (Sure 11:37)"
+  },
+  {
+    "frage": "Wie heißt der Prophet, der das Meer teilte?",
+    "antworten": ["Musa", "Isa", "Yusuf", "Dawud"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah teilte das Meer für Musa. (Sure 26:63)"
+  },
+  {
+    "frage": "Wie heißt der Prophet Jesus im Islam?",
+    "antworten": ["Isa", "Yahya", "Yusuf", "Ibrahim"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Jesus wird im Islam Isa genannt. (Sure 3:45)"
+  },
+  {
+    "frage": "Wie heißt die Mutter von Isa?",
+    "antworten": ["Maryam", "Hawwa", "Aisha", "Fatima"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Maryam ist die Mutter von Isa. (Sure 19)"
+  },
+  {
+    "frage": "Wie heißt der Prophet Abraham im Islam?",
+    "antworten": ["Ibrahim", "Ismail", "Ishaq", "Yaqub"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Abraham wird Ibrahim genannt. (Sure 2:124)"
+  },
+  {
+    "frage": "Wie heißt der Sohn von Ibrahim, der mit ihm die Kaaba baute?",
+    "antworten": ["Ismail", "Ishaq", "Yusuf", "Yahya"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ibrahim und Ismail bauten die Kaaba. (Sure 2:127)"
+  },
+  {
+    "frage": "Wie heißt der Prophet Yusuf im Deutschen?",
+    "antworten": ["Josef", "Jonas", "Moses", "David"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Yusuf entspricht Josef."
+  },
+  {
+    "frage": "Wie heißt der Prophet Dawud im Deutschen?",
+    "antworten": ["David", "Daniel", "Jonas", "Aaron"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dawud entspricht David."
+  },
+  {
+    "frage": "Wie heißt der Engel, der die Offenbarung brachte?",
+    "antworten": ["Jibril", "Mikail", "Israfil", "Malik"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Jibril brachte die Offenbarung. (Sure 2:97)"
+  },
+  {
+    "frage": "Wie heißt der Engel des Regens?",
+    "antworten": ["Mikail", "Jibril", "Israfil", "Azrail"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Mikail ist mit Versorgung wie Regen beauftragt."
+  },
+  {
+    "frage": "Wie heißt der Engel, der das Horn bläst?",
+    "antworten": ["Israfil", "Jibril", "Mikail", "Malik"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Israfil wird das Horn am Tag der Auferstehung blasen."
+  },
+  {
+    "frage": "Wie heißt der Engel des Todes?",
+    "antworten": ["Malak al-Maut", "Jibril", "Mikail", "Israfil"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Engel des Todes wird Malak al-Maut genannt. (Sure 32:11)"
+  },
+  {
+    "frage": "Wie heißt die Nacht, in der der Koran offenbart wurde?",
+    "antworten": ["Laylat al-Qadr", "Laylat al-Miraj", "Laylat al-Barat", "Laylat al-Eid"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wir haben ihn in der Nacht der Bestimmung hinabgesandt.“ (Sure 97:1)"
+  },
+  {
+    "frage": "Wie heißt die Reise des Propheten in den Himmel?",
+    "antworten": ["Isra und Mi'raj", "Hadsch", "Hidschra", "Umrah"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Nachtreise wird Isra und Mi'raj genannt. (Sure 17:1)"
+  },
+  {
+    "frage": "Wie viele Himmel gibt es im Islam?",
+    "antworten": ["7", "5", "3", "10"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Er erschuf sieben Himmel.“ (Sure 67:3)"
+  },
+  {
+    "frage": "Wie viele Erdebenen werden im Koran erwähnt?",
+    "antworten": ["7", "1", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Und von der Erde ihresgleichen.“ (Sure 65:12)"
+  },
+  {
+    "frage": "Wie viele Propheten werden im Koran namentlich erwähnt?",
+    "antworten": ["25", "10", "50", "100"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "25 Propheten werden im Koran namentlich erwähnt."
+  },
+  {
+    "frage": "Wie viele Tage erschuf Allah die Himmel und die Erde?",
+    "antworten": ["6", "7", "3", "10"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Euer Herr ist Allah, der die Himmel und die Erde in sechs Tagen erschuf.“ (Sure 7:54)"
+  },
+  {
+    "frage": "Was sagt man nach dem Niesen?",
+    "antworten": ["Alhamdulillah", "Allahu Akbar", "Subhanallah", "Amin"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet lehrte, nach dem Niesen Alhamdulillah zu sagen. (Sahih Bukhari)"
+  },
+  {
+    "frage": "Was sagt man vor dem Essen?",
+    "antworten": ["Bismillah", "Alhamdulillah", "Subhanallah", "Salam"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet sagte: „Wenn einer von euch isst, soll er Bismillah sagen.“ (Sahih Muslim)"
+  },
+  {
+    "frage": "Was sagt man nach dem Essen?",
+    "antworten": ["Alhamdulillah", "Allahu Akbar", "Subhanallah", "Salam"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Man dankt Allah nach dem Essen mit Alhamdulillah."
+  },
+  {
+    "frage": "Wie beginnt man eine Sure (meistens)?",
+    "antworten": ["Bismillah", "Alhamdulillah", "Allahu Akbar", "Amin"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Fast jede Sure beginnt mit „Bismillah…“"
+  },
+  {
+    "frage": "Wie viele Verse hat die Sure Al-Fatiha?",
+    "antworten": ["7", "5", "10", "3"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Fatiha besteht aus 7 Versen. (Sahih Bukhari)"
+  },
+  {
+    "frage": "Welche Sure ist die längste im Koran?",
+    "antworten": ["Al-Baqara", "Yasin", "Al-Ikhlas", "An-Nas"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Baqara ist die längste Sure."
+  },
+  {
+    "frage": "Welche Sure ist die kürzeste?",
+    "antworten": ["Al-Kawthar", "Al-Fatiha", "An-Nas", "Yasin"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Kawthar ist die kürzeste Sure."
+  },
+  {
+    "frage": "Wie viele Verse hat die längste Sure ungefähr?",
+    "antworten": ["286", "100", "50", "500"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Baqara hat 286 Verse."
+  },
+  {
+    "frage": "Wie nennt man das Pflichtgebet im Islam?",
+    "antworten": ["Salat", "Dua", "Dhikr", "Hadsch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Pflichtgebet wird Salat genannt und ist eine der fünf Säulen."
+  },
+  {
+    "frage": "Wie viele Gebetszeiten gibt es pro Tag?",
+    "antworten": ["5", "4", "3", "6"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Muslime beten fünfmal täglich. (Sahih Bukhari, Sahih Muslim)"
+  },
+  {
+    "frage": "Wie heißt das erste Gebet des Tages?",
+    "antworten": ["Fajr", "Maghrib", "Isha", "Asr"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Fajr ist das Morgengebet vor Sonnenaufgang."
+  },
+  {
+    "frage": "Wie heißt das letzte Gebet des Tages?",
+    "antworten": ["Isha", "Fajr", "Dhuhr", "Asr"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Isha ist das Nachtgebet."
+  },
+  {
+    "frage": "Wie heißt die kleine Pilgerfahrt?",
+    "antworten": ["Umrah", "Hadsch", "Zakat", "Salat"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die kleinere Pilgerfahrt wird Umrah genannt."
+  },
+  {
+    "frage": "Wie viele Pflicht-Rakʿa hat Maghrib?",
+    "antworten": ["3", "2", "4", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Maghrib besteht aus 3 Pflicht-Rakʿa."
+  },
+  {
+    "frage": "Wie viele Pflicht-Rakʿa hat Isha?",
+    "antworten": ["4", "2", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Isha besteht aus 4 Pflicht-Rakʿa."
+  },
+  {
+    "frage": "Wie viele Pflicht-Rakʿa hat Asr?",
+    "antworten": ["4", "2", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Asr besteht aus 4 Pflicht-Rakʿa."
+  },
+  {
+    "frage": "Wie viele Pflicht-Rakʿa hat Dhuhr?",
+    "antworten": ["4", "2", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhuhr besteht aus 4 Pflicht-Rakʿa."
+  },
+  {
+    "frage": "Wie viele Pflicht-Rakʿa hat Fajr?",
+    "antworten": ["2", "4", "3", "5"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Fajr besteht aus 2 Pflicht-Rakʿa."
+  },
+  {
+    "frage": "Was sagt man nach dem Gebet oft?",
+    "antworten": ["Dhikr", "Adhan", "Iqama", "Takbir"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhikr ist das Gedenken an Allah nach dem Gebet. (Sure 4:103)"
+  },
+  {
+    "frage": "Wie beginnt man das Gebet?",
+    "antworten": ["Allahu Akbar", "Bismillah", "Amin", "Salam"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Gebet beginnt mit dem Takbir „Allahu Akbar“."
+  },
+  {
+    "frage": "Wie beendet man das Gebet?",
+    "antworten": ["Salam", "Allahu Akbar", "Amin", "Subhanallah"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Gebet endet mit dem Salam."
+  },
+  {
+    "frage": "Was bedeutet „Salam“?",
+    "antworten": ["Frieden", "Krieg", "Macht", "Reichtum"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Salam bedeutet Frieden."
+  },
+  {
+    "frage": "Was bedeutet „Rahman“?",
+    "antworten": ["Der Allerbarmer", "Der Starke", "Der Schnelle", "Der Große"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ar-Rahman ist einer der Namen Allahs und bedeutet der Allerbarmer."
+  },
+  {
+    "frage": "Was bedeutet „Rahim“?",
+    "antworten": ["Der Barmherzige", "Der Reiche", "Der Schnelle", "Der König"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ar-Rahim bedeutet der Barmherzige."
+  },
+  {
+    "frage": "Wie viele Namen Allahs sind bekannt (bekannteste Zahl)?",
+    "antworten": ["99", "50", "1000", "10"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet erwähnte 99 Namen Allahs. (Sahih Bukhari, Sahih Muslim)"
+  },
+  {
+    "frage": "Wie heißt das Paradies im Arabischen?",
+    "antworten": ["Jannah", "Jahannam", "Dunya", "Barzakh"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Paradies wird Jannah genannt."
+  },
+  {
+    "frage": "Wie heißt die Hölle im Arabischen?",
+    "antworten": ["Jahannam", "Jannah", "Dunya", "Arsh"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Hölle wird Jahannam genannt."
+  },
+  {
+    "frage": "Wie heißt das Leben nach dem Tod?",
+    "antworten": ["Akhira", "Dunya", "Jannah", "Barzakh"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Akhira ist das Jenseits."
+  },
+  {
+    "frage": "Wie nennt man das Grabesleben?",
+    "antworten": ["Barzakh", "Akhira", "Dunya", "Jannah"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Barzakh ist die Phase zwischen Tod und Auferstehung."
+  },
+  {
+    "frage": "Wie heißt der Tag des Gerichts?",
+    "antworten": ["Yawm al-Qiyamah", "Laylat al-Qadr", "Eid", "Hadsch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Tag des Gerichts wird Yawm al-Qiyamah genannt."
+  },
+  {
+    "frage": "Wer erschuf die Menschen laut Islam?",
+    "antworten": ["Allah", "Engel", "Natur", "Zufall"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah ist der Schöpfer von allem. (Sure 39:62)"
+  },
+  {
+    "frage": "Was ist der Koran?",
+    "antworten": ["Offenbarung Allahs", "Geschichte", "Gedicht", "Roman"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Koran ist die Offenbarung Allahs."
+  },
+  {
+    "frage": "Wer hat den Koran empfangen?",
+    "antworten": ["Muhammad", "Isa", "Musa", "Ibrahim"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet Muhammad erhielt den Koran. (Sure 53:4)"
+  },
+  {
+    "frage": "Wie nennt man jemanden, der den ganzen Koran auswendig kann?",
+    "antworten": ["Hafiz", "Imam", "Scheich", "Mufti"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Eine Person, die den Koran auswendig kann, wird Hafiz genannt."
+  },
+  {
+    "frage": "Wie heißt die Sprache des Korans?",
+    "antworten": ["Arabisch", "Hebräisch", "Latein", "Griechisch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Koran wurde auf Arabisch offenbart. (12:2)"
+  },
+  {
+    "frage": "Wie viele Seiten hat der Koran ungefähr (Standard Mushaf)?",
+    "antworten": ["ca. 600", "100", "300", "1000"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ein Standard-Mushaf hat etwa 604 Seiten."
+  },
+  {
+    "frage": "Wie heißt das Buch vor dem Koran, das Musa erhielt?",
+    "antworten": ["Tora", "Bibel", "Evangelium", "Zabur"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Musa erhielt die Tora. (Sure 5:44)"
+  },
+  {
+    "frage": "Wie heißt das Buch von Isa?",
+    "antworten": ["Injil", "Tora", "Zabur", "Koran"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Isa erhielt das Injil. (Sure 5:46)"
+  },
+  {
+    "frage": "Wie heißt das Buch von Dawud?",
+    "antworten": ["Zabur", "Tora", "Injil", "Koran"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dawud erhielt den Zabur. (Sure 4:163)"
+  }
+]

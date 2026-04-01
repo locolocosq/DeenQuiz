@@ -1,0 +1,596 @@
+[
+  {
+    "frage": "Warum wurde der Koran schrittweise offenbart?",
+    "antworten": ["Um die Herzen zu festigen", "Um ihn zu verkürzen", "Damit er geheim bleibt", "Damit er leichter vergessen wird"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Damit Wir dein Herz festigen.“ (Sure 25:32)"
+  },
+  {
+    "frage": "Was ist der Hauptzweck der Offenbarung laut Koran?",
+    "antworten": ["Rechtleitung für die Menschen", "Geschichten erzählen", "Geschichte bewahren", "Wissen sammeln"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Eine Rechtleitung für die Menschen.“ (Sure 2:185)"
+  },
+  {
+    "frage": "Was war die erste Offenbarung?",
+    "antworten": ["Lies im Namen deines Herrn", "Al-Fatiha", "Ayat al-Kursi", "Al-Ikhlas"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Lies im Namen deines Herrn…“ (Sure 96:1)"
+  },
+  {
+    "frage": "Was zeigt die Geschichte von Yusuf hauptsächlich?",
+    "antworten": ["Geduld und Vertrauen auf Allah", "Reichtum", "Macht", "Krieg"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Geschichte zeigt Sabr und Tawakkul. (Sure 12)"
+  },
+  {
+    "frage": "Was ist eine der Hauptbotschaften aller Propheten?",
+    "antworten": ["Allah allein anbeten", "Reichtum sammeln", "Macht gewinnen", "Wissen sammeln"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Dient Allah und meidet falsche Götter.“ (Sure 16:36)"
+  },
+  {
+    "frage": "Was bedeutet Tawakkul?",
+    "antworten": ["Vertrauen auf Allah", "Gebet", "Fasten", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawakkul ist Vertrauen bei gleichzeitiger Handlung."
+  },
+  {
+    "frage": "Was lehrt die Geschichte von Musa und Fir'aun?",
+    "antworten": ["Geduld und Standhaftigkeit gegen Unterdrückung", "Reichtum", "Handel", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Geschichte zeigt Widerstand gegen Ungerechtigkeit."
+  },
+  {
+    "frage": "Warum prüft Allah die Menschen laut Koran?",
+    "antworten": ["Um zu sehen, wer die besten Taten hat", "Um sie zu bestrafen", "Um sie zu verwirren", "Ohne Grund"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Um zu prüfen, wer die besten Taten hat.“ (67:2)"
+  },
+  {
+    "frage": "Was ist laut Hadith wichtiger als viele Taten?",
+    "antworten": ["Aufrichtigkeit", "Menge", "Schnelligkeit", "Lautstärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Taten werden nach Absicht bewertet. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist eine Eigenschaft der Gläubigen laut Koran?",
+    "antworten": ["Demut im Gebet", "Stolz", "Arroganz", "Härte"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die im Gebet demütig sind…“ (Sure 23:2)"
+  },
+  {
+    "frage": "Was zerstört gute Taten laut Islam?",
+    "antworten": ["Angeben (Riya)", "Geduld", "Dankbarkeit", "Gebet"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Riya macht Taten wertlos."
+  },
+  {
+    "frage": "Was ist Riya?",
+    "antworten": ["Angeben in Taten", "Geduld", "Glaube", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Riya bedeutet, Taten für Menschen zu tun."
+  },
+  {
+    "frage": "Was ist laut Koran der Erfolg im Jenseits?",
+    "antworten": ["Ins Paradies eintreten", "Reichtum", "Macht", "Berühmtheit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer vor dem Feuer gerettet wird… hat Erfolg.“ (3:185)"
+  },
+  {
+    "frage": "Was ist eine Eigenschaft von Heuchlern?",
+    "antworten": ["Sie sagen, was sie nicht tun", "Sie beten ehrlich", "Sie spenden viel", "Sie helfen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Warum sagt ihr, was ihr nicht tut?“ (61:2)"
+  },
+  {
+    "frage": "Was ist laut Hadith die stärkste Verbindung im Islam?",
+    "antworten": ["Liebe um Allahs willen", "Reichtum", "Familie", "Handel"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Liebe um Allahs willen ist sehr hoch bewertet."
+  },
+  {
+    "frage": "Was bedeutet Ikhlas?",
+    "antworten": ["Aufrichtigkeit für Allah", "Geduld", "Reichtum", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ikhlas bedeutet reine Absicht für Allah."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Weisheit?",
+    "antworten": ["Dankbarkeit", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer dankbar ist, ist für sich selbst dankbar.“ (31:12)"
+  },
+  {
+    "frage": "Was ist das Gegenteil von Sabr?",
+    "antworten": ["Ungeduld", "Dankbarkeit", "Gebet", "Glaube"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sabr bedeutet Geduld."
+  },
+  {
+    "frage": "Was zeigt die Geschichte von Ibrahim?",
+    "antworten": ["Starker Glaube und Opferbereitschaft", "Reichtum", "Krieg", "Handel"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ibrahim zeigte völlige Hingabe an Allah."
+  },
+  {
+    "frage": "Was ist laut Islam die größte Ungerechtigkeit?",
+    "antworten": ["Shirk", "Lügen", "Streit", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Shirk ist gewaltiges Unrecht.“ (31:13)"
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Hochmut?",
+    "antworten": ["Die Wahrheit ablehnen", "Geduld zeigen", "Dankbar sein", "Spenden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Iblis lehnte die Wahrheit aus Hochmut ab. (Sure 2:34)"
+  },
+  {
+    "frage": "Was ist laut Hadith der Unterschied zwischen stark und schwach?",
+    "antworten": ["Selbstbeherrschung", "Körperkraft", "Reichtum", "Schnelligkeit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Der Starke ist der, der seinen Zorn kontrolliert.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist eine wichtige Eigenschaft der Gläubigen laut Sure Al-Furqan?",
+    "antworten": ["Sie gehen bescheiden auf der Erde", "Sie sind laut", "Sie sind stolz", "Sie sind reich"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die Diener des Allerbarmers gehen bescheiden…“ (25:63)"
+  },
+  {
+    "frage": "Was ist laut Koran eine Prüfung im Leben?",
+    "antworten": ["Reichtum und Armut", "Nur Krankheit", "Nur Erfolg", "Nur Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wir prüfen euch mit Gutem und Schlechtem.“ (21:35)"
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Reichtum?",
+    "antworten": ["Dankbarkeit und Spenden", "Horten", "Angeben", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Reichtum ist eine Prüfung."
+  },
+  {
+    "frage": "Was ist laut Koran das Ziel des Lebens?",
+    "antworten": ["Allah dienen", "Reich werden", "Berühmt werden", "Macht gewinnen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„…damit sie Mir dienen.“ (51:56)"
+  },
+  {
+    "frage": "Was ist laut Hadith ein Zeichen eines guten Herzens?",
+    "antworten": ["Barmherzigkeit", "Härte", "Stolz", "Neid"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Barmherzigkeit ist eine wichtige Eigenschaft."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Heuchler?",
+    "antworten": ["Sie täuschen Menschen", "Sie sind ehrlich", "Sie sind geduldig", "Sie sind dankbar"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Sie versuchen, Allah und die Gläubigen zu täuschen…“ (2:9)"
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Wissen?",
+    "antworten": ["Es zu praktizieren", "Nur sammeln", "Ignorieren", "Verstecken"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Wissen ohne Handlung bringt wenig."
+  },
+  {
+    "frage": "Was ist laut Koran besser als diese Welt?",
+    "antworten": ["Das Jenseits", "Reichtum", "Macht", "Berühmtheit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Das Jenseits ist besser und beständiger.“ (87:17)"
+  },
+  {
+    "frage": "Was ist laut Hadith ein Weg ins Paradies?",
+    "antworten": ["Gutes Verhalten", "Reichtum", "Macht", "Schnelligkeit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Guter Charakter führt ins Paradies."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Sünden?",
+    "antworten": ["Reue und aufhören", "Ignorieren", "Wiederholen", "Verstecken"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Reue ist notwendig."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Glauben?",
+    "antworten": ["Allah oft gedenken", "Ignorieren", "Stolz", "Härte"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die Herzen finden Ruhe im Gedenken Allahs.“ (13:28)"
+  },
+  {
+    "frage": "Was ist laut Hadith eine schwere Sünde?",
+    "antworten": ["Eltern schlecht behandeln", "Schlafen", "Reisen", "Arbeiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Undankbarkeit gegenüber Eltern ist eine große Sünde. (Bukhari)"
+  },
+  {
+    "frage": "Was ist laut Islam wichtig im Umgang mit anderen?",
+    "antworten": ["Gerechtigkeit", "Ungerechtigkeit", "Stolz", "Härte"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah liebt die Gerechten.“ (5:42)"
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie halten ihre Versprechen", "Sie brechen sie", "Sie ignorieren sie", "Sie vergessen sie"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die ihre Verpflichtungen einhalten…“ (23:8)"
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Streit?",
+    "antworten": ["Versöhnung", "Eskalation", "Ignorieren", "Streit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Versöhnung wird im Islam betont."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Erfolg?",
+    "antworten": ["Glaube und gute Taten", "Reichtum", "Macht", "Berühmtheit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Erfolg hängt mit Iman und Taten zusammen."
+  },
+  {
+    "frage": "Was ist laut Hadith eine wichtige Eigenschaft?",
+    "antworten": ["Geduld", "Ungeduld", "Stolz", "Härte"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Geduld ist zentral im Islam."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Undankbarkeit?",
+    "antworten": ["Segen ignorieren", "Dankbar sein", "Spenden", "Helfen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Undankbarkeit wird im Koran kritisiert."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Absichten?",
+    "antworten": ["Sie müssen rein sein", "Sie sind egal", "Sie sind unwichtig", "Sie sind selten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Absichten bestimmen Taten. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie geben von dem, was sie haben", "Sie horten alles", "Sie ignorieren andere", "Sie täuschen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Spenden ist ein Merkmal der Gläubigen."
+  },
+  {
+    "frage": "Was ist laut Hadith ein Zeichen von guter Religion?",
+    "antworten": ["Gutes Verhalten", "Stolz", "Härte", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Guter Charakter ist zentral."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Erfolg im Jenseits?",
+    "antworten": ["Glaube und Taten", "Reichtum", "Macht", "Berühmtheit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Erfolg basiert auf Iman und Taten."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig im Umgang mit Fehlern?",
+    "antworten": ["Vergebung", "Rache", "Ignorieren", "Beschämen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Vergebung ist eine Tugend."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie vermeiden große Sünden", "Sie tun alles", "Sie ignorieren alles", "Sie lügen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Gläubige meiden große Sünden."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig im Leben?",
+    "antworten": ["Allah zufriedenstellen", "Menschen beeindrucken", "Reichtum sammeln", "Macht gewinnen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Ziel ist Allahs Zufriedenheit."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Glauben?",
+    "antworten": ["Vertrauen auf Allah", "Nur sich selbst vertrauen", "Ignorieren", "Verzweifeln"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawakkul ist wichtig."
+  },
+  {
+    "frage": "Was ist laut Hadith eine Eigenschaft guter Menschen?",
+    "antworten": ["Freundlichkeit", "Härte", "Stolz", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Freundlichkeit ist eine Tugend."
+  },
+  {
+    "frage": "Was zeigt die Geschichte von Adam und Iblis hauptsächlich?",
+    "antworten": ["Die Gefahr von Hochmut", "Reichtum", "Wissen", "Handel"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Iblis wurde wegen Hochmut verstoßen. (Sure 2:34)"
+  },
+  {
+    "frage": "Warum wurde Iblis verstoßen?",
+    "antworten": ["Wegen Hochmut und Ungehorsam", "Wegen Armut", "Wegen Krankheit", "Wegen Unwissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Er weigerte sich aus Stolz zu gehorchen."
+  },
+  {
+    "frage": "Was lehrt die Geschichte von Nuh?",
+    "antworten": ["Geduld im Da'wah", "Reichtum", "Macht", "Krieg"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Nuh rief sein Volk sehr lange mit Geduld."
+  },
+  {
+    "frage": "Was zeigt die Geschichte von Lut?",
+    "antworten": ["Ablehnung von Sünde", "Reichtum", "Handel", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Geschichte warnt vor moralischem Verfall."
+  },
+  {
+    "frage": "Was zeigt die Geschichte von Qarun?",
+    "antworten": ["Gefahr von Stolz durch Reichtum", "Geduld", "Wissen", "Armut"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Qarun wurde wegen Hochmut bestraft. (Sure 28)"
+  },
+  {
+    "frage": "Was ist laut Koran der wahre Maßstab für Ehre?",
+    "antworten": ["Gottesfurcht (Taqwa)", "Reichtum", "Herkunft", "Macht"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Der Edelste bei Allah ist der Gottesfürchtigste.“ (49:13)"
+  },
+  {
+    "frage": "Was bedeutet Taqwa?",
+    "antworten": ["Gottesbewusstsein", "Reichtum", "Stärke", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Taqwa bedeutet Allah bewusst zu sein und Ihn zu fürchten."
+  },
+  {
+    "frage": "Was ist laut Koran der größte Verlust?",
+    "antworten": ["Das Jenseits verlieren", "Geld verlieren", "Zeit verlieren", "Freunde verlieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der wahre Verlust ist im Jenseits. (103:2)"
+  },
+  {
+    "frage": "Was lehrt Sure Al-Asr?",
+    "antworten": ["Zeit ist wertvoll und braucht Iman und gute Taten", "Reichtum", "Krieg", "Handel"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sure Al-Asr fasst den Weg zum Erfolg zusammen."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen der Gläubigen?",
+    "antworten": ["Sie hören und gehorchen", "Sie widersprechen immer", "Sie ignorieren", "Sie zweifeln ständig"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wir hören und gehorchen.“ (2:285)"
+  },
+  {
+    "frage": "Was ist laut Hadith ein Zeichen von Liebe zu Allah?",
+    "antworten": ["Seinen Befehlen folgen", "Nur reden", "Ignorieren", "Zweifeln"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Liebe zeigt sich durch Gehorsam."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Prüfungen?",
+    "antworten": ["Geduld und Vertrauen", "Aufgeben", "Wut", "Verzweiflung"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Geduld ist zentral."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Undankbarkeit?",
+    "antworten": ["Segen leugnen", "Dank zeigen", "Spenden", "Helfen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Undankbarkeit wird kritisiert."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Glauben?",
+    "antworten": ["Vertrauen auf Allah", "Nur sich selbst vertrauen", "Ignorieren", "Zweifeln"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawakkul ist wichtig."
+  },
+  {
+    "frage": "Was ist laut Hadith eine Ursache für Vergebung?",
+    "antworten": ["Reue und gute Taten", "Reichtum", "Macht", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah vergibt bei aufrichtiger Reue."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie vermeiden sinnlose Dinge", "Sie lieben Streit", "Sie lügen", "Sie täuschen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Sie wenden sich von Nutzlosem ab.“ (23:3)"
+  },
+  {
+    "frage": "Was ist laut Islam wichtig im Umgang mit Zorn?",
+    "antworten": ["Zurückhalten", "Ausdrücken", "Schreien", "Streiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Zorn zu kontrollieren ist Stärke."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Erfolg?",
+    "antworten": ["Reinigung der Seele", "Reichtum", "Macht", "Berühmtheit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Erfolg hat, wer seine Seele reinigt.“ (91:9)"
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Verlust?",
+    "antworten": ["Die Seele verderben", "Geld verlieren", "Zeit verlieren", "Freunde verlieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Verlust hat, wer sie verdirbt.“ (91:10)"
+  },
+  {
+    "frage": "Was ist laut Islam wichtig im Umgang mit anderen?",
+    "antworten": ["Gerechtigkeit", "Ungerechtigkeit", "Stolz", "Härte"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Gerechtigkeit ist Pflicht."
+  },
+  {
+    "frage": "Was zeigt die Geschichte von Ayyub (Hiob)?",
+    "antworten": ["Extreme Geduld in Prüfungen", "Reichtum", "Macht", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ayyub blieb geduldig trotz großer Prüfungen. (Sure 21:83)"
+  },
+  {
+    "frage": "Was zeigt die Geschichte von Yunus?",
+    "antworten": ["Reue und Rückkehr zu Allah", "Reichtum", "Krieg", "Handel"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Yunus wandte sich reumütig an Allah. (21:87)"
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft von guten Dienern Allahs?",
+    "antworten": ["Sie sind bescheiden", "Sie sind arrogant", "Sie sind laut", "Sie sind stolz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die Diener des Allerbarmers gehen bescheiden…“ (25:63)"
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie sprechen die Wahrheit", "Sie lügen", "Sie täuschen", "Sie beleidigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Wahrhaftigkeit ist eine wichtige Eigenschaft."
+  },
+  {
+    "frage": "Was ist laut Islam wichtiger: viele Taten oder richtige Absicht?",
+    "antworten": ["Richtige Absicht", "Viele Taten", "Reichtum", "Zeit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Taten sind entsprechend den Absichten.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Heuchlern?",
+    "antworten": ["Sie täuschen mit Worten", "Sie sind ehrlich", "Sie sind geduldig", "Sie helfen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Heuchler zeigen äußerlich Glauben, innerlich nicht."
+  },
+  {
+    "frage": "Was ist laut Koran wichtig im Umgang mit Eltern?",
+    "antworten": ["Güte und Respekt", "Ignorieren", "Härte", "Distanz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Sei gut zu den Eltern.“ (17:23)"
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie geben heimlich und öffentlich", "Sie horten alles", "Sie ignorieren andere", "Sie täuschen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Spenden ist ein Merkmal der Gläubigen."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Hochmut?",
+    "antworten": ["Sich über andere erheben", "Bescheiden sein", "Spenden", "Helfen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hochmut wird im Koran verurteilt."
+  },
+  {
+    "frage": "Was ist laut Hadith ein Weg ins Paradies?",
+    "antworten": ["Guter Charakter", "Reichtum", "Macht", "Berühmtheit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Guter Charakter führt ins Paradies."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Zunge?",
+    "antworten": ["Sie zu kontrollieren", "Alles sagen", "Beleidigen", "Lügen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Zunge zu kontrollieren ist sehr wichtig."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie halten Gebete ein", "Sie ignorieren Gebet", "Sie vergessen", "Sie vermeiden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Gebet ist zentral im Glauben."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie sind geduldig", "Sie sind ungeduldig", "Sie sind stolz", "Sie sind hart"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Geduld wird oft erwähnt."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Streit?",
+    "antworten": ["Versöhnung", "Eskalation", "Ignorieren", "Streit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Versöhnung ist wichtig."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie vergeben", "Sie rächen", "Sie ignorieren", "Sie hassen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Vergebung wird gelobt."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie vertrauen auf Allah", "Sie verzweifeln", "Sie ignorieren", "Sie zweifeln"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawakkul ist wichtig."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie sind ehrlich", "Sie lügen", "Sie täuschen", "Sie betrügen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ehrlichkeit ist zentral."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei guten Taten?",
+    "antworten": ["Sie nur für Allah tun", "Für Menschen zeigen", "Angeben", "Stolz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ikhlas ist entscheidend."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie meiden große Sünden", "Sie tun alles", "Sie ignorieren", "Sie lügen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Gläubige meiden große Sünden."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Reichtum?",
+    "antworten": ["Teilen und danken", "Horten", "Angeben", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Reichtum ist eine Prüfung."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie erinnern sich an Allah", "Sie vergessen", "Sie ignorieren", "Sie zweifeln"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhikr ist wichtig."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig im Leben?",
+    "antworten": ["Allah zufriedenstellen", "Menschen beeindrucken", "Reichtum", "Macht"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ziel ist Allahs Zufriedenheit."
+  },
+  {
+    "frage": "Was ist laut Koran ein Zeichen von Erfolg?",
+    "antworten": ["Iman und gute Taten", "Reichtum", "Macht", "Berühmtheit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Erfolg basiert auf Glauben und Taten."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Fehlern?",
+    "antworten": ["Reue", "Ignorieren", "Wiederholen", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawba ist zentral."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie sprechen freundlich", "Sie beleidigen", "Sie schreien", "Sie täuschen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Freundlichkeit ist wichtig."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig im Umgang mit Menschen?",
+    "antworten": ["Guter Charakter", "Härte", "Stolz", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Charakter ist zentral."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie erfüllen Verträge", "Sie brechen sie", "Sie ignorieren", "Sie vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Verträge einhalten ist Pflicht."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig bei Absichten?",
+    "antworten": ["Reinheit", "Täuschung", "Stolz", "Lüge"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Absichten bestimmen Taten."
+  },
+  {
+    "frage": "Was ist laut Koran eine Eigenschaft der Gläubigen?",
+    "antworten": ["Sie helfen anderen", "Sie ignorieren", "Sie schaden", "Sie täuschen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hilfe ist eine gute Tat."
+  },
+  {
+    "frage": "Was ist laut Islam wichtig im Glauben?",
+    "antworten": ["Aufrichtigkeit", "Stolz", "Härte", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ikhlas ist zentral."
+  }
+]

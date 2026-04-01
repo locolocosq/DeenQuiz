@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ergebnis - Islam Quiz</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <button class="icon-btn theme-toggle" id="theme-toggle" aria-label="Theme"></button>
+
+        <div class="screen active result-screen">
+            <div class="center-content">
+
+                <h2>Ergebnis</h2>
+
+                <div id="winner-box" class="winner-box"></div>
+
+                <div id="result-scoreboard" class="scoreboard"></div>
+
+                <a href="./multiplayer-setup.html" class="btn btn-primary">
+                    Nochmal spielen
+                </a>
+
+                <a href="./index.html" class="btn">
+                    Zurück zum Menü
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="./theme.js"></script>
+
+    <script>
+        const data = JSON.parse(localStorage.getItem("quiz_multiplayer_result") || "{}");
+
+        const players = data.players || [];
+        const winners = data.winners || [];
+        const maxScore = data.maxScore || 0;
+
+        function renderWinners() {
+            const box = document.getElementById("winner-box");
+
+            if (!winners.length) {
+                box.innerHTML = "<p>Kein Gewinner gefunden</p>";
+                return;
+            }
+
+            if (winners.length === 1) {
+                box.innerHTML = `
+                    <h3>🏆 Gewinner</h3>
+                    <p class="winner-name">${winners[0].name}</p>
+                    <p class="winner-score">${maxScore} Punkte</p>
+                `;
+            } else {
+                box.innerHTML = `
+                    <h3>🤝 Unentschieden</h3>
+                    <p class="winner-name">${winners.map(w => w.name).join(", ")}</p>
+                    <p class="winner-score">${maxScore} Punkte</p>
+                `;
+            }
+        }
+
+        function renderScoreboard() {
+            const container = document.getElementById("result-scoreboard");
+            container.innerHTML = "";
+
+            players
+                .sort((a, b) => b.score - a.score)
+                .forEach(player => {
+                    const progress = Math.min((player.score / 30) * 100, 100);
+
+                    const item = document.createElement("div");
+                    item.className = "score-item";
+                    item.style.setProperty("--player-color", player.color || "#d7f0d1");
+                    item.style.setProperty("--progress", progress);
+
+                    item.innerHTML = `
+                        <div class="score-ring">
+                            <span class="score-points">${player.score}</span>
+                        </div>
+                        <div class="score-name-wrap">
+                            <span class="score-name">${player.name}</span>
+                        </div>
+                    `;
+
+                    container.appendChild(item);
+                });
+        }
+
+        renderWinners();
+        renderScoreboard();
+    </script>
+</body>
+</html>

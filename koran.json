@@ -1,0 +1,182 @@
+[
+    { 
+        "frage": "Wie viele Suren hat der Koran?", 
+        "antworten": ["114", "112", "120", "99"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Koran besteht aus genau 114 Suren. Die erste Sure ist Al-Fatiha und die letzte ist An-Nas."
+    },
+    { 
+        "frage": "Welche ist die längste Sure im Koran?", 
+        "antworten": ["Al-Baqara", "Al-Imran", "Al-Kahf", "Yasin"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Sure Al-Baqara (Die Kuh) ist die längste Sure im Koran und umfasst 286 Verse."
+    },
+    { 
+        "frage": "In welcher Sprache wurde der Koran offenbart?", 
+        "antworten": ["Arabisch", "Persisch", "Türkisch", "Urdu"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Im Koran selbst heißt es: 'Wir haben ihn als arabischen Koran hinabgesandt, auf dass ihr begreifen möget.' (Sure Yusuf 12:2)."
+    },
+    { 
+        "frage": "Welche Sure wird oft als das 'Herz des Korans' bezeichnet?", 
+        "antworten": ["Yasin", "Al-Fatiha", "Ar-Rahman", "Al-Ikhlas"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Prophet Muhammad (s.a.w.s.) sagte in einem Hadith: 'Wahrlich, alles hat ein Herz, und das Herz des Korans ist Yasin.' (Tirmidhi)."
+    },
+    { 
+        "frage": "Welcher Prophet wird im Koran am häufigsten namentlich erwähnt?", 
+        "antworten": ["Musa (Moses)", "Isa (Jesus)", "Muhammad", "Ibrahim (Abraham)"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Name Musa (Moses) wird im Koran über 130 Mal erwähnt, deutlich öfter als jeder andere Prophetenname."
+    },
+    {
+        "frage": "Wie viele Juz (Teile) hat der Koran?",
+        "antworten": ["30", "20", "40", "60"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Koran ist in 30 gleich große Teile (Ajza') unterteilt, um das Lesen zu erleichtern."
+    },
+    {
+        "frage": "Welche Sure wurde vollständig in Mekka offenbart?",
+        "antworten": ["Al-An'am", "Al-Baqara", "An-Nisa", "Al-Ma'ida"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Sure Al-An'am wurde laut vielen Gelehrten vollständig in Mekka offenbart."
+    },
+    {
+        "frage": "Welche Sure wird in jedem Gebet rezitiert?",
+        "antworten": ["Al-Fatiha", "Al-Ikhlas", "Al-Kahf", "Yasin"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Prophet (s.a.w.s.) sagte: 'Es gibt kein Gebet für denjenigen, der nicht die Eröffnung des Buches (Al-Fatiha) rezitiert.' (Bukhari & Muslim)."
+    },
+    {
+        "frage": "Wie heißt der Engel, der den Koran überbrachte?",
+        "antworten": ["Jibril (Gabriel)", "Mikail", "Israfil", "Malik"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Engel Jibril brachte die Offenbarung zu den Propheten. (Sure Al-Baqara 2:97)"
+    },
+    {
+        "frage": "In welcher Nacht wurde der Koran herabgesandt?",
+        "antworten": ["Laylatul Qadr", "Laylatul Bara'ah", "Ashura", "Isra wal Miraj"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "„Wir haben ihn gewiss in der Nacht der Bestimmung hinabgesandt.“ (Sure Al-Qadr 97:1)"
+    },
+    {
+        "frage": "Welche ist die kürzeste Sure im Koran?",
+        "antworten": ["Al-Kawthar", "Al-Ikhlas", "Al-Asr", "An-Nas"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Sure Al-Kawthar besteht aus nur 3 Versen und ist die kürzeste im Koran."
+    },
+    {
+        "frage": "Welche Sure beginnt mit 'Alif Lam Mim'?",
+        "antworten": ["Al-Baqara", "Al-Ikhlas", "Yasin", "Al-Falaq"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Sure Al-Baqara beginnt mit den geheimnisvollen Buchstaben 'Alif Lam Mim'. (2:1)"
+    },
+    {
+        "frage": "Welcher Vers ist der längste im Koran?",
+        "antworten": ["Ayat al-Dayn (2:282)", "Ayat al-Kursi", "Al-Fatiha Vers 1", "Yasin Vers 1"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der längste Vers im Koran ist der Schuldenvers in Sure Al-Baqara (2:282)."
+    },
+    {
+        "frage": "Welche Sure hat keinen Bismillah am Anfang?",
+        "antworten": ["At-Tawba", "Al-Fatiha", "An-Nas", "Al-Ikhlas"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Sure At-Tawba beginnt nicht mit 'Bismillah', im Gegensatz zu allen anderen Suren außer ihr."
+    },
+    {
+        "frage": "Welcher Vers wird als der größte im Koran angesehen?",
+        "antworten": ["Ayat al-Kursi", "Al-Fatiha Vers 1", "Yasin Vers 1", "Al-Ikhlas Vers 1"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Prophet (s.a.w.s.) sagte, dass Ayat al-Kursi der größte Vers im Koran ist. (Muslim)"
+    },
+    {
+        "frage": "Welche Sure wird auch 'Umm al-Kitab' (Mutter des Buches) genannt?",
+        "antworten": ["Al-Fatiha", "Al-Baqara", "Yasin", "Al-Ikhlas"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Al-Fatiha wird 'Umm al-Kitab' genannt. (Bukhari)"
+    },
+    {
+        "frage": "Wie viele Verse hat die Sure Al-Baqara?",
+        "antworten": ["286", "200", "250", "300"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die längste Sure Al-Baqara besteht aus 286 Versen."
+    },
+    {
+        "frage": "Welche Sure schützt vor dem Dajjal laut Hadith?",
+        "antworten": ["Al-Kahf", "Yasin", "Al-Falaq", "An-Nas"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die ersten Verse von Al-Kahf schützen vor dem Dajjal. (Muslim)"
+    },
+    {
+        "frage": "Welche zwei Suren werden 'die Schutzsuchenden' genannt?",
+        "antworten": ["Al-Falaq und An-Nas", "Al-Ikhlas und Al-Kawthar", "Al-Baqara und Al-Imran", "Yasin und Ar-Rahman"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Al-Falaq und An-Nas werden 'Al-Mu'awwidhatayn' genannt."
+    },
+    {
+        "frage": "Welche Sure wird im Hadith als 'Herz des Korans' bezeichnet?",
+        "antworten": ["Yasin", "Al-Fatiha", "Al-Baqara", "Ar-Rahman"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Yasin wird als Herz des Korans bezeichnet. (Tirmidhi)"
+    },
+    {
+        "frage": "Welcher Prophet wird im Koran am häufigsten erwähnt?",
+        "antworten": ["Musa (Moses)", "Isa (Jesus)", "Ibrahim", "Muhammad"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Prophet Musa wird über 130 Mal erwähnt."
+    },
+    {
+        "frage": "Welche Sure wurde im Zusammenhang mit der Schlacht von Badr offenbart?",
+        "antworten": ["Al-Anfal", "Al-Imran", "At-Tawba", "Al-Kahf"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Sure Al-Anfal behandelt Themen rund um die Schlacht von Badr."
+    },
+    {
+        "frage": "Welche Sure beginnt ohne Bismillah?",
+        "antworten": ["At-Tawba", "Al-Fatiha", "Al-Ikhlas", "An-Nas"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Sure At-Tawba ist die einzige Sure ohne Bismillah am Anfang."
+    },
+    {
+        "frage": "Welche Sure wird als Schutz vor dem Grabstrafe empfohlen?",
+        "antworten": ["Al-Mulk", "Yasin", "Al-Falaq", "Al-Asr"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Prophet sagte, Sure Al-Mulk schützt vor der Strafe im Grab. (Tirmidhi)"
+    },
+    {
+        "frage": "Welche Sure enthält Ayat al-Kursi?",
+        "antworten": ["Al-Baqara", "Yasin", "Al-Fatiha", "Al-Ikhlas"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Ayat al-Kursi befindet sich in Sure Al-Baqara (2:255)."
+    },
+    {
+        "frage": "Welche Sure wird oft für Heilung (Ruqya) verwendet?",
+        "antworten": ["Al-Fatiha", "Al-Kahf", "Al-Baqara", "Yasin"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Al-Fatiha wird laut Hadith zur Heilung verwendet. (Bukhari)"
+    },
+    {
+        "frage": "Welche Sure wird am Freitag empfohlen zu lesen?",
+        "antworten": ["Al-Kahf", "Yasin", "Ar-Rahman", "Al-Falaq"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Prophet empfahl das Lesen von Al-Kahf am Freitag. (Hakim – authentisch eingestuft)"
+    },
+    {
+        "frage": "Welche Sure beschreibt die Geschichte der Höhlengefährten?",
+        "antworten": ["Al-Kahf", "Yasin", "Al-Baqara", "Al-Fajr"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Geschichte der Gefährten der Höhle ist in Sure Al-Kahf."
+    },
+    {
+        "frage": "Welche Sure wird auch 'die Barmherzige' genannt?",
+        "antworten": ["Ar-Rahman", "Al-Fatiha", "Yasin", "Al-Ikhlas"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Ar-Rahman bedeutet 'Der Allerbarmer' und ist der Name der Sure."
+    },
+    {
+        "frage": "Welche Sure erwähnt die Biene?",
+        "antworten": ["An-Nahl", "Al-Baqara", "Yasin", "Al-Anfal"],
+        "richtige_antwort_index": 0,
+        "erklaerung": "Sure An-Nahl (16) bedeutet 'Die Biene' und erwähnt sie explizit."
+    }
+]

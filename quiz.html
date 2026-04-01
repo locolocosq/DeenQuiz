@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Islam Quiz</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="screen active" style="overflow-y: auto;">
+            <div class="top-bar">
+                <a href="./categories.html" class="icon-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </a>
+                <span id="quiz-category-title" style="font-weight: 600; color: var(--color-text-muted);">Kategorie</span>
+                <span id="quiz-progress" style="font-weight: 700; color: var(--color-primary);">0/0</span>
+            </div>
+
+            <p id="question-text" class="question-text" style="text-align: center; margin-top: 2rem;">Lade Fragen...</p>
+
+            <div id="answers-container"></div>
+
+            <div id="explanation-box" class="explanation-box">
+                <h4>Erklärung:</h4>
+                <p id="explanation-text"></p>
+            </div>
+
+            <div class="next-area">
+                <button id="btn-next" class="btn-next" onclick="nextQuestion()">Weiter <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+            </div>
+        </div>
+    </div>
+    <script src="./theme.js"></script>
+    <script src="./quiz.js"></script>
+</body>
+</html>

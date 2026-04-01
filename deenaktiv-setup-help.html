@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spiel-Erklärung - DeenAktiv</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <button class="icon-btn theme-toggle" id="theme-toggle" aria-label="Theme"></button>
+
+        <div class="screen active help-screen">
+            <div class="help-top-bar">
+                <button class="icon-btn" type="button" aria-label="Zurück" onclick="goBackStep()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+
+                <div class="help-title-wrap">
+                    <h1 class="help-title">Spiel-Erklärung</h1>
+                    <div class="help-step-count" id="step-count">Schritt 1 von 8</div>
+                </div>
+
+                <button class="icon-btn" type="button" aria-label="Schließen" onclick="askCloseHelp()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="help-card">
+                <div class="setup-mode-buttons" style="margin-bottom: 1rem;">
+                    <button id="btn-team-mode" class="btn btn-primary" type="button" onclick="switchMode('team')">
+                        Mit Teams
+                    </button>
+
+                    <button id="btn-solo-mode" class="btn" type="button" onclick="switchMode('solo')">
+                        Ohne Teams
+                    </button>
+                </div>
+
+                <div id="step-content"></div>
+
+                <div class="progress-dots" id="progress-dots"></div>
+
+                <div class="help-actions">
+                    <button id="back-bottom" class="btn" type="button" onclick="goBackStep()">Zurück</button>
+                    <button id="next-bottom" class="btn btn-primary" type="button" onclick="goNextStep()">Weiter</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="help-modal-overlay" id="close-modal">
+        <div class="help-modal">
+            <h3>Erklärung wirklich beenden?</h3>
+            <p>
+                Wenn du jetzt schließt, wird die Erklärung beendet.
+                Du kannst sie später wieder über das Fragezeichen öffnen.
+            </p>
+            <div class="help-modal-actions">
+                <button class="btn" type="button" onclick="closeHelpModal()">Nein</button>
+                <button class="btn btn-primary" type="button" onclick="leaveHelp()">Ja, beenden</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./theme.js"></script>
+    <script>
+        const stepsByMode = {
+            team: [
+                {
+                    title: "Ziel und Ablauf",
+                    text: "Ihr spielt in Teams gegeneinander. Ein Team ist immer gleichzeitig dran und versucht in 120 Sekunden möglichst viele Begriffe richtig zu lösen.",
+                    note: "Jede richtige Lösung gibt 10 Punkte.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">Kurz erklärt</div>
+                            <div class="help-text">Ein Modus wird gespielt, dann kommen die Teams darin nacheinander dran. Danach folgt der nächste Modus.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Malen oder Quiz",
+                    text: "Malen und Quiz sind nie gleichzeitig aktiv. Wenn Malen eingeschaltet ist, wird Malen gespielt. Wenn Malen ausgeschaltet ist, wird stattdessen Quiz gespielt.",
+                    note: "Malen braucht Stift und Papier. Quiz braucht nur das Handy.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">Wichtig</div>
+                            <div class="help-text">Malen an = Malen-Modus. Malen aus = Quiz-Modus.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Pantomime",
+                    text: "Ein Spieler aus dem aktiven Team bekommt das Handy und sieht den Begriff. Er darf ihn nur mit Bewegungen darstellen. Sprechen ist nicht erlaubt.",
+                    note: "Sobald das Team richtig rät, drückt der Spieler auf „Erraten“.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">So läuft es</div>
+                            <div class="help-text">Nur der Spieler mit dem Handy sieht das Wort. Sein Team versucht es zu erraten.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Malen",
+                    text: "Ein Spieler aus dem aktiven Team bekommt das Handy und sieht den Begriff. Er zeichnet ihn auf Papier, ohne zu sprechen und ohne das Wort zu schreiben.",
+                    note: "Sein Team versucht den Begriff zu erraten.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">So läuft es</div>
+                            <div class="help-text">Nur der Spieler mit dem Handy sieht das Wort und zeichnet es für sein Team.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Quiz",
+                    text: "Beim Quiz hält nicht das aktive Team das Handy, sondern ein Spieler aus dem gegnerischen Team. Dieser liest die Frage vor.",
+                    note: "So sieht das aktive Team die Antwort nicht vorher.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">So läuft es</div>
+                            <div class="help-text">Ein ausgewählter Spieler aus dem aktiven Team beantwortet die Frage. Bei richtiger Antwort wird „Erraten“ gedrückt.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Erklären",
+                    text: "Ein Spieler aus dem aktiven Team bekommt das Handy und sieht den Begriff. Er erklärt ihn mit Worten. Falls verbotene Wörter angezeigt werden, dürfen diese nicht benutzt werden.",
+                    note: "Das Team versucht den Begriff zu erraten.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">So läuft es</div>
+                            <div class="help-text">Erklären ist erlaubt, aber nicht das gesuchte Wort oder verbotene Wörter sagen.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Ja/Nein-Fragen",
+                    text: "Ein Spieler aus dem aktiven Team bekommt das Handy und sieht den Begriff. Die anderen Teammitglieder sehen den Begriff nicht und stellen Fragen.",
+                    note: "Der Spieler mit dem Handy darf nur mit Ja oder Nein antworten, bis das Team das Wort errät.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">Beispiel</div>
+                            <div class="help-text">„Ist es ein Ort?“ – „Ja.“ / „Kann man es essen?“ – „Nein.“</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Punkte und Spielende",
+                    text: "Jede richtige Lösung bringt 10 Punkte. Alle aktiven Modi werden pro Runde gespielt und alle Teams kommen darin nacheinander dran.",
+                    note: "Am Ende gewinnt das Team mit den meisten Punkten.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">Wichtig</div>
+                            <div class="help-text">Eine Aufgabe kann erst nach 20 Sekunden übersprungen werden.</div>
+                        </div>
+                    `
+                }
+            ],
+
+            solo: [
+                {
+                    title: "Ziel und Ablauf",
+                    text: "Ihr spielt ohne Teams. Die Spieler sind nacheinander dran und versuchen in 120 Sekunden möglichst viele Begriffe richtig zu lösen.",
+                    note: "Jede richtige Lösung gibt 10 Punkte.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">Kurz erklärt</div>
+                            <div class="help-text">Ein Modus wird gespielt, dann kommen die Spieler darin nacheinander dran. Danach folgt der nächste Modus.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Malen oder Quiz",
+                    text: "Malen und Quiz sind nie gleichzeitig aktiv. Wenn Malen eingeschaltet ist, wird Malen gespielt. Wenn Malen ausgeschaltet ist, wird stattdessen Quiz gespielt.",
+                    note: "Malen braucht Stift und Papier. Quiz braucht nur das Handy.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">Wichtig</div>
+                            <div class="help-text">Malen an = Malen-Modus. Malen aus = Quiz-Modus.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Pantomime",
+                    text: "Der aktive Spieler bekommt das Handy und sieht den Begriff. Er stellt ihn pantomimisch dar. Die anderen Spieler versuchen, den Begriff zu erraten.",
+                    note: "Sobald richtig geraten wurde, wird „Erraten“ gedrückt.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">So läuft es</div>
+                            <div class="help-text">Nur der aktive Spieler sieht das Wort auf dem Handy.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Malen",
+                    text: "Der aktive Spieler bekommt das Handy und sieht den Begriff. Er zeichnet ihn auf Papier, ohne zu sprechen und ohne das Wort zu schreiben.",
+                    note: "Die anderen Spieler versuchen den Begriff zu erraten.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">So läuft es</div>
+                            <div class="help-text">Nur der aktive Spieler sieht das Wort und zeichnet es für die anderen.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Quiz",
+                    text: "Beim Quiz hält ein anderer Spieler das Handy und liest die Frage vor. Der aktive Spieler beantwortet die Frage.",
+                    note: "So sieht der aktive Spieler die Lösung nicht vorher.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">So läuft es</div>
+                            <div class="help-text">Bei richtiger Antwort wird „Erraten“ gedrückt.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Erklären",
+                    text: "Der aktive Spieler sieht den Begriff und erklärt ihn mit Worten. Falls verbotene Wörter angezeigt werden, dürfen diese nicht benutzt werden.",
+                    note: "Die anderen Spieler versuchen den Begriff zu erraten.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">So läuft es</div>
+                            <div class="help-text">Erklären ist erlaubt, aber nicht das Wort selbst oder verbotene Wörter sagen.</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Ja/Nein-Fragen",
+                    text: "Der aktive Spieler sieht den Begriff auf dem Handy. Die anderen Spieler sehen ihn nicht und stellen Fragen.",
+                    note: "Der aktive Spieler darf nur mit Ja oder Nein antworten, bis jemand das Wort errät.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">Beispiel</div>
+                            <div class="help-text">„Ist es lebendig?“ – „Nein.“ / „Ist es ein Gegenstand?“ – „Ja.“</div>
+                        </div>
+                    `
+                },
+                {
+                    title: "Punkte und Spielende",
+                    text: "Jede richtige Lösung bringt 10 Punkte. Alle aktiven Modi werden pro Runde gespielt und alle Spieler kommen darin nacheinander dran.",
+                    note: "Am Ende gewinnt der Spieler mit den meisten Punkten.",
+                    example: `
+                        <div class="example-box">
+                            <div class="example-title">Wichtig</div>
+                            <div class="help-text">Eine Aufgabe kann erst nach 20 Sekunden übersprungen werden.</div>
+                        </div>
+                    `
+                }
+            ]
+        };
+
+        let currentMode = "team";
+        let currentStep = 0;
+
+        function getSteps() {
+            return stepsByMode[currentMode];
+        }
+
+        function renderStep() {
+            const steps = getSteps();
+            const step = steps[currentStep];
+            const content = document.getElementById("step-content");
+            const stepCount = document.getElementById("step-count");
+            const backButton = document.getElementById("back-bottom");
+            const nextButton = document.getElementById("next-bottom");
+            const dots = document.getElementById("progress-dots");
+
+            stepCount.textContent = `Schritt ${currentStep + 1} von ${steps.length}`;
+
+            content.innerHTML = `
+                <div class="help-badge">${currentMode === "team" ? "Mit Teams" : "Ohne Teams"}</div>
+                <div class="help-heading">${step.title}</div>
+                <div class="help-text">${step.text}</div>
+                <div class="help-note">${step.note}</div>
+                ${step.example}
+            `;
+
+            dots.innerHTML = "";
+            for (let i = 0; i < steps.length; i++) {
+                const dot = document.createElement("div");
+                dot.className = "progress-dot" + (i === currentStep ? " active" : "");
+                dots.appendChild(dot);
+            }
+
+            backButton.style.visibility = currentStep === 0 ? "hidden" : "visible";
+            nextButton.textContent = currentStep === steps.length - 1 ? "Los geht’s" : "Weiter";
+        }
+
+        function switchMode(mode) {
+            currentMode = mode;
+            currentStep = 0;
+
+            document.getElementById("btn-team-mode").classList.toggle("btn-primary", mode === "team");
+            document.getElementById("btn-solo-mode").classList.toggle("btn-primary", mode === "solo");
+
+            renderStep();
+        }
+
+        function goNextStep() {
+            const steps = getSteps();
+
+            if (currentStep < steps.length - 1) {
+                currentStep++;
+                renderStep();
+                return;
+            }
+
+            window.location.href = "./deenaktiv-setup.html";
+        }
+
+        function goBackStep() {
+            if (currentStep === 0) {
+                window.location.href = "./deenaktiv-setup.html";
+                return;
+            }
+
+            currentStep--;
+            renderStep();
+        }
+
+        function askCloseHelp() {
+            document.getElementById("close-modal").classList.add("open");
+        }
+
+        function closeHelpModal() {
+            document.getElementById("close-modal").classList.remove("open");
+        }
+
+        function leaveHelp() {
+            window.location.href = "./deenaktiv-setup.html";
+        }
+
+        document.getElementById("close-modal").addEventListener("click", function(event) {
+            if (event.target.id === "close-modal") {
+                closeHelpModal();
+            }
+        });
+
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "ArrowRight") {
+                goNextStep();
+            }
+
+            if (event.key === "ArrowLeft") {
+                goBackStep();
+            }
+
+            if (event.key === "Escape") {
+                if (document.getElementById("close-modal").classList.contains("open")) {
+                    closeHelpModal();
+                } else {
+                    askCloseHelp();
+                }
+            }
+        });
+
+        renderStep();
+    </script>
+</body>
+</html>

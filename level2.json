@@ -1,0 +1,716 @@
+[
+  {
+    "frage": "Welche Sure wird auch 'Umm al-Kitab' genannt?",
+    "antworten": ["Al-Fatiha", "Al-Baqara", "Yasin", "Al-Ikhlas"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Fatiha wird Umm al-Kitab genannt. (Sahih Bukhari)"
+  },
+  {
+    "frage": "Welche Sure beschreibt die Einheit Allahs sehr kurz?",
+    "antworten": ["Al-Ikhlas", "Al-Falaq", "An-Nas", "Yasin"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Ikhlas beschreibt die Einzigkeit Allahs. (Sure 112)"
+  },
+  {
+    "frage": "Welche zwei Suren werden oft zum Schutz rezitiert?",
+    "antworten": ["Al-Falaq und An-Nas", "Al-Baqara und Yasin", "Al-Ikhlas und Yasin", "Al-Fatiha und Al-Kawthar"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet rezitierte sie zum Schutz. (Sahih al-Bukhari)"
+  },
+  {
+    "frage": "Welche Sure ist die längste im Koran?",
+    "antworten": ["Al-Baqara", "Yasin", "An-Nas", "Al-Ikhlas"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Baqara ist die längste Sure."
+  },
+  {
+    "frage": "Was ist Ayat al-Kursi?",
+    "antworten": ["Ein berühmter Vers im Koran", "Eine Sure", "Ein Hadith", "Ein Buch"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ayat al-Kursi ist ein bekannter Vers (2:255)."
+  },
+  {
+    "frage": "Wann wird Ayat al-Kursi oft empfohlen zu lesen?",
+    "antworten": ["Nach dem Gebet", "Nur im Ramadan", "Nur nachts", "Nie"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet empfahl es nach dem Gebet. (Sahih Hadith)"
+  },
+  {
+    "frage": "Welche Tat ist laut Hadith die beste?",
+    "antworten": ["Gebet zur richtigen Zeit", "Reichtum sammeln", "Schlafen", "Reisen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet sagte: Das Gebet zur richtigen Zeit ist die beste Tat. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was kommt nach dem Tod laut Islam?",
+    "antworten": ["Das Jenseits (Akhira)", "Nichts", "Wiedergeburt", "Schlaf"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Muslime glauben an das Leben nach dem Tod."
+  },
+  {
+    "frage": "Wer ist der erste Mensch?",
+    "antworten": ["Adam", "Nuh", "Ibrahim", "Musa"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Adam ist der erste Mensch. (Sure 2)"
+  },
+  {
+    "frage": "Wer ist der letzte Prophet?",
+    "antworten": ["Muhammad", "Isa", "Musa", "Ibrahim"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Muhammad ist das Siegel der Propheten. (33:40)"
+  },
+  {
+    "frage": "Was bedeutet „Tawhid“?",
+    "antworten": ["Einheit Allahs", "Gebet", "Fasten", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawhid bedeutet, dass Allah einzig ist."
+  },
+  {
+    "frage": "Was ist Shirk?",
+    "antworten": ["Allah Partner beigesellen", "Beten", "Fasten", "Spenden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Shirk ist die größte Sünde. (Sure 4:48)"
+  },
+  {
+    "frage": "Welche Tat löscht Sünden laut Hadith?",
+    "antworten": ["Gute Taten", "Schlaf", "Reichtum", "Reisen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Gute Taten löschen schlechte. (Sure 11:114)"
+  },
+  {
+    "frage": "Was ist Zakat?",
+    "antworten": ["Pflichtspende", "Gebet", "Fasten", "Reise"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Zakat ist eine Säule des Islam."
+  },
+  {
+    "frage": "Was ist Sadaqa?",
+    "antworten": ["Freiwillige Spende", "Gebet", "Fasten", "Pilgerfahrt"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sadaqa ist freiwillige Wohltätigkeit."
+  },
+  {
+    "frage": "Welche Handlung bringt laut Hadith viel Belohnung?",
+    "antworten": ["Lächeln", "Schweigen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ein Lächeln ist Sadaqa. (Tirmidhi)"
+  },
+  {
+    "frage": "Was sagte der Prophet über Absichten?",
+    "antworten": ["Taten hängen von Absichten ab", "Nur Worte zählen", "Geld zählt", "Zeit zählt"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die Taten sind entsprechend den Absichten.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist Halal?",
+    "antworten": ["Erlaubt", "Verboten", "Pflicht", "Empfohlen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Halal bedeutet erlaubt."
+  },
+  {
+    "frage": "Was ist Haram?",
+    "antworten": ["Verboten", "Erlaubt", "Pflicht", "Neutral"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Haram bedeutet verboten."
+  },
+  {
+    "frage": "Was ist die Kaaba?",
+    "antworten": ["Gebäude in Mekka", "Berg", "Buch", "Fluss"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Kaaba ist das Haus der Anbetung. (3:96)"
+  },
+  {
+    "frage": "Welche Sure beginnt mit „Alhamdulillahi Rabbil ʿAlamin“?",
+    "antworten": ["Al-Fatiha", "Al-Baqara", "Yasin", "Al-Ikhlas"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Al-Fatiha beginnt mit diesem Vers. (Sure 1:2)"
+  },
+  {
+    "frage": "Welche Sure wird oft vor dem Schlafen gelesen?",
+    "antworten": ["Al-Ikhlas", "Al-Falaq und An-Nas", "Yasin", "Al-Baqara"],
+    "richtige_antwort_index": 1,
+    "erklaerung": "Der Prophet las Al-Ikhlas, Al-Falaq und An-Nas vor dem Schlafen. (Sahih al-Bukhari)"
+  },
+  {
+    "frage": "Welche Sure schützt laut Hadith vor dem Grab?",
+    "antworten": ["Al-Mulk", "Yasin", "Al-Baqara", "Al-Kawthar"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sure Al-Mulk schützt vor der Strafe des Grabes. (Tirmidhi)"
+  },
+  {
+    "frage": "Welche Tat liebt Allah laut Hadith am meisten?",
+    "antworten": ["Das Gebet zur richtigen Zeit", "Reichtum", "Schlaf", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet sagte: Das Gebet zur richtigen Zeit. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist die wichtigste Pflicht im Islam?",
+    "antworten": ["Tawhid (Allah allein anbeten)", "Reichtum", "Reisen", "Wissen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die wichtigste Pflicht ist die Einheit Allahs. (Sure 51:56)"
+  },
+  {
+    "frage": "Welche Handlung löscht Sünden laut Islam?",
+    "antworten": ["Reue (Tawba)", "Schlafen", "Reisen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah vergibt Sünden bei aufrichtiger Reue. (Sure 39:53)"
+  },
+  {
+    "frage": "Was ist Tawba?",
+    "antworten": ["Reue zu Allah", "Gebet", "Fasten", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawba bedeutet Umkehr und Reue."
+  },
+  {
+    "frage": "Was ist Iman?",
+    "antworten": ["Glaube", "Gebet", "Fasten", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Iman bedeutet Glaube an Allah und die Grundlagen."
+  },
+  {
+    "frage": "Wie viele Säulen des Iman gibt es?",
+    "antworten": ["6", "5", "4", "7"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Glaube umfasst sechs Säulen. (Hadith Jibril – Muslim)"
+  },
+  {
+    "frage": "Was gehört NICHT zu den Säulen des Iman?",
+    "antworten": ["Fasten", "Engel", "Bücher", "Propheten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Fasten gehört zu den Säulen des Islam, nicht des Iman."
+  },
+  {
+    "frage": "Was bedeutet „Amin“?",
+    "antworten": ["O Allah, erhöre", "Danke", "Bitte", "Frieden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Amin bedeutet: O Allah, erhöre das Gebet."
+  },
+  {
+    "frage": "Was sagte der Prophet über das Lügen?",
+    "antworten": ["Es führt zur Sünde", "Es ist erlaubt", "Es ist gut", "Es ist neutral"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Lügen führt zur Sünde. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was sagte der Prophet über gute Worte?",
+    "antworten": ["Sie sind Sadaqa", "Sie sind Pflicht", "Sie sind verboten", "Sie sind selten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ein gutes Wort ist Sadaqa. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Tat ist im Islam sehr wichtig?",
+    "antworten": ["Eltern gut behandeln", "Reisen", "Schlafen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Und sei gut zu den Eltern.“ (Sure 17:23)"
+  },
+  {
+    "frage": "Was ist Dhikr?",
+    "antworten": ["Gedenken an Allah", "Gebet", "Fasten", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhikr bedeutet Allah zu gedenken. (2:152)"
+  },
+  {
+    "frage": "Was ist Dua?",
+    "antworten": ["Bittgebet", "Pflichtgebet", "Fasten", "Reise"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dua ist ein persönliches Gebet."
+  },
+  {
+    "frage": "Was ist die beste Nacht im Ramadan?",
+    "antworten": ["Laylat al-Qadr", "Eid", "Freitag", "Montag"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Diese Nacht ist besser als 1000 Monate. (97:3)"
+  },
+  {
+    "frage": "Was bringt Fasten laut Hadith?",
+    "antworten": ["Viele Belohnung", "Reichtum", "Macht", "Schlaf"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Fasten bringt große Belohnung. (Bukhari)"
+  },
+  {
+    "frage": "Wer wird im Islam besonders geliebt?",
+    "antworten": ["Die Geduldigen", "Die Reichen", "Die Starken", "Die Schnellen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah liebt die Geduldigen.“ (2:153)"
+  },
+  {
+    "frage": "Was ist Sabr?",
+    "antworten": ["Geduld", "Gebet", "Fasten", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sabr bedeutet Geduld."
+  },
+  {
+    "frage": "Was bedeutet „InshaAllah“?",
+    "antworten": ["Wenn Allah will", "Danke", "Bitte", "Frieden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Und sage niemals: Ich werde dies morgen tun, außer: Wenn Allah will.“ (Sure 18:23–24)"
+  },
+  {
+    "frage": "Was bedeutet „Mashallah“?",
+    "antworten": ["Was Allah gewollt hat", "Bitte", "Frieden", "Entschuldigung"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Mashallah wird gesagt, um etwas Gutes anzuerkennen. (Sure 18:39)"
+  },
+  {
+    "frage": "Was bedeutet „Astaghfirullah“?",
+    "antworten": ["Ich bitte Allah um Vergebung", "Danke", "Bitte", "Frieden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Astaghfirullah bedeutet, Allah um Vergebung zu bitten."
+  },
+  {
+    "frage": "Welche Eigenschaft liebt Allah laut Koran?",
+    "antworten": ["Gerechtigkeit", "Reichtum", "Macht", "Schnelligkeit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah liebt die Gerechten.“ (Sure 5:42)"
+  },
+  {
+    "frage": "Was ist eine große Sünde im Islam?",
+    "antworten": ["Shirk", "Schlafen", "Essen", "Arbeiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah vergibt nicht, dass Ihm Partner beigesellt werden.“ (Sure 4:48)"
+  },
+  {
+    "frage": "Was ist eine gute Tat laut Hadith?",
+    "antworten": ["Jemandem helfen", "Schlafen", "Ignorieren", "Lügen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hilfe für andere ist eine gute Tat im Islam."
+  },
+  {
+    "frage": "Was ist Pflicht für Muslime im Ramadan?",
+    "antworten": ["Fasten", "Reisen", "Schlafen", "Arbeiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Euch ist das Fasten vorgeschrieben…“ (Sure 2:183)"
+  },
+  {
+    "frage": "Wer ist der Schöpfer von allem?",
+    "antworten": ["Allah", "Menschen", "Natur", "Engel"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah ist der Schöpfer aller Dinge.“ (Sure 39:62)"
+  },
+  {
+    "frage": "Was ist der wichtigste Tag der Woche im Islam?",
+    "antworten": ["Freitag", "Montag", "Sonntag", "Samstag"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Freitag ist der beste Tag. (Sahih Muslim)"
+  },
+  {
+    "frage": "Was ist Jumu'ah?",
+    "antworten": ["Freitagsgebet", "Fasten", "Pilgerfahrt", "Spende"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Jumu'ah ist das besondere Gebet am Freitag. (62:9)"
+  },
+  {
+    "frage": "Was ist wichtig im Gebet?",
+    "antworten": ["Aufrichtigkeit", "Geschwindigkeit", "Lautstärke", "Reichtum"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Aufrichtigkeit ist im Islam zentral."
+  },
+  {
+    "frage": "Was sagte der Prophet über Absichten?",
+    "antworten": ["Sie sind entscheidend", "Sie sind egal", "Sie sind selten", "Sie sind verboten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Taten sind entsprechend den Absichten.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist Ihsan?",
+    "antworten": ["Allah sehen, als würdest du Ihn sehen", "Beten", "Fasten", "Spenden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Definition im Hadith Jibril. (Sahih Muslim)"
+  },
+  {
+    "frage": "Was ist wichtig gegenüber anderen Menschen?",
+    "antworten": ["Gutes Verhalten", "Ignorieren", "Stolz", "Härte"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet betonte gutes Verhalten. (Bukhari)"
+  },
+  {
+    "frage": "Was sagte der Prophet über den besten Menschen?",
+    "antworten": ["Der, der anderen nützt", "Der reichste", "Der stärkste", "Der schnellste"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die besten Menschen sind die, die anderen am meisten nützen.“ (Hasan Hadith)"
+  },
+  {
+    "frage": "Was ist eine Pflicht gegenüber Eltern?",
+    "antworten": ["Respekt", "Ignorieren", "Streit", "Distanz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Sei gut zu den Eltern.“ (17:23)"
+  },
+  {
+    "frage": "Was ist verboten im Islam?",
+    "antworten": ["Ungerechtigkeit", "Gebet", "Spende", "Fasten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah liebt keine Ungerechten.“ (3:57)"
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Menschen?",
+    "antworten": ["Ehrlichkeit", "Lügen", "Betrug", "Täuschung"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ehrlichkeit ist eine zentrale Tugend."
+  },
+  {
+    "frage": "Was passiert nach dem Tod laut Islam?",
+    "antworten": ["Auferstehung", "Nichts", "Wiedergeburt", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Glaube an die Auferstehung ist zentral."
+  },
+  {
+    "frage": "Wer kennt die Zukunft?",
+    "antworten": ["Allah allein", "Menschen", "Engel", "Propheten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Niemand kennt das Verborgene außer Allah.“ (27:65)"
+  },
+  {
+    "frage": "Was ist Geduld im Islam?",
+    "antworten": ["Sabr", "Iman", "Zakat", "Salat"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Sabr bedeutet Geduld."
+  },
+  {
+    "frage": "Was bringt Geduld laut Koran?",
+    "antworten": ["Belohnung", "Strafe", "Verlust", "Nichts"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah ist mit den Geduldigen.“ (2:153)"
+  },
+  {
+    "frage": "Was ist wichtig bei Sünden?",
+    "antworten": ["Reue", "Ignorieren", "Wiederholen", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah liebt Reue. (39:53)"
+  },
+  {
+    "frage": "Was ist ein Zeichen von Glauben?",
+    "antworten": ["Gutes Verhalten", "Stolz", "Härte", "Lügen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Guter Charakter ist Teil des Glaubens."
+  },
+  {
+    "frage": "Was ist wichtig im Islam?",
+    "antworten": ["Gerechtigkeit", "Macht", "Reichtum", "Stärke"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Allah liebt die Gerechten.“ (5:42)"
+  },
+  {
+    "frage": "Was ist eine gute Eigenschaft?",
+    "antworten": ["Geduld", "Arroganz", "Neid", "Lüge"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Geduld ist eine wichtige Tugend."
+  },
+  {
+    "frage": "Was ist eine schlechte Eigenschaft?",
+    "antworten": ["Arroganz", "Geduld", "Ehrlichkeit", "Freundlichkeit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Arroganz wird im Islam verurteilt. (Muslim)"
+  },
+  {
+    "frage": "Was ist wichtig im Glauben?",
+    "antworten": ["Aufrichtigkeit", "Täuschung", "Stolz", "Lüge"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Aufrichtigkeit ist zentral im Islam."
+  },
+  {
+    "frage": "Was ist wichtig im Leben eines Muslims?",
+    "antworten": ["Allah zu dienen", "Reichtum sammeln", "Macht gewinnen", "Berühmt werden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Ich habe die Jinn und Menschen nur erschaffen, damit sie Mir dienen.“ (51:56)"
+  },
+  {
+    "frage": "Welche Handlung ist laut Hadith ein Zeichen von Iman?",
+    "antworten": ["Scham (Haya)", "Reichtum", "Stärke", "Schnelligkeit"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Scham ist ein Teil des Glaubens.“ (Sahih Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist Haya im Islam?",
+    "antworten": ["Schamhaftigkeit", "Mut", "Stärke", "Reichtum"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Haya bedeutet Scham und Zurückhaltung."
+  },
+  {
+    "frage": "Welche Tat schützt vor dem Höllenfeuer laut Hadith?",
+    "antworten": ["Sadaqa geben", "Schlafen", "Reisen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Schützt euch vor dem Feuer, selbst mit einer halben Dattel.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist wichtig beim Reden im Islam?",
+    "antworten": ["Gutes sagen oder schweigen", "Viel reden", "Laut reden", "Schnell reden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer an Allah glaubt, soll Gutes sagen oder schweigen.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Welche Tat bringt viel Belohnung laut Hadith?",
+    "antworten": ["Den Weg von Schaden befreien", "Schlafen", "Reisen", "Essen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Das Entfernen von Schaden ist Sadaqa. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist ein Zeichen eines guten Muslims?",
+    "antworten": ["Andere nicht schaden", "Andere beleidigen", "Streiten", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Ein Muslim ist der, vor dessen Zunge und Hand andere sicher sind.“ (Bukhari)"
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Nachbarn?",
+    "antworten": ["Gutes Verhalten", "Ignorieren", "Streit", "Härte"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet betonte die Rechte der Nachbarn. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was sagte der Prophet über Barmherzigkeit?",
+    "antworten": ["Zeige Barmherzigkeit", "Sei hart", "Sei streng", "Sei laut"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wer keine Barmherzigkeit zeigt, dem wird keine gezeigt.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist wichtig gegenüber Kindern?",
+    "antworten": ["Güte", "Härte", "Ignorieren", "Strenge"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet war sehr freundlich zu Kindern."
+  },
+  {
+    "frage": "Was ist eine gute Tat im Alltag?",
+    "antworten": ["Jemandem helfen", "Ignorieren", "Lügen", "Täuschen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hilfe ist eine Form von Sadaqa."
+  },
+  {
+    "frage": "Was ist wichtig bei Wissen im Islam?",
+    "antworten": ["Es umzusetzen", "Nur lernen", "Ignorieren", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Wissen soll umgesetzt werden."
+  },
+  {
+    "frage": "Was sagte der Prophet über Wissen?",
+    "antworten": ["Suchen ist Pflicht", "Es ist unwichtig", "Nur für Reiche", "Nur für Männer"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Das Suchen von Wissen ist Pflicht.“ (Hadith)"
+  },
+  {
+    "frage": "Was ist wichtig im Herzen eines Muslims?",
+    "antworten": ["Aufrichtigkeit", "Stolz", "Neid", "Arroganz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Aufrichtigkeit ist zentral im Islam."
+  },
+  {
+    "frage": "Was ist Neid im Islam?",
+    "antworten": ["Schlechte Eigenschaft", "Gute Tat", "Pflicht", "Neutral"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Neid wird im Islam verurteilt."
+  },
+  {
+    "frage": "Was ist Dankbarkeit im Islam?",
+    "antworten": ["Shukr", "Sabr", "Iman", "Zakat"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Shukr bedeutet Dankbarkeit."
+  },
+  {
+    "frage": "Was bringt Dankbarkeit laut Koran?",
+    "antworten": ["Mehr Segen", "Strafe", "Verlust", "Nichts"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Wenn ihr dankbar seid, werde Ich euch vermehren.“ (14:7)"
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Zeit?",
+    "antworten": ["Sie sinnvoll nutzen", "Verschwenden", "Ignorieren", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Zeit ist ein wichtiges Gut im Islam."
+  },
+  {
+    "frage": "Was ist wichtig bei Reichtum?",
+    "antworten": ["Teilen", "Horten", "Verstecken", "Angeben"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Spenden ist im Islam sehr wichtig."
+  },
+  {
+    "frage": "Was ist wichtig im Verhalten?",
+    "antworten": ["Guter Charakter", "Stolz", "Härte", "Arroganz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der beste Muslim hat den besten Charakter. (Hadith)"
+  },
+  {
+    "frage": "Was ist wichtig bei Streit?",
+    "antworten": ["Frieden suchen", "Eskalieren", "Schreien", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Frieden ist im Islam wichtig."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Fehlern?",
+    "antworten": ["Vergeben", "Bestrafen", "Ignorieren", "Streiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Vergebung ist eine Tugend."
+  },
+  {
+    "frage": "Was ist wichtig bei Versprechen?",
+    "antworten": ["Einhalten", "Brechen", "Ignorieren", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Versprechen sollen eingehalten werden. (Sure 16:91)"
+  },
+  {
+    "frage": "Was ist wichtig im Handel?",
+    "antworten": ["Ehrlichkeit", "Betrug", "Täuschung", "Lüge"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ehrlichkeit im Handel ist Pflicht."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Armen?",
+    "antworten": ["Helfen", "Ignorieren", "Vermeiden", "Ablehnen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hilfe für Bedürftige ist wichtig."
+  },
+  {
+    "frage": "Was ist wichtig im Islam allgemein?",
+    "antworten": ["Gutes tun", "Schaden", "Ignorieren", "Stolz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Gute Taten sind zentral im Islam."
+  },
+  {
+    "frage": "Was sagte der Prophet über den besten unter euch?",
+    "antworten": ["Der mit dem besten Charakter", "Der reichste", "Der stärkste", "Der schnellste"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Die Besten unter euch sind die mit dem besten Charakter.“ (Bukhari)"
+  },
+  {
+    "frage": "Was ist ein Zeichen von Heuchelei laut Hadith?",
+    "antworten": ["Lügen", "Beten", "Spenden", "Fasten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Zu den Zeichen gehören Lügen und Versprechen brechen. (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist wichtig bei Gesprächen?",
+    "antworten": ["Respekt", "Laut sein", "Unterbrechen", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Respekt ist im Umgang wichtig."
+  },
+  {
+    "frage": "Was ist wichtig gegenüber älteren Menschen?",
+    "antworten": ["Respekt", "Ignorieren", "Härte", "Distanz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ältere verdienen besonderen Respekt."
+  },
+  {
+    "frage": "Was ist wichtig gegenüber jüngeren Menschen?",
+    "antworten": ["Barmherzigkeit", "Härte", "Ignorieren", "Strenge"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Der Prophet zeigte Barmherzigkeit zu Jüngeren."
+  },
+  {
+    "frage": "Was ist wichtig bei Fehlern anderer?",
+    "antworten": ["Vergeben", "Bloßstellen", "Beschämen", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Vergebung ist eine Tugend im Islam."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Zunge?",
+    "antworten": ["Sie kontrollieren", "Alles sagen", "Lügen", "Beleidigen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Die Zunge zu kontrollieren ist sehr wichtig. (Hadith)"
+  },
+  {
+    "frage": "Was ist wichtig bei Ärger?",
+    "antworten": ["Sich beherrschen", "Explodieren", "Schreien", "Streiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "„Der Starke ist der, der seinen Zorn kontrolliert.“ (Bukhari, Muslim)"
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Zeit?",
+    "antworten": ["Sie sinnvoll nutzen", "Verschwenden", "Ignorieren", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Zeit ist eine wichtige Verantwortung."
+  },
+  {
+    "frage": "Was ist wichtig bei Geheimnissen?",
+    "antworten": ["Bewahren", "Weitererzählen", "Ignorieren", "Verbreiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Vertrauen zu bewahren ist Pflicht."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Versprechen?",
+    "antworten": ["Einhalten", "Brechen", "Ignorieren", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Versprechen sollen eingehalten werden."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Geld?",
+    "antworten": ["Halal verdienen", "Betrug", "Täuschung", "Lüge"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Halal-Verdienst ist wichtig im Islam."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Armen?",
+    "antworten": ["Helfen", "Ignorieren", "Ablehnen", "Vermeiden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Hilfe für Bedürftige ist eine wichtige Pflicht."
+  },
+  {
+    "frage": "Was ist wichtig bei guten Taten?",
+    "antworten": ["Aufrichtigkeit", "Angeben", "Zeigen", "Stolz"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Taten sollen aufrichtig sein."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Allah?",
+    "antworten": ["Ihn allein anbeten", "Andere anbeten", "Ignorieren", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawhid ist die wichtigste Grundlage."
+  },
+  {
+    "frage": "Was ist wichtig im Alltag eines Muslims?",
+    "antworten": ["Allah gedenken", "Ignorieren", "Vergessen", "Vermeiden"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dhikr ist sehr wichtig. (2:152)"
+  },
+  {
+    "frage": "Was ist wichtig bei Prüfungen im Leben?",
+    "antworten": ["Geduld", "Aufgeben", "Verzweifeln", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Geduld ist zentral im Islam."
+  },
+  {
+    "frage": "Was ist wichtig bei Erfolg?",
+    "antworten": ["Dankbarkeit", "Stolz", "Arroganz", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Dankbarkeit bringt mehr Segen. (14:7)"
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Sünden?",
+    "antworten": ["Reue zeigen", "Ignorieren", "Wiederholen", "Vergessen"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Allah vergibt bei Reue. (39:53)"
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Wissen?",
+    "antworten": ["Es anwenden", "Ignorieren", "Vergessen", "Verstecken"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Wissen soll umgesetzt werden."
+  },
+  {
+    "frage": "Was ist wichtig bei Entscheidungen?",
+    "antworten": ["Allah vertrauen", "Zufall", "Menschen", "Glück"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Tawakkul bedeutet Vertrauen auf Allah."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Streit?",
+    "antworten": ["Versöhnen", "Verschlimmern", "Ignorieren", "Streiten"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Versöhnung ist im Islam wichtig."
+  },
+  {
+    "frage": "Was ist wichtig bei Worten?",
+    "antworten": ["Ehrlichkeit", "Lügen", "Täuschen", "Betrug"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Ehrlichkeit ist eine zentrale Tugend."
+  },
+  {
+    "frage": "Was ist wichtig bei Vertrauen?",
+    "antworten": ["Es zu bewahren", "Zu brechen", "Ignorieren", "Verlieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Vertrauen ist eine Verantwortung."
+  },
+  {
+    "frage": "Was ist wichtig im Umgang mit Menschen?",
+    "antworten": ["Freundlichkeit", "Härte", "Stolz", "Ignorieren"],
+    "richtige_antwort_index": 0,
+    "erklaerung": "Freundlichkeit ist eine wichtige Eigenschaft."
+  }
+]

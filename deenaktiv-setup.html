@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeenAktiv Setup</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="app-container">
+        <button class="icon-btn theme-toggle" id="theme-toggle" aria-label="Theme"></button>
+
+        <div class="screen active">
+            <div class="top-bar">
+                <a href="./index.html" class="icon-btn" aria-label="Zurück">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                </a>
+
+                <span style="font-weight: 600;">DeenAktiv</span>
+
+                <a href="./index.html" class="icon-btn" aria-label="Startseite">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                </a>
+            </div>
+
+            <h2>DeenAktiv einstellen</h2>
+
+            <div class="player-count-box">
+                <p class="player-count-label">Wie möchtet ihr spielen?</p>
+
+                <div class="setup-mode-buttons">
+                    <button id="btn-mode-team" class="btn" type="button" onclick="setPlayMode('team')">
+                        Mit Teams
+                    </button>
+
+                    <button id="btn-mode-solo" class="btn" type="button" onclick="setPlayMode('solo')">
+                        Ohne Teams
+                    </button>
+                </div>
+            </div>
+
+            <div class="player-count-box">
+                <p class="player-count-label">Malen aktivieren?</p>
+
+                <div class="setup-toggle-row">
+                    <button id="btn-draw-off" class="btn" type="button" onclick="setDrawingMode(false)">
+                        Nein
+                    </button>
+
+                    <button id="btn-draw-on" class="btn" type="button" onclick="setDrawingMode(true)">
+                        Ja
+                    </button>
+                </div>
+
+                <p id="drawing-note" class="setup-note" style="display: none;">
+                    Für Malen benötigt man Stift und Papier.
+                </p>
+            </div>
+
+            <div class="player-count-box">
+                <p class="player-count-label">Wie viele Runden?</p>
+
+                <div class="player-stepper">
+                    <button id="btn-rounds-minus" class="stepper-btn" type="button" onclick="changeRounds(-1)">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14"></path>
+                        </svg>
+                    </button>
+
+                    <div class="player-count-display">
+                        <span id="round-count">1</span>
+                    </div>
+
+                    <button id="btn-rounds-plus" class="stepper-btn" type="button" onclick="changeRounds(1)">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="team-section" style="display: none;">
+                <div class="player-count-box">
+                    <p class="player-count-label">Wie viele Teams machen mit?</p>
+
+                    <div class="player-stepper">
+                        <button id="btn-team-minus" class="stepper-btn" type="button" onclick="changeTeamCount(-1)">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14"></path>
+                            </svg>
+                        </button>
+
+                        <div class="player-count-display">
+                            <span id="team-count">2</span>
+                        </div>
+
+                        <button id="btn-team-plus" class="stepper-btn" type="button" onclick="changeTeamCount(1)">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 5v14M5 12h14"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="teams-container" class="players-container"></div>
+            </div>
+
+            <div id="player-section" style="display: none;">
+                <div class="player-count-box">
+                    <p class="player-count-label">Wie viele Spieler machen mit?</p>
+
+                    <div class="player-stepper">
+                        <button id="btn-player-minus" class="stepper-btn" type="button" onclick="changePlayerCount(-1)">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14"></path>
+                            </svg>
+                        </button>
+
+                        <div class="player-count-display">
+                            <span id="player-count">3</span>
+                        </div>
+
+                        <button id="btn-player-plus" class="stepper-btn" type="button" onclick="changePlayerCount(1)">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 5v14M5 12h14"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="players-container" class="players-container"></div>
+            </div>
+
+            <button class="btn btn-primary" type="button" onclick="startDeenAktiv()">
+                Los geht’s
+            </button>
+        </div>
+
+        <div class="help-trigger-wrap">
+            <button class="help-trigger-btn" type="button" aria-label="Hilfe öffnen" onclick="toggleHelpPopup()">?</button>
+        </div>
+
+        <div class="help-popup" id="help-popup">
+            <div class="help-popup-top">
+                <button class="help-close-btn" type="button" aria-label="Schließen" onclick="closeHelpPopup()">✕</button>
+            </div>
+
+            <button class="help-popup-action" type="button" onclick="openExplanationPage()">
+                Erklärung anschauen →
+            </button>
+        </div>
+    </div>
+
+    <script src="./theme.js"></script>
+    <script>
+        let playMode = "team";
+        let drawingEnabled = false;
+        let roundCount = 1;
+        let teamCount = 2;
+        let playerCount = 3;
+
+        function setPlayMode(mode) {
+            playMode = mode;
+
+            document.getElementById("team-section").style.display = mode === "team" ? "block" : "none";
+            document.getElementById("player-section").style.display = mode === "solo" ? "block" : "none";
+
+            document.getElementById("btn-mode-team").classList.toggle("btn-primary", mode === "team");
+            document.getElementById("btn-mode-solo").classList.toggle("btn-primary", mode === "solo");
+
+            document.getElementById("btn-mode-team").classList.toggle("btn", true);
+            document.getElementById("btn-mode-solo").classList.toggle("btn", true);
+
+            renderTeamInputs();
+            renderPlayerInputs();
+        }
+
+        function setDrawingMode(enabled) {
+            drawingEnabled = enabled;
+
+            document.getElementById("btn-draw-on").classList.toggle("btn-primary", enabled);
+            document.getElementById("btn-draw-off").classList.toggle("btn-primary", !enabled);
+
+            document.getElementById("btn-draw-on").classList.toggle("btn", true);
+            document.getElementById("btn-draw-off").classList.toggle("btn", true);
+
+            document.getElementById("drawing-note").style.display = enabled ? "block" : "none";
+        }
+
+        function changeRounds(direction) {
+            const newCount = roundCount + direction;
+            if (newCount < 1 || newCount > 10) return;
+            roundCount = newCount;
+            document.getElementById("round-count").textContent = roundCount;
+        }
+
+        function changeTeamCount(direction) {
+            const newCount = teamCount + direction;
+            if (newCount < 2 || newCount > 4) return;
+            teamCount = newCount;
+            document.getElementById("team-count").textContent = teamCount;
+            renderTeamInputs();
+        }
+
+        function changePlayerCount(direction) {
+            const newCount = playerCount + direction;
+            if (newCount < 3 || newCount > 8) return;
+            playerCount = newCount;
+            document.getElementById("player-count").textContent = playerCount;
+            renderPlayerInputs();
+        }
+
+        function renderTeamInputs() {
+            const container = document.getElementById("teams-container");
+            container.innerHTML = "";
+
+            for (let i = 1; i <= teamCount; i++) {
+                const row = document.createElement("div");
+                row.className = "player-input-row";
+
+                const input = document.createElement("input");
+                input.type = "text";
+                input.className = "player-input";
+                input.placeholder = `Name von Team ${i}`;
+                input.id = `team-${i}`;
+
+                row.appendChild(input);
+                container.appendChild(row);
+            }
+        }
+
+        function renderPlayerInputs() {
+            const container = document.getElementById("players-container");
+            container.innerHTML = "";
+
+            for (let i = 1; i <= playerCount; i++) {
+                const row = document.createElement("div");
+                row.className = "player-input-row";
+
+                const input = document.createElement("input");
+                input.type = "text";
+                input.className = "player-input";
+                input.placeholder = `Name von Spieler ${i}`;
+                input.id = `player-${i}`;
+
+                row.appendChild(input);
+                container.appendChild(row);
+            }
+        }
+
+        function startDeenAktiv() {
+            const activeModes = drawingEnabled
+                ? ["pantomime", "draw", "explain", "yesno"]
+                : ["pantomime", "quiz", "explain", "yesno"];
+
+            const setupData = {
+                playMode,
+                drawingEnabled,
+                roundCount,
+                activeModes
+            };
+
+            if (playMode === "team") {
+                const teams = [];
+
+                for (let i = 1; i <= teamCount; i++) {
+                    const input = document.getElementById(`team-${i}`);
+                    const name = input.value.trim();
+
+                    teams.push({
+                        name: name !== "" ? name : `Team ${i}`,
+                        score: 0
+                    });
+                }
+
+                setupData.teams = teams;
+                localStorage.setItem("deenaktiv_setup", JSON.stringify(setupData));
+                window.location.href = "./deenaktiv-team.html";
+                return;
+            }
+
+            const players = [];
+
+            for (let i = 1; i <= playerCount; i++) {
+                const input = document.getElementById(`player-${i}`);
+                const name = input.value.trim();
+
+                players.push({
+                    name: name !== "" ? name : `Spieler ${i}`,
+                    score: 0
+                });
+            }
+
+            setupData.players = players;
+            localStorage.setItem("deenaktiv_setup", JSON.stringify(setupData));
+            window.location.href = "./deenaktiv-solo.html";
+        }
+
+        function toggleHelpPopup() {
+            const popup = document.getElementById("help-popup");
+            popup.classList.toggle("open");
+        }
+
+        function closeHelpPopup() {
+            document.getElementById("help-popup").classList.remove("open");
+        }
+
+        function openExplanationPage() {
+            window.location.href = "./deenaktiv-setup-help.html";
+        }
+
+        document.addEventListener("click", function(event) {
+            const popup = document.getElementById("help-popup");
+            const trigger = document.querySelector(".help-trigger-btn");
+
+            if (!popup || !trigger) return;
+
+            if (!popup.contains(event.target) && !trigger.contains(event.target)) {
+                popup.classList.remove("open");
+            }
+        });
+
+        setPlayMode("team");
+        setDrawingMode(false);
+    </script>
+</body>
+</html>

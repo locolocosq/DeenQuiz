@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemeinsam spielen - Islam Quiz</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        .help-trigger-wrap {
+            position: fixed;
+            left: 50%;
+            bottom: 18px;
+            transform: translateX(-50%);
+            z-index: 50;
+        }
+
+        .help-trigger-btn {
+            width: 42px;
+            height: 42px;
+            border-radius: 999px;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2rem;
+            font-weight: 700;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            background: #ffffff;
+            color: #222222;
+        }
+
+        .help-popup {
+            position: fixed;
+            left: 50%;
+            bottom: 72px;
+            transform: translateX(-50%);
+            width: min(320px, calc(100vw - 32px));
+            background: #ffffff;
+            border-radius: 18px;
+            box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+            padding: 0.9rem;
+            z-index: 60;
+            display: none;
+        }
+
+        .help-popup.open {
+            display: block;
+        }
+
+        .help-popup-top {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            margin-bottom: 0.25rem;
+        }
+
+        .help-close-btn {
+            border: none;
+            background: transparent;
+            font-size: 1rem;
+            line-height: 1;
+            cursor: pointer;
+            padding: 0.25rem;
+            color: #333333;
+        }
+
+        .help-popup-action {
+            width: 100%;
+            border: none;
+            background: #f6f6f6;
+            border-radius: 14px;
+            padding: 0.95rem 1rem;
+            text-align: left;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.15s ease, background 0.15s ease;
+        }
+
+        .help-popup-action:hover {
+            background: #eeeeee;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <button class="icon-btn theme-toggle" id="theme-toggle" aria-label="Theme"></button>
+
+        <div class="screen active">
+            <div class="top-bar">
+                <a href="./index.html" class="icon-btn" aria-label="Zurück">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7"/>
+                    </svg>
+                </a>
+                <span style="font-weight: 600;">DeenUp</span>
+                <div style="width: 40px;"></div>
+            </div>
+
+            <h2>Spieler auswählen</h2>
+
+            <div class="player-count-box">
+                <p class="player-count-label">Wie viele Spieler machen mit?</p>
+
+                <div class="player-stepper">
+                    <button id="btn-minus" class="stepper-btn" type="button" onclick="changePlayerCount(-1)">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14"></path>
+                        </svg>
+                    </button>
+
+                    <div class="player-count-display">
+                        <span id="player-count">2</span>
+                    </div>
+
+                    <button id="btn-plus" class="stepper-btn" type="button" onclick="changePlayerCount(1)">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 5v14M5 12h14"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="players-container" class="players-container"></div>
+
+            <button class="btn btn-primary" type="button" onclick="startGame()">
+                Spiel starten
+            </button>
+        </div>
+    </div>
+
+    <div class="help-popup" id="help-popup">
+        <div class="help-popup-top">
+            <button class="help-close-btn" type="button" aria-label="Schließen" onclick="closeHelpPopup()">✕</button>
+        </div>
+
+        <button class="help-popup-action" type="button" onclick="openExplanationPage()">
+            Erklärung anschauen →
+        </button>
+    </div>
+
+    <div class="help-trigger-wrap">
+        <button class="help-trigger-btn" type="button" aria-label="Hilfe öffnen" onclick="toggleHelpPopup()">?</button>
+    </div>
+
+    <script src="./theme.js"></script>
+    <script>
+        let playerCount = 2;
+        const minPlayers = 2;
+        const maxPlayers = 8;
+
+        const playerColors = [
+            "#f4c2c2",
+            "#f7d9c4",
+            "#f9f1c7",
+            "#d7f0d1",
+            "#cfe8ff",
+            "#d9d2f4",
+            "#f4d4ea",
+            "#d6ecec"
+        ];
+
+        function renderPlayerInputs() {
+            const container = document.getElementById("players-container");
+            container.innerHTML = "";
+
+            for (let i = 1; i <= playerCount; i++) {
+                const row = document.createElement("div");
+                row.className = "player-input-row";
+
+                const colorDot = document.createElement("div");
+                colorDot.className = "player-color-dot";
+                colorDot.style.backgroundColor = playerColors[i - 1];
+
+                const input = document.createElement("input");
+                input.type = "text";
+                input.className = "player-input";
+                input.placeholder = `Name von Spieler ${i}`;
+                input.id = `player-${i}`;
+
+                row.appendChild(colorDot);
+                row.appendChild(input);
+                container.appendChild(row);
+            }
+
+            document.getElementById("player-count").textContent = playerCount;
+
+            const minusBtn = document.getElementById("btn-minus");
+            const plusBtn = document.getElementById("btn-plus");
+
+            minusBtn.disabled = playerCount <= minPlayers;
+            plusBtn.disabled = playerCount >= maxPlayers;
+        }
+
+        function changePlayerCount(direction) {
+            const newCount = playerCount + direction;
+
+            if (newCount < minPlayers || newCount > maxPlayers) return;
+
+            playerCount = newCount;
+            renderPlayerInputs();
+        }
+
+        function startGame() {
+            const players = [];
+
+            for (let i = 1; i <= playerCount; i++) {
+                const input = document.getElementById(`player-${i}`);
+                const name = input.value.trim();
+
+                players.push({
+                    name: name !== "" ? name : `Spieler ${i}`,
+                    score: 0,
+                    color: playerColors[i - 1]
+                });
+            }
+
+            localStorage.setItem("quiz_players", JSON.stringify(players));
+            window.location.href = "./multiplayer.html";
+        }
+
+        function toggleHelpPopup() {
+            const popup = document.getElementById("help-popup");
+            popup.classList.toggle("open");
+        }
+
+        function closeHelpPopup() {
+            document.getElementById("help-popup").classList.remove("open");
+        }
+
+        function openExplanationPage() {
+            window.location.href = "./multiplayer-setup-help.html";
+        }
+
+        document.addEventListener("click", function(event) {
+            const popup = document.getElementById("help-popup");
+            const trigger = document.querySelector(".help-trigger-btn");
+
+            if (!popup.contains(event.target) && !trigger.contains(event.target)) {
+                popup.classList.remove("open");
+            }
+        });
+
+        renderPlayerInputs();
+    </script>
+</body>
+</html>

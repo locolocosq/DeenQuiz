@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeenAktiv Ergebnis</title>
+
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Theme Button -->
+    <button class="icon-btn theme-toggle multiplayer-theme-btn" id="theme-toggle"></button>
+
+    <div class="screen active multiplayer-screen result-screen">
+
+        <!-- Top Bar -->
+        <div class="top-bar multiplayer-top-bar">
+            <button class="icon-btn" onclick="goToMenu()">
+                ←
+            </button>
+
+            <span class="multiplayer-title-bar">DeenAktiv</span>
+
+            <button class="icon-btn" onclick="goToMenu()">🏠</button>
+        </div>
+
+        <!-- Titel -->
+        <div class="multiplayer-header">
+            <h2>Spiel beendet</h2>
+        </div>
+
+        <!-- Gewinner -->
+        <div class="winner-box">
+            <h3>Gewinner</h3>
+            <div id="winner-name" class="winner-name">...</div>
+            <div id="winner-score" class="winner-score"></div>
+        </div>
+
+        <!-- Scoreboard -->
+        <div class="player-count-box">
+            <p class="player-count-label">Ergebnisse</p>
+            <div id="scoreboard" class="scoreboard"></div>
+        </div>
+
+        <!-- Buttons -->
+        <div style="margin-top: auto;">
+            <button class="btn" onclick="goToMenu()">
+                Zur Spielauswahl
+            </button>
+
+            <button class="btn btn-primary" onclick="playAgain()">
+                Erneut spielen
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<script src="./theme.js"></script>
+
+<script>
+const fallbackColors = ["#f4c2c2", "#f7d9c4", "#f9f1c7", "#d7f0d1"];
+
+// Daten laden
+const resultData = JSON.parse(localStorage.getItem("deenaktiv_result") || "{}");
+const setupData = JSON.parse(localStorage.getItem("deenaktiv_setup") || "{}");
+
+let teams = Array.isArray(resultData.teams)
+    ? resultData.teams.map((team, i) => ({
+        ...team,
+        score: Number(team.score || 0),
+        color: fallbackColors[i % fallbackColors.length]
+    }))
+    : [];
+
+// Gewinner berechnen
+function renderWinner() {
+    if (!teams.length) {
+        document.getElementById("winner-name").textContent = "Keine Daten";
+        return;
+    }
+
+    const maxScore = Math.max(...teams.map(t => t.score));
+    const winners = teams.filter(t => t.score === maxScore);
+
+    if (winners.length === 1) {
+        document.getElementById("winner-name").textContent = winners[0].name;
+        document.getElementById("winner-score").textContent =
+            winners[0].score + " Punkte";
+    } else {
+        document.getElementById("winner-name").textContent = "Unentschieden";
+        document.getElementById("winner-score").textContent =
+            winners.map(t => t.name).join(", ") + " (" + maxScore + ")";
+    }
+}
+
+// Scoreboard anzeigen
+function renderScoreboard() {
+    const board = document.getElementById("scoreboard");
+    board.innerHTML = "";
+
+    const sorted = [...teams].sort((a, b) => b.score - a.score);
+
+    sorted.forEach(team => {
+        const progress = Math.min((team.score / 200) * 100, 100);
+
+        const item = document.createElement("div");
+        item.className = "score-item";
+        item.style.setProperty("--player-color", team.color);
+        item.style.setProperty("--progress", progress);
+
+        item.innerHTML = `
+            <div class="score-ring">
+                <span class="score-points">${team.score}</span>
+            </div>
+            <div class="score-name-wrap">
+                <span class="score-name">${team.name}</span>
+            </div>
+        `;
+
+        board.appendChild(item);
+    });
+}
+
+// Neu starten
+function playAgain() {
+    if (setupData.playMode === "team") {
+        const newSetup = {
+            ...setupData,
+            teams: setupData.teams.map(t => ({
+                ...t,
+                score: 0
+            }))
+        };
+
+        localStorage.setItem("deenaktiv_setup", JSON.stringify(newSetup));
+        window.location.href = "./deenaktiv-team.html";
+    } else {
+        window.location.href = "./deenaktiv-solo.html";
+    }
+}
+
+// Menü
+function goToMenu() {
+    window.location.href = "./deenaktiv-setup.html";
+}
+
+// Init
+renderWinner();
+renderScoreboard();
+</script>
+
+</body>
+</html>

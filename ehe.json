@@ -1,0 +1,32 @@
+[
+    { 
+        "frage": "Was ist die 'Mahr' in einer islamischen Ehe?", 
+        "antworten": ["Die Brautgabe des Mannes an die Frau", "Die Mitgift der Braut an den Mann", "Der Ehevertrag", "Die Hochzeitsfeier"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Mahr (Brautgabe) ist ein Recht der Frau. Im Koran steht: 'Und gebt den Frauen ihre Brautgabe als freiwillige Schenkung...' (Sure An-Nisa 4:4)."
+    },
+    { 
+        "frage": "Wer ist ein 'Wali' bei der Eheschließung?", 
+        "antworten": ["Der Vormund der Braut", "Der Bräutigam", "Der Imam", "Der Trauzeuge"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Der Wali ist der Vormund der Braut (meist der Vater). Ein bekannter Hadith lautet: 'Keine Ehe ohne Wali (Vormund).' (Abu Dawud)."
+    },
+    { 
+        "frage": "Was ist eine Grundvoraussetzung für die Gültigkeit der islamischen Ehe?", 
+        "antworten": ["Die gegenseitige Zustimmung", "Eine große Feier", "Dieselbe Nationalität", "Ein gemeinsames Haus"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Ehe im Islam ist ein Vertrag. Die absolute und unzweifelhafte Zustimmung beider Partner (Ijab und Qabul) ist zwingende Voraussetzung."
+    },
+    { 
+        "frage": "Wie viele Zeugen sind bei einem islamischen Ehevertrag (Nikah) mindestens erforderlich?", 
+        "antworten": ["Zwei muslimische Zeugen", "Einer", "Drei", "Vier"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Laut der Mehrheit der Gelehrten sind für einen gültigen Ehevertrag mindestens zwei gerechte, muslimische Zeugen notwendig."
+    },
+    { 
+        "frage": "Wie nennt man das traditionelle islamische Hochzeitsessen?", 
+        "antworten": ["Walima", "Nikah", "Mahr", "Khula"], 
+        "richtige_antwort_index": 0,
+        "erklaerung": "Die Walima ist das Hochzeitsfest. Der Prophet (s.a.w.s.) sagte: 'Richte ein Hochzeitsmahl (Walima) aus, und sei es nur mit einem Schaf.' (Bukhari)."
+    }
+]
