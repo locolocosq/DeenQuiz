@@ -1,0 +1,1352 @@
+[
+  {
+    "question": "Wie viele Pflichtgebete gibt es am Tag?",
+    "answer": "5",
+    "explanation": "Muslime beten fünfmal täglich."
+  },
+  {
+    "question": "In welcher Stadt steht die Kaaba?",
+    "answer": "Mekka",
+    "explanation": "Die Kaaba befindet sich in Mekka."
+  },
+  {
+    "question": "Wie heißt der Fastenmonat?",
+    "answer": "Ramadan",
+    "explanation": "Im Ramadan fasten Muslime tagsüber."
+  },
+  {
+    "question": "Wie heißt das heilige Buch im Islam?",
+    "answer": "Quran",
+    "explanation": "Der Quran ist das heilige Buch des Islam."
+  },
+  {
+    "question": "In welche Richtung beten Muslime?",
+    "answer": "Qibla",
+    "explanation": "Muslime beten in Richtung der Kaaba."
+  },
+  {
+    "question": "Wie heißt der Ruf zum Gebet?",
+    "answer": "Adhan",
+    "explanation": "Der Adhan ist der islamische Gebetsruf."
+  },
+  {
+    "question": "Wie heißt die Waschung vor dem Gebet?",
+    "answer": "Wudu",
+    "explanation": "Vor dem Gebet machen Muslime Wudu."
+  },
+  {
+    "question": "Wie heißt die Gebetsnische in der Moschee?",
+    "answer": "Mihrab",
+    "explanation": "Der Mihrab zeigt die Gebetsrichtung an."
+  },
+  {
+    "question": "Wie heißt die Kanzel in der Moschee?",
+    "answer": "Mimbar",
+    "explanation": "Der Mimbar ist der erhöhte Platz zum Sprechen in der Moschee."
+  },
+  {
+    "question": "Wie heißt die Person, die das Gebet leitet?",
+    "answer": "Imam",
+    "explanation": "Der Imam leitet das Gebet."
+  },
+  {
+    "question": "Wie heißt die Person, die zum Gebet ruft?",
+    "answer": "Muezzin",
+    "explanation": "Der Muezzin spricht den Gebetsruf."
+  },
+  {
+    "question": "Wie heißt die kleine Pilgerfahrt nach Mekka?",
+    "answer": "Umrah",
+    "explanation": "Die Umrah ist die kleinere Pilgerfahrt."
+  },
+  {
+    "question": "Wie heißt die große Pilgerfahrt nach Mekka?",
+    "answer": "Hajj",
+    "explanation": "Die Hajj ist die große Pilgerfahrt."
+  },
+  {
+    "question": "Wie heißt der besondere Brunnen in Mekka?",
+    "answer": "Zamzam",
+    "explanation": "Zamzam ist ein besonderer Brunnen in Mekka."
+  },
+  {
+    "question": "Wie heißt die freiwillige Spende im Islam?",
+    "answer": "Sadaqah",
+    "explanation": "Sadaqah ist eine freiwillige Spende."
+  },
+  {
+    "question": "Wie heißt die verpflichtende Spende im Islam?",
+    "answer": "Zakat",
+    "explanation": "Zakat ist eine verpflichtende Spende für Bedürftige."
+  },
+  {
+    "question": "Wie heißt das Bittgebet im Islam?",
+    "answer": "Dua",
+    "explanation": "Eine Dua ist ein persönliches Bittgebet."
+  },
+  {
+    "question": "Wie heißt der islamische Festtag nach Ramadan?",
+    "answer": "Eid",
+    "explanation": "Nach Ramadan feiern Muslime Eid."
+  },
+  {
+    "question": "Wie heißt die Mahlzeit vor dem Fasten am Morgen?",
+    "answer": "Suhur",
+    "explanation": "Suhur ist die Mahlzeit vor Beginn des Fastens."
+  },
+  {
+    "question": "Wie heißt die Mahlzeit zum Fastenbrechen am Abend?",
+    "answer": "Iftar",
+    "explanation": "Iftar ist die Mahlzeit nach Sonnenuntergang."
+  },
+  {
+    "question": "Wie heißt die Verbeugung im Gebet?",
+    "answer": "Ruku",
+    "explanation": "Ruku ist die Verbeugung im Gebet."
+  },
+  {
+    "question": "Wie heißt die Niederwerfung im Gebet?",
+    "answer": "Sujud",
+    "explanation": "Sujud ist die Niederwerfung im Gebet."
+  },
+  {
+    "question": "Wie heißt das Pflichtgebet am Morgen?",
+    "answer": "Fajr",
+    "explanation": "Fajr ist das erste Pflichtgebet des Tages."
+  },
+  {
+    "question": "Wie heißt das Mittagsgebet?",
+    "answer": "Dhuhr",
+    "explanation": "Dhuhr ist das Pflichtgebet am Mittag."
+  },
+  {
+    "question": "Wie heißt das Nachmittagsgebet?",
+    "answer": "Asr",
+    "explanation": "Asr ist das Pflichtgebet am Nachmittag."
+  },
+  {
+    "question": "Wie heißt das Gebet nach Sonnenuntergang?",
+    "answer": "Maghrib",
+    "explanation": "Maghrib ist das Gebet am Abend."
+  },
+  {
+    "question": "Wie heißt das Nachtgebet?",
+    "answer": "Isha",
+    "explanation": "Isha ist das Pflichtgebet in der Nacht."
+  },
+  {
+    "question": "Wie heißt das schwarze Tuch der Kaaba?",
+    "answer": "Kiswah",
+    "explanation": "Die Kiswah bedeckt die Kaaba."
+  },
+  {
+    "question": "Wie heißt ein Teppich zum Beten?",
+    "answer": "Gebetsteppich",
+    "explanation": "Ein Gebetsteppich wird für das Gebet benutzt."
+  },
+  {
+    "question": "Wie heißt eine Kette mit Perlen zum Zählen von Lobpreisungen?",
+    "answer": "Tasbih",
+    "explanation": "Ein Tasbih ist eine Gebetskette."
+  },
+  {
+    "question": "Wie heißt ein anderes Wort für Tasbih?",
+    "answer": "Misbaha",
+    "explanation": "Misbaha ist ein anderes Wort für Tasbih."
+  },
+  {
+    "question": "Wie heißt ein Holzstäbchen zum Reinigen der Zähne?",
+    "answer": "Miswak",
+    "explanation": "Miswak wird zur Zahnpflege benutzt."
+  },
+  {
+    "question": "Wie heißt ein hohes Turmteil einer Moschee?",
+    "answer": "Minarett",
+    "explanation": "Ein Minarett ist ein hoher Turm an einer Moschee."
+  },
+  {
+    "question": "Wie heißt das runde Dach auf vielen Moscheen?",
+    "answer": "Kuppel",
+    "explanation": "Eine Kuppel ist ein rundes Dach."
+  },
+  {
+    "question": "Wie heißt das Kopftuch muslimischer Frauen?",
+    "answer": "Hijab",
+    "explanation": "Der Hijab bedeckt Haare und Hals."
+  },
+  {
+    "question": "Wie heißt das lange lockere Gewand für Frauen?",
+    "answer": "Abaya",
+    "explanation": "Eine Abaya ist ein langes lockeres Kleidungsstück."
+  },
+  {
+    "question": "Wie heißt das lange Gewand für Männer?",
+    "answer": "Thawb",
+    "explanation": "Ein Thawb ist ein langes Gewand für Männer."
+  },
+  {
+    "question": "Wie heißt die runde Kopfbedeckung mancher Männer?",
+    "answer": "Kufi",
+    "explanation": "Eine Kufi ist eine runde Kopfbedeckung."
+  },
+  {
+    "question": "Wie heißt der Hügel in Mekka zusammen mit Marwa?",
+    "answer": "Safa",
+    "explanation": "Safa ist ein Hügel in Mekka."
+  },
+  {
+    "question": "Wie heißt der zweite Hügel neben Safa?",
+    "answer": "Marwa",
+    "explanation": "Marwa ist ein Hügel in Mekka."
+  },
+  {
+    "question": "Wie heißt der Ort bei Mekka, den Pilger während der Hajj besuchen?",
+    "answer": "Mina",
+    "explanation": "Mina ist ein wichtiger Ort während der Hajj."
+  },
+  {
+    "question": "Wie heißt der wichtige Pilgerort Arafat?",
+    "answer": "Arafat",
+    "explanation": "Arafat ist ein zentraler Ort der Hajj."
+  },
+  {
+    "question": "Wie heißt der Ort, an dem Pilger übernachten und Steine sammeln?",
+    "answer": "Muzdalifah",
+    "explanation": "Muzdalifah ist ein Ort während der Hajj."
+  },
+  {
+    "question": "Wie heißt der Ort des symbolischen Steinwerfens?",
+    "answer": "Jamarat",
+    "explanation": "Bei den Jamarat werfen Pilger symbolisch Steine."
+  },
+  {
+    "question": "Wie heißt die Kleidung der Pilger?",
+    "answer": "Ihram",
+    "explanation": "Ihram ist die besondere Kleidung und der Zustand der Pilger."
+  },
+  {
+    "question": "Wie heißt etwas, das im Islam erlaubt ist?",
+    "answer": "Halal",
+    "explanation": "Halal bedeutet erlaubt."
+  },
+  {
+    "question": "Wie heißt etwas, das im Islam verboten ist?",
+    "answer": "Haram",
+    "explanation": "Haram bedeutet verboten."
+  },
+  {
+    "question": "Wie heißt eine Lampe, die oft im Ramadan benutzt wird?",
+    "answer": "Laterne",
+    "explanation": "Laternen werden oft als Ramadan-Dekoration benutzt."
+  },
+  {
+    "question": "Welche Frucht wird oft zum Fastenbrechen gegessen?",
+    "answer": "Dattel",
+    "explanation": "Viele Muslime brechen ihr Fasten mit Datteln."
+  },
+  {
+    "question": "Wie heißt ein islamischer Gruß zum Fest?",
+    "answer": "Eid",
+    "explanation": "Eid ist ein islamischer Festtag und wird als Festgruß genannt."
+  },
+  {
+    "question": "Wie heißt das Freitagsgebet der Muslime?",
+    "answer": "Jumuah",
+    "explanation": "Jumuah ist das besondere Gemeinschaftsgebet am Freitag."
+  },
+  {
+    "question": "Wie heißt die Ansprache vor dem Freitagsgebet?",
+    "answer": "Khutbah",
+    "explanation": "Die Khutbah ist die Predigt vor dem Freitagsgebet."
+  },
+  {
+    "question": "Wie heißt das freiwillige Nachtgebet?",
+    "answer": "Tahajjud",
+    "explanation": "Tahajjud ist ein freiwilliges Gebet in der Nacht."
+  },
+  {
+    "question": "Wie heißt das Gebet mit ungerader Zahl an Gebetseinheiten?",
+    "answer": "Witr",
+    "explanation": "Witr ist ein Gebet mit ungerader Anzahl an Rakah."
+  },
+  {
+    "question": "Wie heißt die Reinheit vor dem Gebet allgemein?",
+    "answer": "Taharah",
+    "explanation": "Taharah bedeutet rituelle Reinheit."
+  },
+  {
+    "question": "Wie heißt die Nacht im Ramadan, in der der Quran herabgesandt wurde?",
+    "answer": "LaylatulQadr",
+    "explanation": "Laylatul Qadr ist eine besonders gesegnete Nacht im Ramadan."
+  },
+  {
+    "question": "Wie heißt das Gebet, das oft im Ramadan nachts gebetet wird?",
+    "answer": "Tarawih",
+    "explanation": "Tarawih ist ein freiwilliges Nachtgebet im Ramadan."
+  },
+  {
+    "question": "Wie heißt die erste Sure im Quran?",
+    "answer": "AlFatiha",
+    "explanation": "Al-Fatiha ist die erste Sure des Quran."
+  },
+  {
+    "question": "Wie heißt die letzte Sure im Quran?",
+    "answer": "AnNas",
+    "explanation": "An-Nas ist die letzte Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die längste Sure im Quran?",
+    "answer": "AlBaqarah",
+    "explanation": "Al-Baqarah ist die längste Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die Sure mit dem Namen Der Mensch?",
+    "answer": "AlInsan",
+    "explanation": "Al-Insan ist eine Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die Sure mit dem Namen Die Aufrichtigkeit?",
+    "answer": "AlIkhlas",
+    "explanation": "Al-Ikhlas ist eine kurze und bekannte Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die Sure mit dem Namen Die Morgendämmerung?",
+    "answer": "AlFalaq",
+    "explanation": "Al-Falaq ist eine Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die Sure mit dem Namen Der Elefant?",
+    "answer": "AlFil",
+    "explanation": "Al-Fil ist eine Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die Sure mit dem Namen Quraisch?",
+    "answer": "Quraysh",
+    "explanation": "Quraysh ist eine Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die Sure mit dem Namen Die Menschheit?",
+    "answer": "AnNas",
+    "explanation": "An-Nas bedeutet die Menschheit."
+  },
+  {
+    "question": "Wie heißt die Nachtreise des Propheten?",
+    "answer": "Isra",
+    "explanation": "Isra ist die nächtliche Reise des Propheten."
+  },
+  {
+    "question": "Wie heißt der Aufstieg in den Himmel?",
+    "answer": "Miraj",
+    "explanation": "Miraj ist der Aufstieg in den Himmel."
+  },
+  {
+    "question": "Wie heißt das islamische Glaubensbekenntnis?",
+    "answer": "Shahada",
+    "explanation": "Die Shahada ist das Glaubensbekenntnis im Islam."
+  },
+  {
+    "question": "Wie heißt das Pflichtfasten im Islam?",
+    "answer": "Sawm",
+    "explanation": "Sawm bedeutet das Fasten im Islam."
+  },
+  {
+    "question": "Wie heißt die Pilgerfahrt als Säule des Islam?",
+    "answer": "Hajj",
+    "explanation": "Die Hajj ist eine der fünf Säulen des Islam."
+  },
+  {
+    "question": "Wie heißt die Abgabe für Bedürftige als Säule des Islam?",
+    "answer": "Zakat",
+    "explanation": "Zakat ist eine der fünf Säulen des Islam."
+  },
+  {
+    "question": "Wie heißt das Gebet als Säule des Islam?",
+    "answer": "Salah",
+    "explanation": "Salah ist eine der fünf Säulen des Islam."
+  },
+  {
+    "question": "Wie heißt das Fastenbrechenfest?",
+    "answer": "EidulFitr",
+    "explanation": "Eid ul-Fitr ist das Fest nach dem Ramadan."
+  },
+  {
+    "question": "Wie heißt das Opferfest?",
+    "answer": "EidulAdha",
+    "explanation": "Eid ul-Adha ist das Opferfest."
+  },
+  {
+    "question": "Wie heißt die Auswanderung des Propheten von Mekka nach Medina?",
+    "answer": "Hijrah",
+    "explanation": "Hijrah ist die Auswanderung von Mekka nach Medina."
+  },
+  {
+    "question": "Wie heißt die Stadt Medina früher?",
+    "answer": "Yathrib",
+    "explanation": "Yathrib ist der frühere Name von Medina."
+  },
+  {
+    "question": "Wie heißt die Moschee des Propheten in Medina?",
+    "answer": "Nabawi",
+    "explanation": "Al-Masjid an-Nabawi ist die Prophetenmoschee in Medina."
+  },
+  {
+    "question": "Wie heißt die erste Moschee im Islam?",
+    "answer": "Quba",
+    "explanation": "Quba gilt als erste Moschee im Islam."
+  },
+  {
+    "question": "Wie heißt die fernste Moschee in Jerusalem?",
+    "answer": "Aqsa",
+    "explanation": "Al-Aqsa ist eine bekannte Moschee in Jerusalem."
+  },
+  {
+    "question": "Wie heißt der Felsenbau in Jerusalem?",
+    "answer": "Sakhrah",
+    "explanation": "Die Kuppel des Felsens ist ein bekanntes islamisches Bauwerk."
+  },
+  {
+    "question": "Wie heißt die Mutter der Gläubigen, die Tochter von Abu Bakr war?",
+    "answer": "Aisha",
+    "explanation": "Aisha war eine Ehefrau des Propheten."
+  },
+  {
+    "question": "Wie heißt der erste Kalif im Islam?",
+    "answer": "AbuBakr",
+    "explanation": "Abu Bakr war der erste Kalif nach dem Propheten."
+  },
+  {
+    "question": "Wie heißt der zweite Kalif im Islam?",
+    "answer": "Umar",
+    "explanation": "Umar war der zweite Kalif."
+  },
+  {
+    "question": "Wie heißt der dritte Kalif im Islam?",
+    "answer": "Uthman",
+    "explanation": "Uthman war der dritte Kalif."
+  },
+  {
+    "question": "Wie heißt der vierte Kalif im Islam?",
+    "answer": "Ali",
+    "explanation": "Ali war der vierte Kalif."
+  },
+  {
+    "question": "Wie heißt der Engel, der die Offenbarung brachte?",
+    "answer": "Jibril",
+    "explanation": "Jibril brachte dem Propheten die Offenbarung."
+  },
+  {
+    "question": "Wie heißt der Engel, der für den Tod zuständig ist?",
+    "answer": "MalakulMawt",
+    "explanation": "Malak ul-Mawt ist der Engel des Todes."
+  },
+  {
+    "question": "Wie heißt der Engel, der die Trompete blasen wird?",
+    "answer": "Israfil",
+    "explanation": "Israfil wird am Jüngsten Tag die Trompete blasen."
+  },
+  {
+    "question": "Wie heißt der Engel, der mit Versorgung verbunden wird?",
+    "answer": "Mikail",
+    "explanation": "Mikail ist ein bekannter Engel im Islam."
+  },
+  {
+    "question": "Wie heißt das Paradies im Islam?",
+    "answer": "Jannah",
+    "explanation": "Jannah ist das Paradies."
+  },
+  {
+    "question": "Wie heißt die Hölle im Islam?",
+    "answer": "Jahannam",
+    "explanation": "Jahannam ist die Hölle."
+  },
+  {
+    "question": "Wie heißt das gute Schicksal oder die Vorherbestimmung?",
+    "answer": "Qadr",
+    "explanation": "Qadr bedeutet Vorherbestimmung."
+  },
+  {
+    "question": "Wie heißt Dankbarkeit auf Arabisch im islamischen Sprachgebrauch?",
+    "answer": "Shukr",
+    "explanation": "Shukr bedeutet Dankbarkeit."
+  },
+  {
+    "question": "Wie heißt Geduld auf Arabisch im islamischen Sprachgebrauch?",
+    "answer": "Sabr",
+    "explanation": "Sabr bedeutet Geduld."
+  },
+  {
+    "question": "Wie heißt Aufrichtigkeit auf Arabisch im islamischen Sprachgebrauch?",
+    "answer": "Ikhlas",
+    "explanation": "Ikhlas bedeutet Aufrichtigkeit."
+  },
+  {
+    "question": "Wie heißt Vertrauen auf Allah?",
+    "answer": "Tawakkul",
+    "explanation": "Tawakkul bedeutet Vertrauen auf Allah."
+  },
+  {
+    "question": "Wie heißt Gottesbewusstsein oder Frömmigkeit?",
+    "answer": "Taqwa",
+    "explanation": "Taqwa bedeutet Gottesfurcht und Bewusstsein für Allah."
+  },
+  {
+    "question": "Wie heißt das Gedenken an Allah?",
+    "answer": "Dhikr",
+    "explanation": "Dhikr bedeutet das Gedenken an Allah."
+  },
+  {
+    "question": "Wie heißt das Bittgebet um Vergebung?",
+    "answer": "Istighfar",
+    "explanation": "Istighfar bedeutet, Allah um Vergebung zu bitten."
+  },
+  {
+    "question": "Wer war der erste Prophet?",
+    "answer": "Adam",
+    "explanation": "Adam war der erste Mensch und der erste Prophet."
+  },
+  {
+    "question": "Welcher Prophet baute die Arche?",
+    "answer": "Nuh",
+    "explanation": "Nuh baute die Arche auf Allahs Befehl."
+  },
+  {
+    "question": "Welcher Prophet wurde ins Feuer geworfen?",
+    "answer": "Ibrahim",
+    "explanation": "Ibrahim wurde von seinem Volk ins Feuer geworfen."
+  },
+  {
+    "question": "Welcher Prophet war der Sohn von Ibrahim?",
+    "answer": "Ismail",
+    "explanation": "Ismail war ein Sohn des Propheten Ibrahim."
+  },
+  {
+    "question": "Welcher Prophet war ebenfalls ein Sohn von Ibrahim?",
+    "answer": "Ishaq",
+    "explanation": "Ishaq war ebenfalls ein Sohn des Propheten Ibrahim."
+  },
+  {
+    "question": "Welcher Prophet bekam die Taurat?",
+    "answer": "Musa",
+    "explanation": "Musa erhielt die Taurat von Allah."
+  },
+  {
+    "question": "Welcher Prophet sprach mit Allah?",
+    "answer": "Musa",
+    "explanation": "Musa ist dafür bekannt, dass Allah mit ihm sprach."
+  },
+  {
+    "question": "Welcher Prophet wurde in einem Korb auf dem Wasser ausgesetzt?",
+    "answer": "Musa",
+    "explanation": "Musa wurde als Baby in einem Korb auf dem Wasser ausgesetzt."
+  },
+  {
+    "question": "Welcher Prophet teilte mit Allahs Hilfe das Meer?",
+    "answer": "Musa",
+    "explanation": "Allah ließ für Musa das Meer sich teilen."
+  },
+  {
+    "question": "Welcher Prophet wurde von einem großen Fisch verschluckt?",
+    "answer": "Yunus",
+    "explanation": "Yunus wurde von einem großen Fisch verschluckt."
+  },
+  {
+    "question": "Welcher Prophet war für seine Geduld in schwerer Prüfung bekannt?",
+    "answer": "Ayyub",
+    "explanation": "Ayyub blieb in schweren Prüfungen geduldig."
+  },
+  {
+    "question": "Welcher Prophet konnte mit Allahs Erlaubnis Träume deuten?",
+    "answer": "Yusuf",
+    "explanation": "Yusuf war dafür bekannt, Träume richtig zu deuten."
+  },
+  {
+    "question": "Welcher Prophet wurde von seinen Brüdern in einen Brunnen geworfen?",
+    "answer": "Yusuf",
+    "explanation": "Yusuf wurde von seinen Brüdern in einen Brunnen geworfen."
+  },
+  {
+    "question": "Welcher Prophet wurde später ein angesehener Mann in Ägypten?",
+    "answer": "Yusuf",
+    "explanation": "Yusuf bekam später eine hohe Stellung in Ägypten."
+  },
+  {
+    "question": "Welcher Prophet war der Vater von Yusuf?",
+    "answer": "Yaqub",
+    "explanation": "Yaqub war der Vater des Propheten Yusuf."
+  },
+  {
+    "question": "Welcher Prophet verlor wegen Trauer um seinen Sohn sein Augenlicht?",
+    "answer": "Yaqub",
+    "explanation": "Yaqub wurde vor Trauer um Yusuf blind."
+  },
+  {
+    "question": "Welcher Prophet konnte mit Allahs Erlaubnis Kranke heilen?",
+    "answer": "Isa",
+    "explanation": "Isa heilte mit Allahs Erlaubnis Kranke."
+  },
+  {
+    "question": "Welcher Prophet sprach schon als Baby?",
+    "answer": "Isa",
+    "explanation": "Isa sprach als Baby mit Allahs Erlaubnis."
+  },
+  {
+    "question": "Welcher Prophet wurde ohne Vater geboren?",
+    "answer": "Isa",
+    "explanation": "Isa wurde auf wunderbare Weise ohne Vater geboren."
+  },
+  {
+    "question": "Welcher Prophet baute mit seinem Sohn die Kaaba?",
+    "answer": "Ibrahim",
+    "explanation": "Ibrahim baute zusammen mit Ismail die Kaaba."
+  },
+  {
+    "question": "Welcher Prophet sollte seinen Sohn opfern?",
+    "answer": "Ibrahim",
+    "explanation": "Ibrahim sah im Traum, dass er seinen Sohn opfern sollte."
+  },
+  {
+    "question": "Welcher Prophet war als vertrauenswürdig bekannt und hieß Al-Amin?",
+    "answer": "Muhammad",
+    "explanation": "Muhammad war für seine Ehrlichkeit und Vertrauenswürdigkeit bekannt."
+  },
+  {
+    "question": "Welcher Prophet erhielt den Quran?",
+    "answer": "Muhammad",
+    "explanation": "Muhammad erhielt den Quran als Offenbarung."
+  },
+  {
+    "question": "Welcher Prophet wanderte von Mekka nach Medina aus?",
+    "answer": "Muhammad",
+    "explanation": "Muhammad machte die Hijrah von Mekka nach Medina."
+  },
+  {
+    "question": "Welcher Prophet bekam den Zabur?",
+    "answer": "Dawud",
+    "explanation": "Dawud erhielt den Zabur."
+  },
+  {
+    "question": "Welcher Prophet besiegte Jalut mit Allahs Erlaubnis?",
+    "answer": "Dawud",
+    "explanation": "Dawud besiegte Jalut mit Allahs Hilfe."
+  },
+  {
+    "question": "Welcher Prophet konnte mit Allahs Erlaubnis die Sprache der Tiere verstehen?",
+    "answer": "Sulaiman",
+    "explanation": "Sulaiman verstand mit Allahs Erlaubnis die Sprache der Tiere."
+  },
+  {
+    "question": "Welcher Prophet war der Sohn von Dawud?",
+    "answer": "Sulaiman",
+    "explanation": "Sulaiman war der Sohn des Propheten Dawud."
+  },
+  {
+    "question": "Welcher Prophet wurde zu den Leuten von Madyan gesandt?",
+    "answer": "Shuayb",
+    "explanation": "Shuayb wurde zu den Leuten von Madyan gesandt."
+  },
+  {
+    "question": "Welcher Prophet wurde zu Aad gesandt?",
+    "answer": "Hud",
+    "explanation": "Hud wurde zum Volk Aad gesandt."
+  },
+  {
+    "question": "Welcher Prophet wurde zu Thamud gesandt?",
+    "answer": "Salih",
+    "explanation": "Salih wurde zum Volk Thamud gesandt."
+  },
+  {
+    "question": "Welchem Propheten wurde die Kamelstute als Zeichen gegeben?",
+    "answer": "Salih",
+    "explanation": "Die Kamelstute war ein Zeichen für das Volk von Salih."
+  },
+  {
+    "question": "Welcher Prophet lebte viele Jahre unter seinem Volk und rief es zu Allah?",
+    "answer": "Nuh",
+    "explanation": "Nuh rief sein Volk sehr lange zu Allah."
+  },
+  {
+    "question": "Welcher Prophet wurde in den Brunnen geworfen und später ins Gefängnis gebracht?",
+    "answer": "Yusuf",
+    "explanation": "Yusuf wurde erst in den Brunnen geworfen und später ins Gefängnis gebracht."
+  },
+  {
+    "question": "Welcher Prophet floh aus Ägypten und kehrte später zurück?",
+    "answer": "Musa",
+    "explanation": "Musa verließ Ägypten und kehrte später mit Allahs Botschaft zurück."
+  },
+  {
+    "question": "Welcher Prophet erhielt Wunder mit seinem Stock?",
+    "answer": "Musa",
+    "explanation": "Musa bekam mit seinem Stock besondere Wunder von Allah."
+  },
+  {
+    "question": "Welcher Prophet wurde von Allah vor den Plänen seiner Feinde gerettet und erhoben?",
+    "answer": "Isa",
+    "explanation": "Allah rettete Isa vor seinen Feinden."
+  },
+  {
+    "question": "Welcher Prophet hatte einen frommen Vater namens Zakariya?",
+    "answer": "Yahya",
+    "explanation": "Yahya war der Sohn des Propheten Zakariya."
+  },
+  {
+    "question": "Welcher Prophet betete um ein Kind im hohen Alter?",
+    "answer": "Zakariya",
+    "explanation": "Zakariya bat Allah im hohen Alter um ein Kind."
+  },
+  {
+    "question": "Welcher Prophet war der Sohn von Zakariya?",
+    "answer": "Yahya",
+    "explanation": "Yahya war der Sohn von Zakariya."
+  },
+  {
+    "question": "Welcher Prophet war bekannt für Weisheit und gerechte Urteile?",
+    "answer": "Sulaiman",
+    "explanation": "Sulaiman war für Weisheit und gerechte Entscheidungen bekannt."
+  },
+  {
+    "question": "Welcher Prophet machte Dua im Bauch des Fisches?",
+    "answer": "Yunus",
+    "explanation": "Yunus rief Allah an, als er im Bauch des Fisches war."
+  },
+  {
+    "question": "Welcher Prophet war Zimmermann und baute die Arche?",
+    "answer": "Nuh",
+    "explanation": "Nuh baute die Arche, um die Gläubigen zu retten."
+  },
+  {
+    "question": "Welcher Prophet zerbrach die Götzen seines Volkes?",
+    "answer": "Ibrahim",
+    "explanation": "Ibrahim zeigte seinem Volk die Falschheit der Götzen."
+  },
+  {
+    "question": "Welcher Prophet wurde als schön beschrieben und war Yusufs Vater?",
+    "answer": "Yaqub",
+    "explanation": "Yaqub war der Vater von Yusuf und ein Prophet Allahs."
+  },
+  {
+    "question": "Welcher Prophet wurde wegen einer Prüfung schwer krank und blieb standhaft?",
+    "answer": "Ayyub",
+    "explanation": "Ayyub blieb trotz Krankheit geduldig und standhaft."
+  },
+  {
+    "question": "Welcher Prophet erhielt die Offenbarung auf dem Berg Sinai?",
+    "answer": "Musa",
+    "explanation": "Musa erhielt Offenbarung auf dem Berg Sinai."
+  },
+  {
+    "question": "Welcher Prophet wurde zu Bani Israil gesandt und erhielt viele Zeichen?",
+    "answer": "Musa",
+    "explanation": "Musa wurde zu Bani Israil gesandt."
+  },
+  {
+    "question": "Welcher Prophet war für seine schöne Stimme beim Lesen bekannt?",
+    "answer": "Dawud",
+    "explanation": "Dawud war für seine schöne Stimme bekannt."
+  },
+  {
+    "question": "Welcher Prophet war der letzte Prophet im Islam?",
+    "answer": "Muhammad",
+    "explanation": "Muhammad ist der letzte Prophet im Islam."
+  },
+  {
+    "question": "Welcher Prophet wurde aus Lehm erschaffen?",
+    "answer": "Adam",
+    "explanation": "Adam war der erste Mensch, den Allah erschuf."
+  },
+  {
+    "question": "Wie hieß die Frau von Adam?",
+    "answer": "Hawwa",
+    "explanation": "Hawwa ist der Name der Frau von Adam."
+  },
+  {
+    "question": "Welcher Prophet warnte sein Volk vor der großen Flut?",
+    "answer": "Nuh",
+    "explanation": "Nuh rief sein Volk lange zu Allah und warnte sie vor Strafe."
+  },
+  {
+    "question": "Welcher Prophet nahm die Gläubigen in einer Arche mit?",
+    "answer": "Nuh",
+    "explanation": "Allah ließ Nuh eine Arche bauen, um die Gläubigen zu retten."
+  },
+  {
+    "question": "Welcher Prophet wurde zum Volk Aad gesandt?",
+    "answer": "Hud",
+    "explanation": "Hud war der Prophet, der zu Aad gesandt wurde."
+  },
+  {
+    "question": "Welcher Prophet rief das Volk Thamud zu Allah?",
+    "answer": "Salih",
+    "explanation": "Salih wurde zum Volk Thamud gesandt."
+  },
+  {
+    "question": "Bei welchem Propheten war die Kamelstute ein Zeichen?",
+    "answer": "Salih",
+    "explanation": "Die Kamelstute war ein Zeichen für das Volk von Salih."
+  },
+  {
+    "question": "Welcher Prophet zerbrach die Götzen seines Volkes?",
+    "answer": "Ibrahim",
+    "explanation": "Ibrahim zeigte seinem Volk die Falschheit ihrer Götzen."
+  },
+  {
+    "question": "Welcher Prophet blieb im Feuer unversehrt?",
+    "answer": "Ibrahim",
+    "explanation": "Allah rettete Ibrahim, als er ins Feuer geworfen wurde."
+  },
+  {
+    "question": "Welcher Prophet baute zusammen mit Ismail die Kaaba?",
+    "answer": "Ibrahim",
+    "explanation": "Ibrahim errichtete mit seinem Sohn Ismail die Kaaba."
+  },
+  {
+    "question": "Welcher Prophet war der Sohn von Ibrahim und half beim Bau der Kaaba?",
+    "answer": "Ismail",
+    "explanation": "Ismail war der Sohn von Ibrahim und half beim Bau der Kaaba."
+  },
+  {
+    "question": "Welcher Prophet ist der Vater von Yaqub?",
+    "answer": "Ishaq",
+    "explanation": "Ishaq war der Vater des Propheten Yaqub."
+  },
+  {
+    "question": "Welcher Prophet hatte zwölf Söhne?",
+    "answer": "Yaqub",
+    "explanation": "Yaqub hatte viele Söhne, darunter Yusuf."
+  },
+  {
+    "question": "Welcher Prophet sah elf Sterne, die Sonne und den Mond im Traum?",
+    "answer": "Yusuf",
+    "explanation": "Yusuf sah diesen besonderen Traum in seiner Kindheit."
+  },
+  {
+    "question": "Welcher Prophet deutete die Träume von Mitgefangenen?",
+    "answer": "Yusuf",
+    "explanation": "Yusuf deutete im Gefängnis die Träume anderer Menschen."
+  },
+  {
+    "question": "Welcher Prophet deutete den Traum des Königs von Ägypten?",
+    "answer": "Yusuf",
+    "explanation": "Yusuf erklärte dem König den Traum von den Jahren des Überflusses und der Knappheit."
+  },
+  {
+    "question": "Welcher Prophet wurde zum Volk von Sodom gesandt?",
+    "answer": "Lut",
+    "explanation": "Lut wurde zu seinem Volk gesandt, um es zu warnen."
+  },
+  {
+    "question": "Welcher Prophet wurde zu Madyan gesandt?",
+    "answer": "Shuayb",
+    "explanation": "Shuayb wurde zum Volk von Madyan gesandt."
+  },
+  {
+    "question": "Welcher Prophet erhielt die Taurat?",
+    "answer": "Musa",
+    "explanation": "Musa erhielt die Taurat von Allah."
+  },
+  {
+    "question": "Welcher Prophet stand Firawn gegenüber?",
+    "answer": "Musa",
+    "explanation": "Musa wurde gesandt, um Firawn zur Wahrheit zu rufen."
+  },
+  {
+    "question": "Wie heißt das heilige Buch im Islam?",
+    "answer": "Quran",
+    "explanation": "Der Quran ist das heilige Buch im Islam."
+  },
+  {
+    "question": "Wie viele Suren hat der Quran?",
+    "answer": "114",
+    "explanation": "Der Quran besteht aus 114 Suren."
+  },
+  {
+    "question": "Wie heißt die erste Sure im Quran?",
+    "answer": "Al-Fatiha",
+    "explanation": "Al-Fatiha ist die erste Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die letzte Sure im Quran?",
+    "answer": "An-Nas",
+    "explanation": "An-Nas ist die letzte Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die längste Sure im Quran?",
+    "answer": "Al-Baqarah",
+    "explanation": "Al-Baqarah ist die längste Sure im Quran."
+  },
+  {
+    "question": "Wie heißt die kürzeste Sure im Quran?",
+    "answer": "Al-Kawthar",
+    "explanation": "Al-Kawthar ist die kürzeste Sure im Quran."
+  },
+  {
+    "question": "In welcher Sprache wurde der Quran offenbart?",
+    "answer": "Arabisch",
+    "explanation": "Der Quran wurde in arabischer Sprache offenbart."
+  },
+  {
+    "question": "Wem wurde der Quran offenbart?",
+    "answer": "Muhammad",
+    "explanation": "Der Quran wurde dem Propheten Muhammad offenbart."
+  },
+  {
+    "question": "Welcher Engel brachte die Offenbarung?",
+    "answer": "Jibril",
+    "explanation": "Jibril brachte den Quran als Offenbarung."
+  },
+  {
+    "question": "In welcher Höhle begann die Offenbarung?",
+    "answer": "Hira",
+    "explanation": "Die ersten Verse wurden in der Höhle Hira offenbart."
+  },
+  {
+    "question": "In welchem Monat begann die Offenbarung des Quran?",
+    "answer": "Ramadan",
+    "explanation": "Die Offenbarung des Quran begann im Monat Ramadan."
+  },
+  {
+    "question": "Wie viele Jahre dauerte die Offenbarung des Quran?",
+    "answer": "23",
+    "explanation": "Der Quran wurde über etwa 23 Jahre hinweg offenbart."
+  },
+  {
+    "question": "Wie alt war der Prophet bei der ersten Offenbarung?",
+    "answer": "40",
+    "explanation": "Der Prophet war 40 Jahre alt, als die erste Offenbarung kam."
+  },
+  {
+    "question": "Was war das erste offenbarte Wort?",
+    "answer": "Iqra",
+    "explanation": "Das erste offenbarte Wort war Iqra."
+  },
+  {
+    "question": "Aus welcher Sure stammen die ersten offenbarten Verse?",
+    "answer": "Al-Alaq",
+    "explanation": "Die ersten offenbarten Verse stammen aus Surah Al-Alaq."
+  },
+  {
+    "question": "Wie heißt die erste Sure im Mus'haf?",
+    "answer": "Al-Fatiha",
+    "explanation": "Al-Fatiha steht am Anfang des Quran."
+  },
+  {
+    "question": "Wie heißt eine Sure im Quran noch?",
+    "answer": "Kapitel",
+    "explanation": "Eine Sure ist ein Kapitel im Quran."
+  },
+  {
+    "question": "Wie heißt ein Vers im Quran?",
+    "answer": "Ayah",
+    "explanation": "Ein einzelner Vers im Quran heißt Ayah."
+  },
+  {
+    "question": "Wie heißt jemand, der den ganzen Quran auswendig kann?",
+    "answer": "Hafiz",
+    "explanation": "Ein Hafiz hat den ganzen Quran auswendig gelernt."
+  },
+  {
+    "question": "Welche Sure muss in jedem Rakah gelesen werden?",
+    "answer": "Al-Fatiha",
+    "explanation": "Al-Fatiha wird in jeder Gebetseinheit gelesen."
+  },
+  {
+    "question": "Welche Sure beginnt mit Alhamdu lillahi Rabbil Alamin?",
+    "answer": "Al-Fatiha",
+    "explanation": "Diese Worte stehen am Anfang von Al-Fatiha."
+  },
+  {
+    "question": "Welche Sure ist als Herz des Quran bekannt?",
+    "answer": "Ya-Sin",
+    "explanation": "Ya-Sin wird oft als Herz des Quran bezeichnet."
+  },
+  {
+    "question": "Welche Sure erzählt von der Kuh?",
+    "answer": "Al-Baqarah",
+    "explanation": "Al-Baqarah bedeutet Die Kuh."
+  },
+  {
+    "question": "Welche Sure erzählt vom Elefanten?",
+    "answer": "Al-Fil",
+    "explanation": "Al-Fil bedeutet Der Elefant."
+  },
+  {
+    "question": "Welche Sure bedeutet Die Aufrichtigkeit?",
+    "answer": "Al-Ikhlas",
+    "explanation": "Al-Ikhlas ist eine kurze und bekannte Sure."
+  },
+  {
+    "question": "Welche Sure bedeutet Die Morgendämmerung?",
+    "answer": "Al-Falaq",
+    "explanation": "Al-Falaq ist eine Sure am Ende des Quran."
+  },
+  {
+    "question": "Welche Sure bedeutet Die Menschheit?",
+    "answer": "An-Nas",
+    "explanation": "An-Nas ist die letzte Sure im Quran."
+  },
+  {
+    "question": "Welche Sure bedeutet Die Eröffnung?",
+    "answer": "Al-Fatiha",
+    "explanation": "Al-Fatiha bedeutet Die Eröffnung."
+  },
+  {
+    "question": "Welche Sure ist die zweite im Quran?",
+    "answer": "Al-Baqarah",
+    "explanation": "Al-Baqarah steht nach Al-Fatiha."
+  },
+  {
+    "question": "Welche Sure ist die dritte im Quran?",
+    "answer": "Ali-Imran",
+    "explanation": "Ali-Imran ist die dritte Sure im Quran."
+  },
+  {
+    "question": "Welche Sure ist die vierte im Quran?",
+    "answer": "An-Nisa",
+    "explanation": "An-Nisa ist die vierte Sure im Quran."
+  },
+  {
+    "question": "Welche Sure erwähnt Maryam im Namen?",
+    "answer": "Maryam",
+    "explanation": "Surah Maryam trägt den Namen von Maryam."
+  },
+  {
+    "question": "Welche Sure erwähnt Yusuf im Namen?",
+    "answer": "Yusuf",
+    "explanation": "Surah Yusuf trägt den Namen des Propheten Yusuf."
+  },
+  {
+    "question": "Welche Sure erwähnt Nuh im Namen?",
+    "answer": "Nuh",
+    "explanation": "Surah Nuh trägt den Namen des Propheten Nuh."
+  },
+  {
+    "question": "Welche Sure erwähnt Ibrahim im Namen?",
+    "answer": "Ibrahim",
+    "explanation": "Surah Ibrahim trägt den Namen des Propheten Ibrahim."
+  },
+  {
+    "question": "Welche Sure erwähnt Muhammad im Namen?",
+    "answer": "Muhammad",
+    "explanation": "Surah Muhammad trägt den Namen des Propheten Muhammad."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Biene?",
+    "answer": "An-Nahl",
+    "explanation": "An-Nahl bedeutet Die Biene."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Ameisen?",
+    "answer": "An-Naml",
+    "explanation": "An-Naml bedeutet Die Ameisen."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Spinne?",
+    "answer": "Al-Ankabut",
+    "explanation": "Al-Ankabut bedeutet Die Spinne."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Das Eisen?",
+    "answer": "Al-Hadid",
+    "explanation": "Al-Hadid bedeutet Das Eisen."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Das Licht?",
+    "answer": "An-Nur",
+    "explanation": "An-Nur bedeutet Das Licht."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Das Königtum?",
+    "answer": "Al-Mulk",
+    "explanation": "Al-Mulk bedeutet Das Königtum."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Der Freitag?",
+    "answer": "Al-Jumuah",
+    "explanation": "Al-Jumuah bedeutet Der Freitag."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Heuchler?",
+    "answer": "Al-Munafiqun",
+    "explanation": "Al-Munafiqun bedeutet Die Heuchler."
+  },
+  {
+    "question": "Welche Sure beginnt nicht mit Bismillah?",
+    "answer": "At-Tawbah",
+    "explanation": "At-Tawbah ist die Sure, die nicht mit Bismillah beginnt."
+  },
+  {
+    "question": "Welche Sure wird auch als Schutzsure mitgelesen und ist sehr kurz?",
+    "answer": "Al-Ikhlas",
+    "explanation": "Al-Ikhlas ist eine sehr kurze und bekannte Sure."
+  },
+  {
+    "question": "Welche zwei Suren werden oft als Schutzsuren zusammen gelesen?",
+    "answer": "Al-Falaq und An-Nas",
+    "explanation": "Diese beiden Suren werden oft gemeinsam zum Schutz gelesen."
+  },
+  {
+    "question": "Welche Sure erzählt die Geschichte von Ashab al-Fil?",
+    "answer": "Al-Fil",
+    "explanation": "Surah Al-Fil berichtet von den Leuten des Elefanten."
+  },
+  {
+    "question": "Welche Sure erzählt die Geschichte von Yusuf besonders ausführlich?",
+    "answer": "Yusuf",
+    "explanation": "Die Geschichte von Yusuf steht besonders zusammenhängend in Surah Yusuf."
+  },
+  {
+    "question": "Welcher Prophet wird im Quran am häufigsten erwähnt?",
+    "answer": "Musa",
+    "explanation": "Musa ist der am häufigsten erwähnte Prophet im Quran."
+  },
+  {
+    "question": "Welche Sure hat keine Basmala am Anfang?",
+    "answer": "At-Tawbah",
+    "explanation": "At-Tawbah ist die einzige Sure im Quran, die nicht mit der Basmala beginnt."
+  },
+  {
+    "question": "Welche Sure hat zwei Basmala?",
+    "answer": "An-Naml",
+    "explanation": "An-Naml enthält die Basmala am Anfang und noch einmal in Vers 30."
+  },
+  {
+    "question": "Welche Sure ist die längste im Quran?",
+    "answer": "Al-Baqarah",
+    "explanation": "Al-Baqarah ist die längste Sure im Quran."
+  },
+  {
+    "question": "Welche Sure ist die kürzeste im Quran?",
+    "answer": "Al-Kawthar",
+    "explanation": "Al-Kawthar ist die kürzeste Sure im Quran."
+  },
+  {
+    "question": "Welche Sure wird Umm al-Kitab genannt?",
+    "answer": "Al-Fatiha",
+    "explanation": "Al-Fatiha wird auch Umm al-Kitab genannt."
+  },
+  {
+    "question": "Welche Sure wird auch Umm al-Quran genannt?",
+    "answer": "Al-Fatiha",
+    "explanation": "Al-Fatiha hat mehrere besondere Namen, darunter Umm al-Quran."
+  },
+  {
+    "question": "Welche Sure wird in jedem Rakah gelesen?",
+    "answer": "Al-Fatiha",
+    "explanation": "Al-Fatiha wird in jeder Gebetseinheit gelesen."
+  },
+  {
+    "question": "Welche Sure wird oft als Herz des Quran bezeichnet?",
+    "answer": "Ya-Sin",
+    "explanation": "Ya-Sin wird oft als Herz des Quran bezeichnet."
+  },
+  {
+    "question": "Welche Sure wird oft vor dem Schlafen gelesen und ist als Schutz bekannt?",
+    "answer": "Al-Mulk",
+    "explanation": "Al-Mulk wird oft mit Schutz in Verbindung gebracht."
+  },
+  {
+    "question": "Welche Sure enthält Ayat al-Kursi?",
+    "answer": "Al-Baqarah",
+    "explanation": "Ayat al-Kursi steht in Surah Al-Baqarah."
+  },
+  {
+    "question": "Welche Sure enthält den längsten Vers im Quran?",
+    "answer": "Al-Baqarah",
+    "explanation": "Der längste Vers im Quran befindet sich in Al-Baqarah."
+  },
+  {
+    "question": "Welche Sure beginnt mit Alhamdu lillahi Rabbil Alamin?",
+    "answer": "Al-Fatiha",
+    "explanation": "So beginnt Surah Al-Fatiha."
+  },
+  {
+    "question": "Welche Sure beginnt mit Iqra?",
+    "answer": "Al-Alaq",
+    "explanation": "Al-Alaq beginnt mit dem Wort Iqra."
+  },
+  {
+    "question": "Welche Sure war mit ihren ersten Versen die erste offenbarte Sure?",
+    "answer": "Al-Alaq",
+    "explanation": "Die ersten offenbarten Verse stammen aus Surah Al-Alaq."
+  },
+  {
+    "question": "Welche Sure wurde vollständig auf einmal offenbart und ist sehr bekannt für Tauhid?",
+    "answer": "Al-Ikhlas",
+    "explanation": "Al-Ikhlas ist eine kurze Sure über die Einzigkeit Allahs."
+  },
+  {
+    "question": "Welche Sure wird auch Baraah genannt?",
+    "answer": "At-Tawbah",
+    "explanation": "At-Tawbah hat auch den Namen Baraah."
+  },
+  {
+    "question": "Welche Sure trägt den Namen einer Kuh?",
+    "answer": "Al-Baqarah",
+    "explanation": "Al-Baqarah bedeutet Die Kuh."
+  },
+  {
+    "question": "Welche Sure trägt den Namen einer Biene?",
+    "answer": "An-Nahl",
+    "explanation": "An-Nahl bedeutet Die Biene."
+  },
+  {
+    "question": "Welche Sure trägt den Namen einer Ameise?",
+    "answer": "An-Naml",
+    "explanation": "An-Naml bedeutet Die Ameise."
+  },
+  {
+    "question": "Welche Sure trägt den Namen einer Spinne?",
+    "answer": "Al-Ankabut",
+    "explanation": "Al-Ankabut bedeutet Die Spinne."
+  },
+  {
+    "question": "Welche Sure trägt den Namen eines Elefanten?",
+    "answer": "Al-Fil",
+    "explanation": "Al-Fil bedeutet Der Elefant."
+  },
+  {
+    "question": "Welche Sure trägt den Namen eines Lichts?",
+    "answer": "An-Nur",
+    "explanation": "An-Nur bedeutet Das Licht."
+  },
+  {
+    "question": "Welche Sure trägt den Namen von Eisen?",
+    "answer": "Al-Hadid",
+    "explanation": "Al-Hadid bedeutet Das Eisen."
+  },
+  {
+    "question": "Welche Sure trägt den Namen eines Berges nicht, sondern eines Ortes mit Kaaba-Bezug?",
+    "answer": "Al-Balad",
+    "explanation": "Al-Balad bedeutet Die Stadt und bezieht sich auf Mekka."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Höhle?",
+    "answer": "Al-Kahf",
+    "explanation": "Al-Kahf bedeutet Die Höhle."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Der Freitag?",
+    "answer": "Al-Jumuah",
+    "explanation": "Al-Jumuah bedeutet Der Freitag."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Heuchler?",
+    "answer": "Al-Munafiqun",
+    "explanation": "Al-Munafiqun bedeutet Die Heuchler."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Das Königtum?",
+    "answer": "Al-Mulk",
+    "explanation": "Al-Mulk bedeutet Das Königtum."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Auferstehung?",
+    "answer": "Al-Qiyamah",
+    "explanation": "Al-Qiyamah bedeutet Die Auferstehung."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Der Mensch?",
+    "answer": "Al-Insan",
+    "explanation": "Al-Insan bedeutet Der Mensch."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Sonne?",
+    "answer": "Ash-Shams",
+    "explanation": "Ash-Shams bedeutet Die Sonne."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Nacht?",
+    "answer": "Al-Layl",
+    "explanation": "Al-Layl bedeutet Die Nacht."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Morgendämmerung?",
+    "answer": "Al-Fajr",
+    "explanation": "Al-Fajr bedeutet Die Morgendämmerung."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Der Morgen?",
+    "answer": "Ad-Duha",
+    "explanation": "Ad-Duha bedeutet Der Morgen."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Das Erdbeben?",
+    "answer": "Az-Zalzalah",
+    "explanation": "Az-Zalzalah bedeutet Das Erdbeben."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Zeit?",
+    "answer": "Al-Asr",
+    "explanation": "Al-Asr bedeutet Die Zeit."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Feige?",
+    "answer": "At-Tin",
+    "explanation": "At-Tin bedeutet Die Feige."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Aufrichtigkeit?",
+    "answer": "Al-Ikhlas",
+    "explanation": "Al-Ikhlas bedeutet Die Aufrichtigkeit."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Morgendämmerung als Schutzsure am Ende des Quran?",
+    "answer": "Al-Falaq",
+    "explanation": "Al-Falaq ist eine der beiden bekannten Schutzsuren."
+  },
+  {
+    "question": "Welche Sure trägt den Namen Die Menschen und ist die letzte Sure?",
+    "answer": "An-Nas",
+    "explanation": "An-Nas ist die letzte Sure im Quran."
+  },
+  {
+    "question": "Welche Sure enthält die Geschichte der Leute der Höhle?",
+    "answer": "Al-Kahf",
+    "explanation": "Die Geschichte der Leute der Höhle steht in Surah Al-Kahf."
+  },
+  {
+    "question": "Welche Sure enthält die zusammenhängende Geschichte von Yusuf?",
+    "answer": "Yusuf",
+    "explanation": "Die Geschichte von Yusuf steht besonders zusammenhängend in dieser Sure."
+  },
+  {
+    "question": "Welche Sure enthält die Geschichte von Maryam im Namen?",
+    "answer": "Maryam",
+    "explanation": "Surah Maryam trägt ihren Namen."
+  },
+  {
+    "question": "Welche Sure enthält den Namen des Propheten Muhammad als Surenname?",
+    "answer": "Muhammad",
+    "explanation": "Es gibt eine Sure mit dem Namen Muhammad."
+  },
+  {
+    "question": "Welche Sure enthält den Namen des Propheten Nuh als Surenname?",
+    "answer": "Nuh",
+    "explanation": "Es gibt eine Sure mit dem Namen Nuh."
+  },
+  {
+    "question": "Welche Sure enthält den Namen des Propheten Ibrahim als Surenname?",
+    "answer": "Ibrahim",
+    "explanation": "Es gibt eine Sure mit dem Namen Ibrahim."
+  },
+  {
+    "question": "Welche Sure enthält den Namen des Propheten Yusuf als Surenname?",
+    "answer": "Yusuf",
+    "explanation": "Es gibt eine Sure mit dem Namen Yusuf."
+  },
+  {
+    "question": "Welche Sure enthält den Namen einer Frau als Surenname?",
+    "answer": "Maryam",
+    "explanation": "Maryam ist die Sure mit dem Namen einer Frau."
+  },
+  {
+    "question": "Welche Sure gilt als eine der beiden Muawwidhat?",
+    "answer": "Al-Falaq",
+    "explanation": "Al-Falaq gehört zusammen mit An-Nas zu den beiden Schutzsuren."
+  },
+  {
+    "question": "Welche Sure gilt als die zweite der beiden Muawwidhat?",
+    "answer": "An-Nas",
+    "explanation": "An-Nas gehört zusammen mit Al-Falaq zu den beiden Schutzsuren."
+  }
+]

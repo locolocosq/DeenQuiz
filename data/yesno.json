@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Fajr",
+    "explanation": "Das erste Pflichtgebet am frühen Morgen."
+  },
+  {
+    "text": "Dhuhr",
+    "explanation": "Das Pflichtgebet am Mittag."
+  },
+  {
+    "text": "Asr",
+    "explanation": "Das Pflichtgebet am Nachmittag."
+  },
+  {
+    "text": "Maghrib",
+    "explanation": "Das Pflichtgebet nach Sonnenuntergang."
+  },
+  {
+    "text": "Isha",
+    "explanation": "Das Pflichtgebet in der Nacht."
+  },
+  {
+    "text": "Tahajjud",
+    "explanation": "Ein freiwilliges Gebet in der Nacht."
+  },
+  {
+    "text": "Witr",
+    "explanation": "Ein Gebet mit ungerader Anzahl an Gebetseinheiten."
+  },
+  {
+    "text": "Tarawih",
+    "explanation": "Ein besonderes Nachtgebet im Ramadan."
+  },
+  {
+    "text": "Jumuah",
+    "explanation": "Das besondere Freitagsgebet der Muslime."
+  },
+  {
+    "text": "Khutbah",
+    "explanation": "Die Predigt vor dem Freitagsgebet."
+  },
+  {
+    "text": "Tayammum",
+    "explanation": "Eine rituelle Reinigung ohne Wasser."
+  },
+  {
+    "text": "Ghusl",
+    "explanation": "Die vollständige rituelle Waschung des Körpers."
+  },
+  {
+    "text": "Sujud",
+    "explanation": "Die Niederwerfung im Gebet."
+  },
+  {
+    "text": "Ruku",
+    "explanation": "Die Verbeugung im Gebet."
+  },
+  {
+    "text": "Tashahhud",
+    "explanation": "Ein gesprochener Teil des Gebets im Sitzen."
+  },
+  {
+    "text": "Taslim",
+    "explanation": "Der Abschluss des Gebets mit dem Salam."
+  },
+  {
+    "text": "Takbir",
+    "explanation": "Das Sagen von Allahu Akbar."
+  },
+  {
+    "text": "Qunut",
+    "explanation": "Ein besonderes Bittgebet in bestimmten Gebeten."
+  },
+  {
+    "text": "Rakah",
+    "explanation": "Eine Gebetseinheit im Salah."
+  },
+  {
+    "text": "Sutrah",
+    "explanation": "Eine Abgrenzung vor einer betenden Person."
+  },
+  {
+    "text": "Jannah",
+    "explanation": "Das Paradies im Jenseits."
+  },
+  {
+    "text": "Jahannam",
+    "explanation": "Die Hölle im Jenseits."
+  },
+  {
+    "text": "Akhirah",
+    "explanation": "Das Leben nach dem Tod."
+  },
+  {
+    "text": "Dunya",
+    "explanation": "Das diesseitige Leben auf der Welt."
+  },
+  {
+    "text": "Tawhid",
+    "explanation": "Der Glaube an die Einzigkeit Allahs."
+  },
+  {
+    "text": "Iman",
+    "explanation": "Der Glaube eines Menschen."
+  },
+  {
+    "text": "Ihsan",
+    "explanation": "Allah auf die beste Weise zu dienen."
+  },
+  {
+    "text": "Taqwa",
+    "explanation": "Gottesbewusstsein und Ehrfurcht vor Allah."
+  },
+  {
+    "text": "Sabr",
+    "explanation": "Geduld in schweren oder leichten Situationen."
+  },
+  {
+    "text": "Shukr",
+    "explanation": "Dankbarkeit gegenüber Allah."
+  },
+  {
+    "text": "Barakah",
+    "explanation": "Segen und vermehrtes Gutes von Allah."
+  },
+  {
+    "text": "Rahmah",
+    "explanation": "Barmherzigkeit und Gnade."
+  },
+  {
+    "text": "Tawakkul",
+    "explanation": "Vertrauen auf Allah."
+  },
+  {
+    "text": "Ikhlas",
+    "explanation": "Aufrichtigkeit nur für Allah."
+  },
+  {
+    "text": "Riya",
+    "explanation": "Eine gute Tat zu zeigen, um von Menschen gesehen zu werden."
+  },
+  {
+    "text": "Amanah",
+    "explanation": "Etwas anvertraut bekommen und ehrlich bewahren."
+  },
+  {
+    "text": "Sidq",
+    "explanation": "Wahrhaftigkeit und Ehrlichkeit."
+  },
+  {
+    "text": "Adab",
+    "explanation": "Gute islamische Manieren."
+  },
+  {
+    "text": "Akhlaq",
+    "explanation": "Der Charakter und das Verhalten eines Menschen."
+  },
+  {
+    "text": "Ghibah",
+    "explanation": "Schlecht über jemanden reden, wenn er nicht da ist."
+  },
+  {
+    "text": "Hasad",
+    "explanation": "Neid auf das, was jemand anderes hat."
+  },
+  {
+    "text": "Kibr",
+    "explanation": "Hochmut und Überheblichkeit."
+  },
+  {
+    "text": "Fitnah",
+    "explanation": "Eine schwere Prüfung oder Versuchung."
+  },
+  {
+    "text": "Deen",
+    "explanation": "Die Religion als Lebensweise im Islam."
+  },
+  {
+    "text": "Ummah",
+    "explanation": "Die weltweite Gemeinschaft der Muslime."
+  },
+  {
+    "text": "Aqidah",
+    "explanation": "Die islamischen Glaubensgrundlagen."
+  },
+  {
+    "text": "Fiqh",
+    "explanation": "Das Verstehen islamischer Regeln."
+  },
+  {
+    "text": "Sunnah",
+    "explanation": "Die überlieferte Lebensweise des Propheten."
+  },
+  {
+    "text": "Hadith",
+    "explanation": "Eine Überlieferung über Worte oder Handlungen des Propheten."
+  },
+  {
+    "text": "Seerah",
+    "explanation": "Die Lebensgeschichte des Propheten Muhammad."
+  },
+  {
+    "text": "Nikah",
+    "explanation": "Die islamische Eheschließung."
+  },
+  {
+    "text": "Mahr",
+    "explanation": "Die Brautgabe bei einer islamischen Eheschließung."
+  },
+  {
+    "text": "Walimah",
+    "explanation": "Das Festessen nach einer Hochzeit."
+  },
+  {
+    "text": "Janazah",
+    "explanation": "Das islamische Totengebet oder die Beerdigung."
+  },
+  {
+    "text": "Kafan",
+    "explanation": "Das weiße Tuch für die Bestattung."
+  },
+  {
+    "text": "Qabr",
+    "explanation": "Das Grab eines Verstorbenen."
+  },
+  {
+    "text": "Mayyit",
+    "explanation": "Eine verstorbene Person."
+  },
+  {
+    "text": "Tawbah",
+    "explanation": "Die Reue über eine Sünde und die Rückkehr zu Allah."
+  },
+  {
+    "text": "Istighfar",
+    "explanation": "Die Bitte an Allah um Vergebung."
+  },
+  {
+    "text": "Dhikr",
+    "explanation": "Das Gedenken an Allah mit Worten."
+  },
+  {
+    "text": "Salawat",
+    "explanation": "Segenswünsche für den Propheten Muhammad."
+  },
+  {
+    "text": "Nasihah",
+    "explanation": "Ein guter und aufrichtiger Rat."
+  },
+  {
+    "text": "Halal",
+    "explanation": "Etwas, das im Islam erlaubt ist."
+  },
+  {
+    "text": "Haram",
+    "explanation": "Etwas, das im Islam verboten ist."
+  },
+  {
+    "text": "Makruh",
+    "explanation": "Etwas, das im Islam unerwünscht ist."
+  },
+  {
+    "text": "Mubah",
+    "explanation": "Etwas, das religiös erlaubt und neutral ist."
+  },
+  {
+    "text": "Fard",
+    "explanation": "Etwas, das im Islam verpflichtend ist."
+  },
+  {
+    "text": "Wajib",
+    "explanation": "Eine verpflichtende Handlung im Islam."
+  },
+  {
+    "text": "Sunnah",
+    "explanation": "Eine überlieferte Handlung des Propheten."
+  },
+  {
+    "text": "Mustahabb",
+    "explanation": "Etwas, das empfohlen und gut ist."
+  },
+  {
+    "text": "Shirk",
+    "explanation": "Allah in der Anbetung Partner beizugesellen."
+  },
+  {
+    "text": "Kufr",
+    "explanation": "Unglaube oder das Leugnen der Wahrheit."
+  },
+  {
+    "text": "Nifaq",
+    "explanation": "Heuchelei im Glauben."
+  },
+  {
+    "text": "Bidah",
+    "explanation": "Eine religiöse Neuerung."
+  },
+  {
+    "text": "Dawah",
+    "explanation": "Andere zum Islam oder zum Guten einladen."
+  },
+  {
+    "text": "Ummah",
+    "explanation": "Die Gemeinschaft aller Muslime."
+  },
+  {
+    "text": "Mufti",
+    "explanation": "Ein Gelehrter, der religiöse Rechtsauskünfte gibt."
+  },
+  {
+    "text": "Fatwa",
+    "explanation": "Eine religiöse Rechtsauskunft."
+  },
+  {
+    "text": "Qadi",
+    "explanation": "Ein islamischer Richter."
+  },
+  {
+    "text": "Hafiz",
+    "explanation": "Eine Person, die den ganzen Quran auswendig kann."
+  },
+  {
+    "text": "Qari",
+    "explanation": "Eine Person, die den Quran schön und korrekt rezitiert."
+  },
+  {
+    "text": "Tafsir",
+    "explanation": "Die Erklärung der Bedeutung von Quran-Versen."
+  },
+  {
+    "text": "Tajwid",
+    "explanation": "Die Regeln für das richtige Lesen des Quran."
+  },
+  {
+    "text": "Ayah",
+    "explanation": "Ein Vers im Quran."
+  },
+  {
+    "text": "Surah",
+    "explanation": "Ein Kapitel im Quran."
+  },
+  {
+    "text": "Juz",
+    "explanation": "Ein Teil des Quran."
+  },
+  {
+    "text": "Hizb",
+    "explanation": "Ein weiterer Abschnitt des Quran."
+  },
+  {
+    "text": "Manzil",
+    "explanation": "Ein größerer Leseabschnitt im Quran."
+  },
+  {
+    "text": "Tarbiyah",
+    "explanation": "Die gute Erziehung und Entwicklung eines Menschen."
+  },
+  {
+    "text": "Adhan",
+    "explanation": "Der Ruf zum Gebet."
+  },
+  {
+    "text": "Iqamah",
+    "explanation": "Der zweite Gebetsruf direkt vor dem Gebet."
+  },
+  {
+    "text": "Qunut",
+    "explanation": "Ein besonderes Bittgebet in bestimmten Gebeten."
+  },
+  {
+    "text": "Sutrah",
+    "explanation": "Eine Abgrenzung vor einer betenden Person."
+  },
+  {
+    "text": "Rakah",
+    "explanation": "Eine Gebetseinheit."
+  },
+  {
+    "text": "Qiyam",
+    "explanation": "Das Stehen im Gebet."
+  },
+  {
+    "text": "Tashahhud",
+    "explanation": "Ein gesprochener Teil des Gebets im Sitzen."
+  },
+  {
+    "text": "Taslim",
+    "explanation": "Der Abschluss des Gebets mit dem Salam."
+  },
+  {
+    "text": "Khushoo",
+    "explanation": "Innere Demut und Konzentration im Gebet."
+  },
+  {
+    "text": "Barzakh",
+    "explanation": "Der Zustand zwischen Tod und Auferstehung."
+  },
+  {
+    "text": "Qiyamah",
+    "explanation": "Der Tag der Auferstehung."
+  },
+  {
+    "text": "Israfil",
+    "explanation": "Ein Engel, der am Jüngsten Tag in das Horn blasen wird."
+  },
+  {
+    "text": "Jibril",
+    "explanation": "Der Engel, der die Offenbarung zu den Propheten brachte."
+  },
+  {
+    "text": "Mikail",
+    "explanation": "Ein Engel, der mit Versorgung und Regen verbunden ist."
+  },
+  {
+    "text": "Malak",
+    "explanation": "Das arabische Wort für Engel."
+  },
+  {
+    "text": "Jannah",
+    "explanation": "Das Paradies im Jenseits."
+  },
+  {
+    "text": "Jahannam",
+    "explanation": "Die Hölle im Jenseits."
+  },
+  {
+    "text": "Akhirah",
+    "explanation": "Das Leben nach dem Tod."
+  },
+  {
+    "text": "Dunya",
+    "explanation": "Das diesseitige Leben auf der Welt."
+  },
+  {
+    "text": "Mizan",
+    "explanation": "Die Waage der Taten am Jüngsten Tag."
+  },
+  {
+    "text": "Sirat",
+    "explanation": "Die Brücke, über die am Jüngsten Tag gegangen wird."
+  },
+  {
+    "text": "Hisab",
+    "explanation": "Die Abrechnung der Taten im Jenseits."
+  },
+  {
+    "text": "Barzakh",
+    "explanation": "Der Zustand zwischen Tod und Auferstehung."
+  },
+  {
+    "text": "Qadr",
+    "explanation": "Die göttliche Vorherbestimmung."
+  },
+  {
+    "text": "Tawhid",
+    "explanation": "Der Glaube an die Einzigkeit Allahs."
+  },
+  {
+    "text": "Risalah",
+    "explanation": "Die Botschaft, die Allah durch seine Gesandten übermittelt."
+  },
+  {
+    "text": "Nubuwwah",
+    "explanation": "Das Prophetentum im Islam."
+  },
+  {
+    "text": "Wahy",
+    "explanation": "Die Offenbarung von Allah an einen Propheten."
+  },
+  {
+    "text": "Amanah",
+    "explanation": "Etwas Anvertrautes, das ehrlich bewahrt werden muss."
+  },
+  {
+    "text": "Sidq",
+    "explanation": "Wahrhaftigkeit und Ehrlichkeit."
+  },
+  {
+    "text": "Ikhlas",
+    "explanation": "Aufrichtigkeit nur für Allah."
+  },
+  {
+    "text": "Taqwa",
+    "explanation": "Gottesbewusstsein und Ehrfurcht vor Allah."
+  },
+  {
+    "text": "Sabr",
+    "explanation": "Geduld und Standhaftigkeit."
+  },
+  {
+    "text": "Shukr",
+    "explanation": "Dankbarkeit gegenüber Allah."
+  },
+  {
+    "text": "Rahmah",
+    "explanation": "Barmherzigkeit und Gnade."
+  },
+  {
+    "text": "Adl",
+    "explanation": "Gerechtigkeit und Fairness."
+  },
+  {
+    "text": "Ihsan",
+    "explanation": "Allah auf die beste Weise zu dienen."
+  },
+  {
+    "text": "Haya",
+    "explanation": "Schamhaftigkeit und Zurückhaltung."
+  },
+  {
+    "text": "Adab",
+    "explanation": "Gute Manieren und respektvolles Verhalten."
+  },
+  {
+    "text": "Akhlaq",
+    "explanation": "Der Charakter und das Verhalten eines Menschen."
+  },
+  {
+    "text": "Birr",
+    "explanation": "Frömmigkeit und rechtschaffenes Handeln."
+  },
+  {
+    "text": "Ithm",
+    "explanation": "Eine Sünde oder schuldhafte Tat."
+  },
+  {
+    "text": "Dhanb",
+    "explanation": "Eine Sünde oder Verfehlung."
+  },
+  {
+    "text": "Khayr",
+    "explanation": "Etwas Gutes oder Nutzenbringendes."
+  },
+  {
+    "text": "Shar",
+    "explanation": "Etwas Schlechtes oder Schädliches."
+  },
+  {
+    "text": "Tawbah",
+    "explanation": "Die Reue über eine Sünde und die Rückkehr zu Allah."
+  },
+  {
+    "text": "Istighfar",
+    "explanation": "Die Bitte um Vergebung bei Allah."
+  },
+  {
+    "text": "Dhikr",
+    "explanation": "Das Gedenken an Allah mit Worten oder im Herzen."
+  },
+  {
+    "text": "Dawah",
+    "explanation": "Andere zum Islam oder zum Guten einladen."
+  },
+  {
+    "text": "Nasihah",
+    "explanation": "Ein guter und aufrichtiger Rat."
+  },
+  {
+    "text": "Ummah",
+    "explanation": "Die Gemeinschaft aller Muslime."
+  },
+  {
+    "text": "Ansar",
+    "explanation": "Die Helfer aus Medina, die die Muslime unterstützten."
+  },
+  {
+    "text": "Muhajir",
+    "explanation": "Ein Muslim, der für den Glauben ausgewandert ist."
+  },
+  {
+    "text": "Hijrah",
+    "explanation": "Die Auswanderung des Propheten von Mekka nach Medina."
+  },
+  {
+    "text": "Seerah",
+    "explanation": "Die Lebensgeschichte des Propheten Muhammad."
+  },
+  {
+    "text": "Hadith",
+    "explanation": "Eine Überlieferung über Worte oder Handlungen des Propheten."
+  },
+  {
+    "text": "Athar",
+    "explanation": "Eine überlieferte Aussage von Gefährten oder frühen Muslimen."
+  },
+  {
+    "text": "Sahabi",
+    "explanation": "Ein Gefährte des Propheten Muhammad."
+  },
+  {
+    "text": "Tabii",
+    "explanation": "Eine Person aus der Generation nach den Gefährten."
+  },
+  {
+    "text": "Umrah",
+    "explanation": "Die kleine Pilgerfahrt nach Mekka."
+  },
+  {
+    "text": "Qiyamah",
+    "explanation": "Der Tag der Auferstehung."
+  }
+]

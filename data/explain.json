@@ -1,0 +1,1002 @@
+[
+  {
+    "text": "Ramadan",
+    "forbidden": ["Fasten", "Monat", "Essen"],
+    "explanation": "Fasten im besonderen Monat, in dem man tagsüber kein Essen nimmt."
+  },
+  {
+    "text": "Kaaba",
+    "forbidden": ["Mekka", "Würfel", "Moschee"],
+    "explanation": "Würfel in Mekka bei der heiligen Moschee."
+  },
+  {
+    "text": "Zakat",
+    "forbidden": ["Spende", "Geld", "Pflicht"],
+    "explanation": "Pflicht im Islam, bei der man Geld als Spende gibt."
+  },
+  {
+    "text": "Hadsch",
+    "forbidden": ["Reise", "Mekka", "Pilger"],
+    "explanation": "Reise nach Mekka, die ein Pilger macht."
+  },
+  {
+    "text": "Quran",
+    "forbidden": ["Buch", "Allah", "lesen"],
+    "explanation": "Buch von Allah, das Muslime lesen."
+  },
+  {
+    "text": "Moschee",
+    "forbidden": ["Gebet", "beten", "Gebäude"],
+    "explanation": "Gebäude, in dem Muslime beten und zum Gebet zusammenkommen."
+  },
+  {
+    "text": "Adhan",
+    "forbidden": ["Ruf", "Gebet", "Muezzin"],
+    "explanation": "Ruf zum Gebet, den der Muezzin macht."
+  },
+  {
+    "text": "Wudu",
+    "forbidden": ["waschen", "Wasser", "Reinigung"],
+    "explanation": "Reinigung mit Wasser, bei der man sich vor dem Gebet waschen muss."
+  },
+  {
+    "text": "Qibla",
+    "forbidden": ["Richtung", "Kaaba", "Gebet"],
+    "explanation": "Richtung zur Kaaba beim Gebet."
+  },
+  {
+    "text": "Dua",
+    "forbidden": ["Bittgebet", "bitten", "Hände"],
+    "explanation": "Bittgebet, bei dem viele mit den Händen bitten."
+  },
+  {
+    "text": "Salah",
+    "forbidden": ["Gebet", "5", "Pflicht"],
+    "explanation": "Pflicht im Islam, bei der man 5 Mal am Tag Gebet macht."
+  },
+  {
+    "text": "Sujud",
+    "forbidden": ["Stirn", "Boden", "Gebet"],
+    "explanation": "Teil vom Gebet, bei dem die Stirn den Boden berührt."
+  },
+  {
+    "text": "Ruku",
+    "forbidden": ["verbeugen", "Gebet", "stehen"],
+    "explanation": "Teil im Gebet zwischen stehen und sich verbeugen."
+  },
+  {
+    "text": "Iftar",
+    "forbidden": ["Fastenbrechen", "Abend", "Dattel"],
+    "explanation": "Fastenbrechen am Abend, oft zuerst mit einer Dattel."
+  },
+  {
+    "text": "Suhur",
+    "forbidden": ["Morgen", "Fasten", "Ramadan"],
+    "explanation": "Essen am Morgen vor dem Fasten im Ramadan."
+  },
+  {
+    "text": "Tasbih",
+    "forbidden": ["Perlen", "Kette", "zählen"],
+    "explanation": "Kette mit Perlen zum Zählen."
+  },
+  {
+    "text": "Misbaha",
+    "forbidden": ["Tasbih", "Perlen", "Kette"],
+    "explanation": "Anderes Wort für Tasbih, also eine Kette mit Perlen."
+  },
+  {
+    "text": "Minarett",
+    "forbidden": ["Turm", "Moschee", "hoch"],
+    "explanation": "Hoher Turm an einer Moschee."
+  },
+  {
+    "text": "Mihrab",
+    "forbidden": ["Nische", "Moschee", "Qibla"],
+    "explanation": "Nische in der Moschee, die die Qibla zeigt."
+  },
+  {
+    "text": "Mimbar",
+    "forbidden": ["Kanzel", "Moschee", "Predigt"],
+    "explanation": "Kanzel in der Moschee für die Predigt."
+  },
+  {
+    "text": "Imam",
+    "forbidden": ["Vorbeter", "Moschee", "Gebet"],
+    "explanation": "Vorbeter in der Moschee beim Gebet."
+  },
+  {
+    "text": "Muezzin",
+    "forbidden": ["Adhan", "Ruf", "Moschee"],
+    "explanation": "Person in der Moschee, die den Adhan als Ruf macht."
+  },
+  {
+    "text": "Hijab",
+    "forbidden": ["Kopftuch", "Frau", "Haare"],
+    "explanation": "Kopftuch für eine Frau, das die Haare bedeckt."
+  },
+  {
+    "text": "Niqab",
+    "forbidden": ["Gesicht", "Schleier", "Augen"],
+    "explanation": "Schleier für das Gesicht, bei dem die Augen frei bleiben."
+  },
+  {
+    "text": "Khimar",
+    "forbidden": ["Tuch", "Kopf", "Schultern"],
+    "explanation": "Tuch für Kopf und Schultern."
+  },
+  {
+    "text": "Abaya",
+    "forbidden": ["Gewand", "Frau", "lang"],
+    "explanation": "Langes Gewand für eine Frau."
+  },
+  {
+    "text": "Thawb",
+    "forbidden": ["Mann", "Gewand", "lang"],
+    "explanation": "Langes Gewand für einen Mann."
+  },
+  {
+    "text": "Qamis",
+    "forbidden": ["Hemd", "Gewand", "Mann"],
+    "explanation": "Langes Hemd oder Gewand für einen Mann."
+  },
+  {
+    "text": "Kufi",
+    "forbidden": ["Mütze", "Kopf", "Mann"],
+    "explanation": "Runde Mütze für den Kopf eines Mannes."
+  },
+  {
+    "text": "Miswak",
+    "forbidden": ["Zähne", "Holz", "putzen"],
+    "explanation": "Holz zum Putzen der Zähne."
+  },
+  {
+    "text": "Zamzam",
+    "forbidden": ["Brunnen", "Wasser", "Mekka"],
+    "explanation": "Besonderer Brunnen mit Wasser in Mekka."
+  },
+  {
+    "text": "Umrah",
+    "forbidden": ["Pilger", "Mekka", "klein"],
+    "explanation": "Kleine Reise eines Pilger nach Mekka."
+  },
+  {
+    "text": "Ihram",
+    "forbidden": ["weiß", "Kleidung", "Hadsch"],
+    "explanation": "Weiße Kleidung beim Hadsch."
+  },
+  {
+    "text": "Safa",
+    "forbidden": ["Hügel", "Mekka", "Marwa"],
+    "explanation": "Hügel in Mekka gegenüber von Marwa."
+  },
+  {
+    "text": "Marwa",
+    "forbidden": ["Hügel", "Safa", "Mekka"],
+    "explanation": "Hügel in Mekka gegenüber von Safa."
+  },
+  {
+    "text": "Arafat",
+    "forbidden": ["Hadsch", "Berg", "Pilger"],
+    "explanation": "Berg oder Ort beim Hadsch, wo viele Pilger stehen."
+  },
+  {
+    "text": "Mina",
+    "forbidden": ["Zelte", "Hadsch", "Mekka"],
+    "explanation": "Ort bei Mekka mit vielen Zelten während dem Hadsch."
+  },
+  {
+    "text": "Muzdalifah",
+    "forbidden": ["Steine", "Hadsch", "Nacht"],
+    "explanation": "Ort beim Hadsch, wo man in der Nacht Steine sammelt."
+  },
+  {
+    "text": "Jamarat",
+    "forbidden": ["Steine", "werfen", "Hadsch"],
+    "explanation": "Ort beim Hadsch, wo man Steine werfen muss."
+  },
+  {
+    "text": "Kiswah",
+    "forbidden": ["Kaaba", "schwarz", "Tuch"],
+    "explanation": "Schwarzes Tuch auf der Kaaba."
+  },
+  {
+    "text": "Sadaqah",
+    "forbidden": ["Spende", "freiwillig", "Geld"],
+    "explanation": "Freiwillig gegebene Spende oder Geld."
+  },
+  {
+    "text": "Halal",
+    "forbidden": ["erlaubt", "Islam", "essen"],
+    "explanation": "Im Islam erlaubt, auch beim Essen."
+  },
+  {
+    "text": "Haram",
+    "forbidden": ["verboten", "Islam", "erlaubt"],
+    "explanation": "Im Islam verboten und nicht erlaubt."
+  },
+  {
+    "text": "Bismillah",
+    "forbidden": ["Allah", "Name", "beginnen"],
+    "explanation": "Worte mit Allah und seinem Namen, die man vor etwas beginnen sagt."
+  },
+  {
+    "text": "Alhamdulillah",
+    "forbidden": ["Lob", "Dank", "Allah"],
+    "explanation": "Worte von Lob und Dank an Allah."
+  },
+  {
+    "text": "Subhanallah",
+    "forbidden": ["Lob", "Allah", "rein"],
+    "explanation": "Lob für Allah, dass er rein und vollkommen ist."
+  },
+  {
+    "text": "Allahuakbar",
+    "forbidden": ["groß", "Allah", "Takbir"],
+    "explanation": "Takbir, mit dem gesagt wird, dass Allah groß ist."
+  },
+  {
+    "text": "Shahada",
+    "forbidden": ["Glaubensbekenntnis", "Säule", "bezeugen"],
+    "explanation": "Glaubensbekenntnis der ersten Säule, mit dem man den Glauben bezeugen kann."
+  },
+  {
+    "text": "Jannah",
+    "forbidden": ["Paradies", "schön", "Garten"],
+    "explanation": "Schöner Garten des Paradies."
+  },
+  {
+    "text": "Jahannam",
+    "forbidden": ["Hölle", "Feuer", "Strafe"],
+    "explanation": "Ort der Hölle mit Feuer und Strafe."
+  },
+  {
+    "text": "Tawhid",
+    "forbidden": ["Allah", "eins", "einzig"],
+    "explanation": "Der Glaube, dass Allah eins und einzig ist."
+  },
+  {
+    "text": "Iman",
+    "forbidden": ["Glaube", "Herz", "Islam"],
+    "explanation": "Der innere Glaube im Herzen an die Grundlagen des Islam."
+  },
+  {
+    "text": "Ihsan",
+    "forbidden": ["schön", "Allah", "sehen"],
+    "explanation": "Allah so dienen, als ob man ihn sehen würde."
+  },
+  {
+    "text": "Dhikr",
+    "forbidden": ["Allah", "gedenken", "Worte"],
+    "explanation": "Worte, mit denen man Allah gedenken kann."
+  },
+  {
+    "text": "Istighfar",
+    "forbidden": ["Vergebung", "Allah", "Sünde"],
+    "explanation": "Bitte an Allah um Vergebung für eine Sünde."
+  },
+  {
+    "text": "Taqwa",
+    "forbidden": ["Allah", "Furcht", "bewusst"],
+    "explanation": "Bewusst mit Allah leben und aus Furcht vor ihm handeln."
+  },
+  {
+    "text": "Sabr",
+    "forbidden": ["Geduld", "schwer", "aushalten"],
+    "explanation": "Geduld, wenn man etwas schwer aushalten muss."
+  },
+  {
+    "text": "Shukr",
+    "forbidden": ["Dank", "Allah", "danken"],
+    "explanation": "Dank an Allah und ihm dafür danken."
+  },
+  {
+    "text": "Barakah",
+    "forbidden": ["Segen", "viel", "Allah"],
+    "explanation": "Segen von Allah, durch den etwas viel Gutes bekommt."
+  },
+  {
+    "text": "Rahmah",
+    "forbidden": ["Barmherzigkeit", "Allah", "Gnade"],
+    "explanation": "Barmherzigkeit und Gnade von Allah."
+  },
+  {
+    "text": "Niyyah",
+    "forbidden": ["Absicht", "Herz", "Handlung"],
+    "explanation": "Absicht im Herz vor einer Handlung."
+  },
+  {
+    "text": "Fitrah",
+    "forbidden": ["Natur", "Kind", "geboren"],
+    "explanation": "Die reine Natur, mit der ein Kind geboren wird."
+  },
+  {
+    "text": "Sunnah",
+    "forbidden": ["Prophet", "Vorbild", "Handlung"],
+    "explanation": "Handlung und Vorbild vom Propheten."
+  },
+  {
+    "text": "Hadith",
+    "forbidden": ["Prophet", "Aussage", "Überlieferung"],
+    "explanation": "Eine Überlieferung über eine Aussage oder Handlung des Propheten."
+  },
+  {
+    "text": "Seerah",
+    "forbidden": ["Leben", "Prophet", "Geschichte"],
+    "explanation": "Die Geschichte vom Leben des Propheten."
+  },
+  {
+    "text": "Aqidah",
+    "forbidden": ["Glaube", "Islam", "Grundlagen"],
+    "explanation": "Die Grundlagen vom Glaube im Islam."
+  },
+  {
+    "text": "Fiqh",
+    "forbidden": ["Regeln", "Islam", "Verstehen"],
+    "explanation": "Das Verstehen der Regeln im Islam."
+  },
+  {
+    "text": "Sharia",
+    "forbidden": ["Islam", "Regeln", "Weg"],
+    "explanation": "Der Weg und die Regeln im Islam."
+  },
+  {
+    "text": "Fatwa",
+    "forbidden": ["Antwort", "Regel", "Gelehrter"],
+    "explanation": "Eine Antwort über eine Regel von einem Gelehrter."
+  },
+  {
+    "text": "Scholar",
+    "forbidden": ["Gelehrter", "Islam", "Wissen"],
+    "explanation": "Eine Person mit viel Wissen im Islam, also ein Gelehrter."
+  },
+  {
+    "text": "Ummah",
+    "forbidden": ["Muslime", "Gemeinschaft", "weltweit"],
+    "explanation": "Die Gemeinschaft aller Muslime weltweit."
+  },
+  {
+    "text": "Ummati",
+    "forbidden": ["Muslim", "Gemeinschaft", "Prophet"],
+    "explanation": "Ein Muslim aus der Gemeinschaft des Propheten."
+  },
+  {
+    "text": "Akhirah",
+    "forbidden": ["Jenseits", "nach", "Tod"],
+    "explanation": "Das Jenseits nach dem Tod."
+  },
+  {
+    "text": "Dunya",
+    "forbidden": ["Welt", "Leben", "dieses"],
+    "explanation": "Dieses Leben in der Welt."
+  },
+  {
+    "text": "Qadr",
+    "forbidden": ["Bestimmung", "Allah", "Schicksal"],
+    "explanation": "Das Schicksal und die Bestimmung von Allah."
+  },
+  {
+    "text": "Tawakkul",
+    "forbidden": ["vertrauen", "Allah", "Herz"],
+    "explanation": "Mit dem Herz auf Allah vertrauen."
+  },
+  {
+    "text": "Ikhlas",
+    "forbidden": ["aufrichtig", "Allah", "rein"],
+    "explanation": "Rein und aufrichtig nur für Allah."
+  },
+  {
+    "text": "Riya",
+    "forbidden": ["zeigen", "Menschen", "Tat"],
+    "explanation": "Eine Tat für Menschen zeigen und nicht nur für Allah."
+  },
+  {
+    "text": "Halqah",
+    "forbidden": ["Kreis", "lernen", "Moschee"],
+    "explanation": "Ein Kreis zum Lernen, oft in der Moschee."
+  },
+  {
+    "text": "Khutbah",
+    "forbidden": ["Predigt", "Freitag", "Moschee"],
+    "explanation": "Die Predigt am Freitag in der Moschee."
+  },
+  {
+    "text": "Jumuah",
+    "forbidden": ["Freitag", "Gebet", "Moschee"],
+    "explanation": "Das besondere Gebet am Freitag in der Moschee."
+  },
+  {
+    "text": "Fajr",
+    "forbidden": ["Morgen", "Gebet", "früh"],
+    "explanation": "Das frühe Gebet am Morgen."
+  },
+  {
+    "text": "Dhuhr",
+    "forbidden": ["Mittag", "Gebet", "Sonne"],
+    "explanation": "Das Gebet am Mittag, wenn die Sonne hoch steht."
+  },
+  {
+    "text": "Asr",
+    "forbidden": ["Nachmittag", "Gebet", "spät"],
+    "explanation": "Das Gebet am späten Nachmittag."
+  },
+  {
+    "text": "Maghrib",
+    "forbidden": ["Abend", "Gebet", "Sonne"],
+    "explanation": "Das Gebet direkt nach dem Untergang der Sonne am Abend."
+  },
+  {
+    "text": "Isha",
+    "forbidden": ["Nacht", "Gebet", "dunkel"],
+    "explanation": "Das Gebet in der Nacht, wenn es dunkel ist."
+  },
+  {
+    "text": "Tahajjud",
+    "forbidden": ["Nacht", "Gebet", "freiwillig"],
+    "explanation": "Ein freiwillig gebetetes Gebet in der Nacht."
+  },
+  {
+    "text": "Witr",
+    "forbidden": ["Gebet", "ungerade", "Nacht"],
+    "explanation": "Ein Gebet in der Nacht mit ungerade Anzahl."
+  },
+  {
+    "text": "Tarawih",
+    "forbidden": ["Ramadan", "Nacht", "Gebet"],
+    "explanation": "Ein besonderes Gebet in der Nacht im Ramadan."
+  },
+  {
+    "text": "Itikaf",
+    "forbidden": ["Moschee", "bleiben", "Ramadan"],
+    "explanation": "In der Moschee bleiben für Anbetung, besonders im Ramadan."
+  },
+  {
+    "text": "Ayah",
+    "forbidden": ["Vers", "Quran", "Zeichen"],
+    "explanation": "Ein Vers im Quran und auch ein Zeichen."
+  },
+  {
+    "text": "Surah",
+    "forbidden": ["Quran", "Kapitel", "lesen"],
+    "explanation": "Ein Kapitel im Quran, das man lesen kann."
+  },
+  {
+    "text": "Tafsir",
+    "forbidden": ["Erklärung", "Quran", "Bedeutung"],
+    "explanation": "Die Erklärung der Bedeutung vom Quran."
+  },
+  {
+    "text": "Tajwid",
+    "forbidden": ["Quran", "richtig", "lesen"],
+    "explanation": "Regeln, um den Quran richtig zu lesen."
+  },
+  {
+    "text": "Hafiz",
+    "forbidden": ["Quran", "auswendig", "ganz"],
+    "explanation": "Eine Person, die den ganzen Quran auswendig kann."
+  },
+  {
+    "text": "Mufti",
+    "forbidden": ["Fatwa", "Gelehrter", "Antwort"],
+    "explanation": "Ein Gelehrter, der eine Fatwa als Antwort geben kann."
+  },
+  {
+    "text": "Qari",
+    "forbidden": ["Quran", "lesen", "Stimme"],
+    "explanation": "Eine Person, die den Quran mit schöner Stimme lesen kann."
+  },
+  {
+    "text": "Nasihah",
+    "forbidden": ["Rat", "gut", "geben"],
+    "explanation": "Einen guten Rat geben."
+  },
+  {
+    "text": "Umrah",
+    "forbidden": ["Mekka", "Pilger", "klein"],
+    "explanation": "Die kleine Pilgerreise nach Mekka."
+  },
+  {
+    "text": "Deen",
+    "forbidden": ["Religion", "Islam", "Leben"],
+    "explanation": "Die Religion Islam als ganzer Weg für das Leben."
+  },
+  {
+    "text": "Nikah",
+    "forbidden": ["Ehe", "heiraten", "Vertrag"],
+    "explanation": "Ein Vertrag im Islam, mit dem man eine Ehe eingeht und heiraten kann."
+  },
+  {
+    "text": "Mahr",
+    "forbidden": ["Braut", "Gabe", "Ehe"],
+    "explanation": "Eine Gabe für die Braut bei der Ehe."
+  },
+  {
+    "text": "Walimah",
+    "forbidden": ["Hochzeit", "Essen", "Feier"],
+    "explanation": "Eine Feier mit Essen nach der Hochzeit."
+  },
+  {
+    "text": "Talak",
+    "forbidden": ["Scheidung", "Ehe", "trennen"],
+    "explanation": "Das Trennen einer Ehe durch Scheidung."
+  },
+  {
+    "text": "Iddah",
+    "forbidden": ["Wartezeit", "Scheidung", "Frau"],
+    "explanation": "Die Wartezeit für eine Frau nach Scheidung oder Tod."
+  },
+  {
+    "text": "Janazah",
+    "forbidden": ["Beerdigung", "Tod", "Gebet"],
+    "explanation": "Das Gebet und die Beerdigung nach einem Tod."
+  },
+  {
+    "text": "Kafan",
+    "forbidden": ["Tuch", "Tod", "weiß"],
+    "explanation": "Weißes Tuch für einen Menschen nach dem Tod."
+  },
+  {
+    "text": "Qabr",
+    "forbidden": ["Grab", "Tod", "Erde"],
+    "explanation": "Ein Grab in der Erde nach dem Tod."
+  },
+  {
+    "text": "Mayyit",
+    "forbidden": ["Toter", "Tod", "Person"],
+    "explanation": "Eine Person nach dem Tod, also ein Toter."
+  },
+  {
+    "text": "Ghusl",
+    "forbidden": ["waschen", "ganz", "Wasser"],
+    "explanation": "Eine Reinigung mit Wasser, bei der man den ganzen Körper waschen muss."
+  },
+  {
+    "text": "Tayammum",
+    "forbidden": ["Erde", "Wasser", "Reinigung"],
+    "explanation": "Eine Reinigung mit Erde, wenn kein Wasser da ist."
+  },
+  {
+    "text": "Najasah",
+    "forbidden": ["unrein", "Schmutz", "reinigen"],
+    "explanation": "Etwas unrein, das man reinigen muss."
+  },
+  {
+    "text": "Taharah",
+    "forbidden": ["rein", "Reinigung", "Gebet"],
+    "explanation": "Der Zustand von rein sein für das Gebet nach Reinigung."
+  },
+  {
+    "text": "Adab",
+    "forbidden": ["Verhalten", "gute", "Manieren"],
+    "explanation": "Gute Manieren und gutes Verhalten."
+  },
+  {
+    "text": "Akhlaq",
+    "forbidden": ["Charakter", "gut", "Verhalten"],
+    "explanation": "Guter Charakter und gutes Verhalten."
+  },
+  {
+    "text": "Sidq",
+    "forbidden": ["Wahrheit", "ehrlich", "lügen"],
+    "explanation": "Ehrlich sein und die Wahrheit sagen, nicht lügen."
+  },
+  {
+    "text": "Amanah",
+    "forbidden": ["Vertrauen", "Sache", "ehrlich"],
+    "explanation": "Eine Sache, die man ehrlich mit Vertrauen bewahren muss."
+  },
+  {
+    "text": "Ghibah",
+    "forbidden": ["Rücken", "reden", "schlecht"],
+    "explanation": "Schlecht über jemanden reden, wenn er nicht da ist."
+  },
+  {
+    "text": "Namimah",
+    "forbidden": ["Streit", "weitertragen", "reden"],
+    "explanation": "Reden weitertragen, damit Streit entsteht."
+  },
+  {
+    "text": "Hasad",
+    "forbidden": ["Neid", "anderen", "wünschen"],
+    "explanation": "Neid auf das, was anderen gegeben wurde, und es sich anders wünschen."
+  },
+  {
+    "text": "Kibr",
+    "forbidden": ["stolz", "hochmütig", "besser"],
+    "explanation": "Hochmütig sein und sich für besser halten."
+  },
+  {
+    "text": "Tawbah",
+    "forbidden": ["bereuen", "Sünde", "zurück"],
+    "explanation": "Von einer Sünde zurückkommen und sie bereuen."
+  },
+  {
+    "text": "Dajjal",
+    "forbidden": ["Lügner", "Endzeit", "fitnah"],
+    "explanation": "Ein großer Lügner in der Endzeit mit viel Fitnah."
+  },
+  {
+    "text": "Fitnah",
+    "forbidden": ["Prüfung", "Streit", "schwer"],
+    "explanation": "Eine schwere Prüfung oder ein großer Streit."
+  },
+  {
+    "text": "Jibril",
+    "forbidden": ["Engel", "Offenbarung", "Quran"],
+    "explanation": "Der Engel, der die Offenbarung vom Quran brachte."
+  },
+  {
+    "text": "Mikail",
+    "forbidden": ["Engel", "Regen", "Versorgung"],
+    "explanation": "Ein Engel, der mit Regen und Versorgung verbunden ist."
+  },
+  {
+    "text": "Israfil",
+    "forbidden": ["Engel", "Horn", "Tag"],
+    "explanation": "Der Engel mit dem Horn für den letzten Tag."
+  },
+  {
+    "text": "Malik",
+    "forbidden": ["Hölle", "Engel", "Wächter"],
+    "explanation": "Der Engel als Wächter der Hölle."
+  },
+  {
+    "text": "Ridwan",
+    "forbidden": ["Paradies", "Engel", "Wächter"],
+    "explanation": "Ein Engel als Wächter vom Paradies."
+  },
+  {
+    "text": "Jinn",
+    "forbidden": ["Feuer", "unsichtbar", "Geschöpf"],
+    "explanation": "Ein unsichtbar geschaffenes Geschöpf aus Feuer."
+  },
+  {
+    "text": "Shaytan",
+    "forbidden": ["Teufel", "Iblis", "flüstern"],
+    "explanation": "Der Teufel, der Menschen Böses flüstern will."
+  },
+  {
+    "text": "Iblis",
+    "forbidden": ["Shaytan", "Adam", "gehorchen"],
+    "explanation": "Der Shaytan, der bei Adam nicht gehorchen wollte."
+  },
+  {
+    "text": "Jahiliyyah",
+    "forbidden": ["Unwissenheit", "vor", "Islam"],
+    "explanation": "Die Zeit von Unwissenheit vor dem Islam."
+  },
+  {
+    "text": "Hijrah",
+    "forbidden": ["auswandern", "Mekka", "Medina"],
+    "explanation": "Das Auswandern von Mekka nach Medina."
+  },
+  {
+    "text": "Ansar",
+    "forbidden": ["Medina", "helfen", "Muslime"],
+    "explanation": "Die Muslime aus Medina, die anderen helfen."
+  },
+  {
+    "text": "Muhajir",
+    "forbidden": ["auswandern", "Mekka", "Medina"],
+    "explanation": "Ein Muslim, der von Mekka nach Medina auswandern musste."
+  },
+  {
+    "text": "Badr",
+    "forbidden": ["Schlacht", "Muslime", "erste"],
+    "explanation": "Die erste große Schlacht der Muslime."
+  },
+  {
+    "text": "Uhud",
+    "forbidden": ["Berg", "Schlacht", "Muslime"],
+    "explanation": "Eine bekannte Schlacht bei einem Berg."
+  },
+  {
+    "text": "Khandaq",
+    "forbidden": ["Graben", "Schlacht", "Medina"],
+    "explanation": "Eine Schlacht bei Medina mit einem Graben."
+  },
+  {
+    "text": "Hudaybiyyah",
+    "forbidden": ["Vertrag", "Mekka", "Frieden"],
+    "explanation": "Ein Vertrag für Frieden nahe Mekka."
+  },
+  {
+    "text": "Nabawi",
+    "forbidden": ["Moschee", "Medina", "Prophet"],
+    "explanation": "Die Moschee des Propheten in Medina."
+  },
+  {
+    "text": "Quba",
+    "forbidden": ["Moschee", "erste", "Medina"],
+    "explanation": "Die erste Moschee bei Medina."
+  },
+  {
+    "text": "Aqsa",
+    "forbidden": ["Moschee", "Jerusalem", "fern"],
+    "explanation": "Die fern gelegene Moschee in Jerusalem."
+  },
+  {
+    "text": "Isra",
+    "forbidden": ["Nacht", "Reise", "Prophet"],
+    "explanation": "Die Nacht Reise des Propheten."
+  },
+  {
+    "text": "Miraj",
+    "forbidden": ["Himmel", "aufsteigen", "Nacht"],
+    "explanation": "Das Aufsteigen in den Himmel in der Nacht."
+  },
+  {
+    "text": "LaylatulQadr",
+    "forbidden": ["Nacht", "Ramadan", "besser"],
+    "explanation": "Eine Nacht im Ramadan, die besser als viele Monate ist."
+  },
+  {
+    "text": "Ashura",
+    "forbidden": ["Tag", "fasten", "Muharram"],
+    "explanation": "Ein Tag in Muharram, an dem viele fasten."
+  },
+  {
+    "text": "Muharram",
+    "forbidden": ["Monat", "islamisch", "Jahr"],
+    "explanation": "Ein Monat am Anfang vom islamisch Jahr."
+  },
+  {
+    "text": "Safar",
+    "forbidden": ["Monat", "islamisch", "zweite"],
+    "explanation": "Der zweite Monat im islamisch Kalender."
+  },
+  {
+    "text": "RabiulAwwal",
+    "forbidden": ["Monat", "islamisch", "dritte"],
+    "explanation": "Der dritte Monat im islamisch Kalender."
+  },
+  {
+    "text": "RabiulThani",
+    "forbidden": ["Monat", "islamisch", "vierte"],
+    "explanation": "Der vierte Monat im islamisch Kalender."
+  },
+  {
+    "text": "JumadaAwwal",
+    "forbidden": ["Monat", "islamisch", "fünfte"],
+    "explanation": "Der fünfte Monat im islamisch Kalender."
+  },
+  {
+    "text": "JumadaThani",
+    "forbidden": ["Monat", "islamisch", "sechste"],
+    "explanation": "Der sechste Monat im islamisch Kalender."
+  },
+  {
+    "text": "Rajab",
+    "forbidden": ["Monat", "islamisch", "siebte"],
+    "explanation": "Der siebte Monat im islamisch Kalender."
+  },
+  {
+    "text": "Shaban",
+    "forbidden": ["Monat", "islamisch", "achte"],
+    "explanation": "Der achte Monat im islamisch Kalender."
+  },
+  {
+    "text": "Shawwal",
+    "forbidden": ["Monat", "islamisch", "Eid"],
+    "explanation": "Der Monat nach Eid im islamisch Kalender."
+  },
+  {
+    "text": "DhulQadah",
+    "forbidden": ["Monat", "islamisch", "elfte"],
+    "explanation": "Der elfte Monat im islamisch Kalender."
+  },
+  {
+    "text": "DhulHijjah",
+    "forbidden": ["Monat", "Hadsch", "islamisch"],
+    "explanation": "Der islamisch Monat vom Hadsch."
+  },
+  {
+    "text": "Qurbani",
+    "forbidden": ["opfern", "Tier", "Eid"],
+    "explanation": "Etwas zu Eid mit einem Tier opfern."
+  },
+  {
+    "text": "Aqiqah",
+    "forbidden": ["Baby", "Geburt", "opfern"],
+    "explanation": "Eine Handlung nach Geburt von einem Baby, bei der man opfern kann."
+  },
+  {
+    "text": "Tahnik",
+    "forbidden": ["Baby", "Dattel", "Mund"],
+    "explanation": "Eine Sunnah für ein Baby mit Dattel am Mund."
+  },
+  {
+    "text": "Adhanbaby",
+    "forbidden": ["Baby", "Ohr", "Ruf"],
+    "explanation": "Der Ruf im Ohr von einem Baby."
+  },
+  {
+    "text": "Bismika",
+    "forbidden": ["Allah", "Name", "sagen"],
+    "explanation": "Worte mit dem Name von Allah, die man sagen kann."
+  },
+  {
+    "text": "Mashallah",
+    "forbidden": ["Allah", "schön", "bewahren"],
+    "explanation": "Worte bei etwas schönem, damit Allah es bewahren möge."
+  },
+  {
+    "text": "Inshallah",
+    "forbidden": ["Allah", "wenn", "Zukunft"],
+    "explanation": "Worte über die Zukunft mit wenn Allah will."
+  },
+  {
+    "text": "Astaghfirullah",
+    "forbidden": ["Vergebung", "Allah", "Sünde"],
+    "explanation": "Worte an Allah für Vergebung nach einer Sünde."
+  },
+  {
+    "text": "Ameen",
+    "forbidden": ["Dua", "sagen", "Gebet"],
+    "explanation": "Ein Wort, das man nach Dua oder im Gebet sagen kann."
+  },
+  {
+    "text": "Takbir",
+    "forbidden": ["Allahuakbar", "rufen", "Allah"],
+    "explanation": "Das Rufen von Allahuakbar über Allah."
+  },
+  {
+    "text": "Tahlil",
+    "forbidden": ["La", "ilaha", "Allah"],
+    "explanation": "Worte mit La ilaha illa Allah."
+  },
+  {
+    "text": "Tahmid",
+    "forbidden": ["Alhamdulillah", "Lob", "Dank"],
+    "explanation": "Worte von Lob und Dank wie Alhamdulillah."
+  },
+  {
+    "text": "Tasbihwort",
+    "forbidden": ["Subhanallah", "Wort", "Lob"],
+    "explanation": "Ein Wort des Lob wie Subhanallah."
+  },
+  {
+    "text": "Salawat",
+    "forbidden": ["Prophet", "Segnung", "senden"],
+    "explanation": "Segnung für den Prophet, die man senden kann."
+  },
+  {
+    "text": "Durood",
+    "forbidden": ["Prophet", "Salawat", "senden"],
+    "explanation": "Ein anderes Wort für Salawat auf den Prophet."
+  },
+  {
+    "text": "Arafah",
+    "forbidden": ["Tag", "Hadsch", "fasten"],
+    "explanation": "Ein Tag vor Eid im Hadsch, an dem viele fasten."
+  },
+  {
+    "text": "EidulFitr",
+    "forbidden": ["Ramadan", "Fest", "Fastenbrechen"],
+    "explanation": "Das Fest nach Ramadan und dem Fastenbrechen."
+  },
+  {
+    "text": "EidulAdha",
+    "forbidden": ["Fest", "opfern", "Hadsch"],
+    "explanation": "Das Fest vom Hadsch, an dem man opfern kann."
+  },
+  {
+    "text": "Sutrah",
+    "forbidden": ["vor", "Gebet", "Barriere"],
+    "explanation": "Eine Barriere vor jemandem im Gebet."
+  },
+  {
+    "text": "Rakah",
+    "forbidden": ["Gebet", "Einheit", "Salah"],
+    "explanation": "Eine Einheit im Salah oder Gebet."
+  },
+  {
+    "text": "Tashahhud",
+    "forbidden": ["sitzen", "Gebet", "sprechen"],
+    "explanation": "Worte, die man im Gebet beim sitzen sprechen muss."
+  },
+  {
+    "text": "Taslim",
+    "forbidden": ["Salam", "rechts", "links"],
+    "explanation": "Das Salam nach rechts und links am Ende vom Gebet."
+  },
+  {
+    "text": "Qunut",
+    "forbidden": ["Dua", "Witr", "Gebet"],
+    "explanation": "Eine Dua im Witr oder in einem Gebet."
+  },
+  {
+    "text": "Juz",
+    "forbidden": ["Teil", "Quran", "30"],
+    "explanation": "Ein Teil vom Quran, von dem es 30 gibt."
+  },
+  {
+    "text": "Hizb",
+    "forbidden": ["Teil", "Quran", "halb"],
+    "explanation": "Ein Teil vom Quran, kleiner als ein Juz und oft halb."
+  },
+  {
+    "text": "Rub",
+    "forbidden": ["Viertel", "Quran", "Teil"],
+    "explanation": "Ein Viertel als Teil im Quran."
+  },
+  {
+    "text": "Manzil",
+    "forbidden": ["Abschnitt", "Quran", "lesen"],
+    "explanation": "Ein Abschnitt im Quran zum täglichen lesen."
+  },
+  {
+    "text": "Sajdahverse",
+    "forbidden": ["Vers", "niederwerfen", "Quran"],
+    "explanation": "Ein Vers im Quran, bei dem man sich niederwerfen kann."
+  },
+  {
+    "text": "Makki",
+    "forbidden": ["Mekka", "Sure", "offenbart"],
+    "explanation": "Eine Sure, die in Mekka offenbart wurde."
+  },
+  {
+    "text": "Madani",
+    "forbidden": ["Medina", "Sure", "offenbart"],
+    "explanation": "Eine Sure, die in Medina offenbart wurde."
+  },
+  {
+    "text": "Muallim",
+    "forbidden": ["Lehrer", "Islam", "unterrichten"],
+    "explanation": "Ein Lehrer, der Islam unterrichten kann."
+  },
+  {
+    "text": "Talib",
+    "forbidden": ["Schüler", "Wissen", "lernen"],
+    "explanation": "Ein Schüler, der Wissen lernen will."
+  },
+  {
+    "text": "Madrasa",
+    "forbidden": ["Schule", "Islam", "lernen"],
+    "explanation": "Eine Schule, in der man Islam lernen kann."
+  },
+  {
+    "text": "Waqf",
+    "forbidden": ["spenden", "Besitz", "Allah"],
+    "explanation": "Ein Besitz, den man für Allah spenden und fest geben kann."
+  },
+  {
+    "text": "Kaffarah",
+    "forbidden": ["Sühne", "Fehler", "Fasten"],
+    "explanation": "Eine Sühne für einen Fehler, manchmal mit Fasten."
+  },
+  {
+    "text": "Fidyah",
+    "forbidden": ["Essen", "arm", "Fasten"],
+    "explanation": "Essen für arm Menschen, wenn jemand nicht fasten kann."
+  },
+  {
+    "text": "Ribah",
+    "forbidden": ["Zinsen", "Geld", "verboten"],
+    "explanation": "Zinsen mit Geld, die verboten sind."
+  },
+  {
+    "text": "Sunnahfasten",
+    "forbidden": ["freiwillig", "Fasten", "Tage"],
+    "explanation": "Freiwillig Fasten an bestimmten Tage."
+  },
+  {
+    "text": "Misjid",
+    "forbidden": ["Moschee", "Gebet", "Ort"],
+    "explanation": "Ein anderes Wort für Moschee, also ein Ort für Gebet."
+  },
+  {
+    "text": "Qiyam",
+    "forbidden": ["stehen", "Gebet", "Nacht"],
+    "explanation": "Stehen im Gebet, oft in der Nacht."
+  },
+  {
+    "text": "Duha",
+    "forbidden": ["Morgen", "Gebet", "freiwillig"],
+    "explanation": "Ein freiwillig Gebet am Morgen."
+  },
+  {
+    "text": "Rawatib",
+    "forbidden": ["Sunnah", "Gebet", "Pflicht"],
+    "explanation": "Sunnah Gebet rund um die Pflicht Gebet."
+  }
+]
